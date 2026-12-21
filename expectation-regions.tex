@@ -1,0 +1,51 @@
+\ReaderFigure{Two exact expectation images when the radial limit H at infinity is finite, shown in grayscale. On the left, the full qutrit probability simplex (dashed outer triangle) contains the strictly smaller shaded open triangle realized by a single-edge block slice, with inward arrows pointing to the unique determinant maximizer c equal to (1/3, 1/3, 1/3). On the right, the full qubit Bloch disk (dashed outer circle) contains the strictly smaller shaded disk of radius alpha less than one realized by an off-center leaf, missing an outer annulus.}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+% Left panel: 3-level simplex vs matching-graph open triangle (alpha = 0.6)
+\begin{scope}[shift={(0,0)}]
+  \coordinate (V1) at (0,0);
+  \coordinate (V2) at (3.6,0);
+  \coordinate (V3) at (1.8,3.118);
+  % Inner triangle base endpoints for alpha = 0.6: 0.2*3.6 = 0.72 and 0.8*3.6 = 2.88
+  \coordinate (A1) at (0.72,0);
+  \coordinate (A2) at (2.88,0);
+  \coordinate (C) at (1.8,1.039);
+  \fill[black!12] (A1) -- (A2) -- (V3) -- cycle;
+  \draw[dashed,black!55,line width=0.8pt] (V1) -- (V2) -- (V3) -- cycle;
+  \draw[line width=1.3pt] (A1) -- (A2) -- (V3) -- cycle;
+  % Clean inward radial arrows toward determinant center c
+  \draw[->,line width=0.7pt] (1.12,0.38) -- (1.62,0.86);
+  \draw[->,line width=0.7pt] (2.48,0.38) -- (1.98,0.86);
+  \draw[->,line width=0.7pt] (1.8,2.25) -- (1.8,1.25);
+  \fill (C) circle (2.8pt);
+  \node[left] at (-0.06,0) {$(1,0,0)$};
+  \node[right] at (3.66,0) {$(0,1,0)$};
+  \node[above] at (1.8,3.16) {$(0,0,1)$};
+  \node[below] at (1.8,0.88) {$c$};
+  \node[align=center] at (1.8,-0.95) {\textbf{Qutrit block-slice image}\\Open triangle in $\Delta_2$ ($\alpha=0.6$)};
+\end{scope}
+% Right panel: Qubit Bloch disk vs off-center leaf disk
+\begin{scope}[shift={(8.8,1.55)}]
+  \fill[black!12] (0,0) circle (1.008);
+  \draw[dashed,black!55,line width=0.8pt] (0,0) circle (1.68);
+  \draw[line width=1.3pt] (0,0) circle (1.008);
+  \draw[->,line width=0.7pt] (0,0) -- (1.008,0);
+  \fill (0,0) circle (2.8pt);
+  \node[above] at (0.50,0.04) {$\alpha$};
+  \node[below] at (0,-0.08) {$c$};
+  \node at (0,1.98) {missed annulus};
+  \draw[line width=0.5pt] (0,1.80) -- (0,1.32);
+  \node[align=center] at (0,-2.50) {\textbf{Off-center qubit leaf}\\Radius $\alpha=\sqrt{1-|d|^2/H(\infty)^2}$};
+\end{scope}
+\end{tikzpicture}
+\caption{Exact expectation regions when $H(\infty)<\infty$ (for example, the
+harmonic metric $f(t)=2t/(1+t)$ with $H(\infty)=2$), shown at
+$\alpha=\sqrt{1-|d|^2/H(\infty)^2}=0.6$. Left: the diagonal expectation image
+of a single-edge qutrit block slice (Theorem~\ref{thm:matching-leaves}) is a
+strictly smaller open triangle inside the probability simplex $\Delta_2$,
+retracting radially to its unique determinant maximizer $c=(\tfrac{1}{3},\tfrac{1}{3},\tfrac{1}{3})$.
+Right: an off-center qubit leaf (Proposition~\ref{prop:qubit-boundary}) fills
+an open disk of radius $\alpha<1$, missing an outer annulus of the Bloch disk.}
+\label{fig:expectation-regions}
+\end{figure}

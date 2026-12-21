@@ -1,0 +1,10 @@
+{
+  "coherence": {
+    "figure": "fig:coherence-graphs",
+    "caption": "Coherence graphs on three levels for fixed commuting diagonal scores. Solid edges mark nonzero off-diagonal entries; the open circle marks an isolated vertex, the dashed box marks a decoupled 2x2 block, and the dashed segment marks a zero entry. Outside the power and BKM family, every connected graph obstructs a local leaf."
+  },
+  "regions": {
+    "figure": "fig:expectation-regions",
+    "caption": "Exact expectation regions when H(infinity) is finite: a strictly smaller open triangle inside the qutrit simplex for a single-edge block slice (left), and a strictly smaller open disk missing an outer annulus for an off-center qubit leaf (right), both retracting radially to their unique determinant maximizer c."
+  }
+}

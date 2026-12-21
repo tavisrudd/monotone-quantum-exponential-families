@@ -1,0 +1,24 @@
+{
+  "title": "A Single Commuting Qutrit Leaf Characterizes Power Monotone Metrics and Global Quantum Exponential Families",
+  "description": "We study when the mixture-dual parallel distribution of a fixed Hermitian score subspace integrates to an autoparallel quantum exponential family under a normalized symmetric Petz monotone metric on finite-dimensional faithful density matrices. We prove that an ambient inward radial flow (strictly increasing log det whenever expectations are nonzero) upgrades any local integral patch to a unique maximal connected embedded fiber with global expectation coordinates and a unique determinant maximizer. Using a moving-eigenframe two-gap Lie bracket, we prove that existence of a single local integral surface for two commuting qutrit scores at one explicit state characterizes the Bogoliubov-Kubo-Mori and power monotone metrics, and is simultaneously equivalent to finite-dimensional Lie closure of all expectation gradients in any dimension at least two and to every-state integrability of some proper score subspace of dimension at least two in some dimension at least three. For commuting qutrit scores outside this family, a local leaf exists at a faithful state if and only if the state lies in one of the three block slices, while on regular irreducible frames the exact first Lie-bracket escape length realizes every integer at least two at one fixed witness. We also establish matching-graph global leaves with convex expectation regions, open-dense simple spectrum in all dimensions, a higher-dimensional regular obstruction that is automatic in dimensions four and five, a single noncommuting qutrit characterization of the Bogoliubov-Kubo-Mori metric, and two-exponent rigidity across power metrics.",
+  "creators": [
+    {
+      "name": "Rudd, Tavis",
+      "orcid": "0009-0003-6405-3275",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "keywords": [
+    "quantum information geometry",
+    "monotone metrics",
+    "quantum exponential families",
+    "autoparallel submanifolds",
+    "Bogoliubov-Kubo-Mori metric",
+    "Frobenius integrability"
+  ],
+  "notes": "Correspondence: tavis@damnsimple.com"
+}
