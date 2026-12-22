@@ -1,0 +1,512 @@
+\pdftrailerid{}
+\documentclass[10pt]{article}
+\usepackage[a4paper,landscape,left=15mm,right=15mm,top=14mm,bottom=15mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,stix2,plex-mono,microtype,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={When monotone quantum metrics integrate to exponential families},
+ pdflang={en},pdfauthor={Tavis Rudd},pdfsubject={A visual guide to the proof of A Single Commuting Qutrit Leaf Characterizes Power Monotone Metrics and Global Quantum Exponential Families}}
+\definecolor{ink}{HTML}{282820}
+\definecolor{blue}{HTML}{254C87}
+\definecolor{red}{HTML}{AD3D28}
+\definecolor{gold}{HTML}{94712B}
+\definecolor{secondary}{HTML}{514F45}
+\definecolor{quiet}{HTML}{F0F0EF}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\newcommand{\sizeat}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\mono}[1]{{\color{blue}\ttfamily\sizeat{9}{11}#1}}
+\newcommand{\captionline}[1]{\par{\color{secondary}\sizeat{9.5}{11.5}#1\par}}
+\newcommand{\argumentlabel}[1]{{\color{secondary}\itshape\sizeat{9.5}{11.5}#1}}
+\newsavebox{\panelheading}
+\newcommand{\sub}[2]{%
+ \sbox{\panelheading}{{\sizeat{16}{18}#1}\hspace{6pt}\argumentlabel{#2}}%
+ \ifdim\wd\panelheading>\linewidth
+   \PackageError{visual-proof}{Panel heading and argument label exceed the column}{Shorten the panel heading.}%
+ \fi
+ \noindent\makebox[\linewidth][s]{{\sizeat{16}{18}#1}\hspace{6pt}\hfill\argumentlabel{#2}}%
+ \par\vspace{6pt}}
+\newcommand{\hr}{\par{\color{quiet}\hrule height .8pt}\par}
+\newcommand{\repo}{\href{https://github.com/tavisrudd/monotone-quantum-exponential-families}{\mono{github.com/tavisrudd/monotone-quantum-exponential-families}}}
+\newcommand{\plate}[4]{\newpage\def\pageno{#1}%
+ \mono{VISUAL PROOF / 0#1 / #2}\par\vspace{8pt}
+ {\sizeat{22}{25}#3\par}\vspace{4pt}
+ {\sizeat{12}{14}#4\par}\vspace{11pt}\hr\vspace{13pt}}
+\newcommand{\takeaway}[1]{\par\vfill\hr\vspace{10pt}
+ {\centering\sizeat{13}{16}\bfseries #1\par}
+ \vspace{15pt}\repo\hfill\mono{\pageno/7}}
+\newenvironment{panel}{\begin{minipage}[t]{.483\linewidth}\sizeat{10.5}{12.6}\raggedright}{\end{minipage}}
+\newenvironment{fig}{\par\vspace{8pt}\centering\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,line cap=round,line join=round,every node/.style={font=\sizeat{10.5}{12.6}}]
+ \path[use as bounding box] (0,0) rectangle (12,5.4);}
+ {\end{tikzpicture}\par\vspace{7pt}\raggedright}
+\tikzset{axis/.style={secondary,thin,->},solidline/.style={blue,line width=1.2pt},
+ other/.style={gold,densely dashed,line width=1.1pt},highlight/.style={red,line width=1.3pt}}
+\begin{document}\color{ink}\sizeat{10.5}{12.6}
+
+% ==================== COVER ====================
+\mono{VISUAL PROOF / QUANTUM EXPONENTIAL FAMILIES}\par
+\vfill
+\begin{minipage}{.466\linewidth}
+{\sizeat{36}{40}When monotone\\quantum metrics\\integrate\par}
+\vspace{15pt}
+{\sizeat{15}{19}A visual guide to the proof\par}
+\vspace{32pt}
+{\sizeat{13}{16}A Single Commuting Qutrit Leaf Characterizes\\Power Monotone Metrics and Global Quantum\\Exponential Families\par}
+\vspace{11pt}
+\mono{Tavis Rudd / December 2026}
+\end{minipage}\hfill
+\begin{minipage}{.50\linewidth}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,line cap=round,line join=round,every node/.style={font=\sizeat{10.5}{12.6}}]
+\path[use as bounding box] (0,0) rectangle (12.8,7.0);
+% Axes: r in [0, 4] mapped to x in [1.4, 11.4] (scale 2.5); h in [-0.55, 0.35] mapped to y in [1.1, 6.5] (y = 4.4 + 6*h)
+\draw[axis] (1.4,4.4)--(12.0,4.4) node[right] {$r$};
+\draw[axis] (1.4,0.8)--(1.4,6.6) node[above] {$h(r)$};
+% Ticks on y-axis
+\foreach \val/\lbl in {0.25/{$1/4$},0.0625/{$1/16$},0/{$0$},-0.5/{$-1/2$}}{
+ \draw[secondary] (1.3,{4.4+6*\val})--(1.5,{4.4+6*\val});
+ \node[left,secondary] at (1.25,{4.4+6*\val}) {\sizeat{9}{11}\lbl};}
+\foreach \r in {1,2,3,4}{
+ \draw[secondary] ({1.4+2.5*\r},4.32)--({1.4+2.5*\r},4.48);
+ \node[below,secondary] at ({1.4+2.5*\r},4.28) {\sizeat{9}{11}$\r$};}
+% Flat lines: SLD (q=1, h=1/4), WY (q=1/2, h=1/16), BKM (q=0, h=0)
+\draw[solidline,line width=1.45pt] (1.4,{4.4+6*0.25})--(11.4,{4.4+6*0.25});
+\node[above left,blue] at (11.4,{4.4+6*0.25+0.04}) {SLD ($q=1$)};
+\draw[other,line width=1.3pt] (1.4,{4.4+6*0.0625})--(11.4,{4.4+6*0.0625});
+\node[above left,gold] at (11.4,{4.4+6*0.0625+0.04}) {Wigner--Yanase ($q=1/2$)};
+\draw[solidline,line width=1.45pt,dash dot] (1.4,4.4)--(11.4,4.4);
+\node[below right,blue] at (1.65,4.34) {BKM ($q=0$)};
+% Harmonic mean: h(r) = -1/(2 cosh^2(r/2)), exact
+\draw[highlight,line width=1.6pt,domain=0:4,samples=81,smooth]
+ plot ({1.4+2.5*\x},{4.4-3.0/(cosh(\x/2)*cosh(\x/2))});
+\node[below right,red] at (4.6,2.1) {harmonic mean: $h(r)=-\frac{1}{2}\operatorname{sech}^2(r/2)$};
+\fill[red] (1.4,1.4) circle(2.4pt);
+\end{tikzpicture}
+\vspace{8pt}
+\captionline{Exact bracket curvature $h(r)=k'(r)+k(r)^2$ for four normalized symmetric Petz monotone metrics. Every power metric $f_q$ ($0\le q\le 1$) draws a flat line $h\equiv q^2/4$. Any non-flat curve obstructs commuting qutrit leaves on every connected coherence graph.}
+\end{minipage}
+\vfill
+\hr\vspace{10pt}
+\repo\hfill\mono{A visual guide in seven plates}
+
+% ==================== PLATE 1 ====================
+\plate{1}{THE RETRACTION}{An inward radial flow turns any local leaf into a global fiber}
+{For every symmetric Petz monotone metric $g_f$ and every score subspace $P$, scaling expectations toward zero strictly increases $\log\det(\rho)$ and forces a unique center.}
+\begin{panel}
+\sub{Flow inward along expectations}{local argument}
+Set $u(\rho)=(\operatorname{Tr}(\rho A_i))_{i=1}^d$ and lift constant velocities by $X_v=F G^{-1}v\in F_P$. Along the inward flow $E_s(p)=\Phi^s_{-u(p)}(p)$,
+\[
+ \frac{d}{ds}\log\det E_s(p) = \langle u(p), G^{-1}u(p)\rangle (1-s) > 0 \quad (u(p)\neq 0).
+\]
+\begin{fig}
+% Zero-expectation slice B (vertical curve) and inward radial fibers
+\fill[blue!6] (2.0,0.4) rectangle (3.5,5.0);
+\draw[solidline,line width=1.5pt] (2.75,0.4)--(2.75,5.0);
+\node[above,blue] at (2.75,5.02) {$\mathcal{B}=u^{-1}(0)$};
+% log det contours around center c
+\foreach \rx/\ry in {1.1/0.65,2.2/1.15,3.4/1.65}{
+ \draw[secondary!55,dashed] (2.75,2.7) ellipse (\rx cm and \ry cm);}
+\node[secondary] at (7.8,4.65) {\sizeat{9.5}{11.5}contours of $\log\det$};
+% Leaf L passing through c and p
+\draw[solidline,line width=1.4pt] (2.75,2.7) .. controls (5.2,3.1) and (7.8,2.3) .. (10.5,3.0);
+\node[above,blue] at (9.9,3.08) {fiber $c^{-1}(c(p))$};
+% Inward arrow along L
+\draw[highlight,->,line width=1.5pt] (9.1,2.75)--(6.5,2.72);
+\draw[highlight,->,line width=1.5pt] (6.1,2.72)--(3.3,2.70);
+\node[below,red] at (6.5,2.42) {$E_s(p)$, $\log\det\uparrow$};
+% Points p and c(p)
+\fill[ink] (9.5,2.82) circle(2.5pt) node[below right] {$p$};
+\fill[red] (2.75,2.7) circle(2.8pt) node[left=4pt,red] {$c(p)$};
+\end{fig}
+\captionline{\argumentlabel{illustration} Because $\log\det$ increases inward, $E_s(p)$ stays in a compact sublevel set of $\mathcal{S}_n$ and reaches $\mathcal{B}$ at $s=1$.}
+\medskip
+The map $c(p)=E_1(p)$ is a real-analytic retraction onto $\mathcal{B}$. Any local integral patch extends uniquely to its entire $c$-fiber, which is embedded, relatively closed, and globally parametrized by $u$.
+\end{panel}\hfill
+\begin{panel}
+\sub{Why compactness cannot be dropped}{exact example}
+Local full rank, simple connectivity, and universal involutivity do not force global injectivity of $u$ on maximal leaves without inward compactness.
+\begin{fig}
+% Spiral z(a,b) = e^a (cos b, sin b) wrapping around u-plane
+\begin{scope}[shift={(5.8,2.7)}]
+\draw[axis] (-4.4,0)--(4.6,0) node[right] {$u_1$};
+\draw[axis] (0,-2.3)--(0,2.35) node[above] {$u_2$};
+% Logarithmic spiral r = 0.25 * exp(0.22 * theta)
+\draw[solidline,line width=1.35pt,domain=0:620,samples=160,smooth]
+ plot ({0.22*exp(0.0042*\x)*cos(\x)},{0.22*exp(0.0042*\x)*sin(\x)});
+% Second branch shifted by c_0
+\draw[other,domain=0:540,samples=140,smooth]
+ plot ({0.8+0.20*exp(0.0042*\x)*cos(\x)},{0.3+0.20*exp(0.0042*\x)*sin(\x)});
+% Highlight two points with same u but b differing by 2 pi
+\fill[red] ({0.22*exp(0.0042*360)},0) circle(2.6pt);
+\node[below right,red] at ({0.22*exp(0.0042*360)+0.35},-0.35) {$b$ and $b+2\pi$};
+\fill[ink] (0,0) circle(2pt) node[below left] {$c_0$};
+\end{scope}
+\end{fig}
+\captionline{Exact projection of Example~2.2 in $\mathbb{R}^4$: $u=c_0+e^a(\cos b,\sin b)$. Each leaf $(a,b)\mapsto (a,b,c_0+z(a,b))$ is simply connected, yet $u$ wraps infinitely many times around $c_0$.}
+\medskip
+In $\mathbb{R}^4$ with metric $|du|^2+|dc_0|^2$, the horizontal lifts $X_v$ commute everywhere, yet no leaf is a global graph over $u$. Inward compactness via $\log\det$ is the exact missing ingredient on $\mathcal{S}_n$.
+\end{panel}
+\takeaway{Theorem 2.1: Every local integral patch of $F_P$ extends uniquely to a global embedded fiber with unique determinant center $c(\rho)$.}
+
+% ==================== PLATE 2 ====================
+\plate{2}{THE TWO-GAP KERNEL}{The Lie bracket of two score fields exposes the curvature $h(r)$}
+{In a moving eigenbasis of $\rho$, the commutator $[F_A,F_B]$ sums over intermediate levels $l$ through a single two-gap kernel $C(x,y)$.}
+\begin{panel}
+\sub{Sum over an intermediate level}{local argument}
+Write $\lambda_i=e^{s_i}$ and $k(r)=f(e^r)/(e^r-1)$. Along $F_A$, the eigenframe rotates at angular velocity $\Omega^A_{ij}=-k(s_i-s_j)A_{ij}$. Taking the Lie bracket gives $[F_A,F_B]=[T,\operatorname{diag}(\lambda)]$ with
+\[
+ T_{ij} = \sum_{l=1}^n C(s_i-s_l,\,s_l-s_j)\,(A_{il}B_{lj}-B_{il}A_{lj}).
+\]
+\begin{fig}
+% Three spectral levels s_i, s_l, s_j on a vertical line with arcs x and y
+\draw[secondary,thin] (2.2,0.7)--(2.2,4.7);
+\foreach \y/\lbl in {4.3/{$s_i$},2.75/{$s_l$},1.1/{$s_j$}}{
+ \fill[blue] (2.2,\y) circle(2.7pt) node[left=6pt,ink] {\lbl};}
+% Gap brackets x and y
+\draw[highlight,<->,line width=1.3pt] (2.7,2.85)--(2.7,4.2) node[midway,right=4pt,red] {$x=s_i-s_l$};
+\draw[other,<->,line width=1.3pt] (2.7,1.2)--(2.7,2.65) node[midway,right=4pt,gold] {$y=s_l-s_j$};
+% Total gap x+y
+\draw[solidline,<->,line width=1.2pt] (4.9,1.15)--(4.9,4.25) node[midway,right=4pt,blue] {$x+y=s_i-s_j$};
+% Formula box (unboxed, clean alignment)
+\node[anchor=west,align=left] at (1.0,0.22) {\sizeat{9.5}{11.5}$C(x,y)=k(x)k(y)-k(x+y)\bigl(k(x)+k(y)\bigr)$};
+\node[anchor=west,align=left] at (8.3,3.6) {\sizeat{9.5}{11.5}As $y\to 0$ ($s_l\to s_j$):};
+\node[anchor=west,align=left,red] at (8.3,2.9) {\sizeat{10}{12}$C(x,0)=-h(x)$};
+\node[anchor=west,align=left,blue] at (8.3,2.2) {\sizeat{10}{12}$\partial_y C(x,0)=\tfrac{1}{2}h'(x)$};
+\end{fig}
+\captionline{Lemma 3.1: The diagonal velocity of $[F_A,F_B]$ vanishes identically. Its off-diagonal $(i,j)$ term couples pairs of gaps $(x,y)$ through $C(x,y)$, whose Taylor expansion at $y=0$ isolates $h(r)=k'(r)+k(r)^2$.}
+\medskip
+Notice that $C(x,y)$ is constant on $\mathbb{R}^2$ if and only if $h(r)\equiv c$ is constant. Solving the Riccati equation $k'+k^2=c$ forces $c=q^2/4$ ($0\le q\le 1$) and $f=f_q$.
+\end{panel}\hfill
+\begin{panel}
+\sub{Flat curvature selects the power family}{exact example}
+Putting $b=1/k$ turns $k'+k^2=c$ into $b'=1-cb^2$ with $b(0)=0$. Operator monotonicity rules out $c<0$ (poles) and $c>1/4$ (superlinear growth), leaving $0\le c\le 1/4$.
+\begin{fig}
+% Exact plot of h(r) on r in [0, 4] -> x in [1.3, 11.3] (scale 2.5), y = 3.5 + 4.4*h
+\draw[axis] (1.3,3.5)--(11.7,3.5) node[right] {$r$};
+\draw[axis] (1.3,0.9)--(1.3,5.15) node[above] {$h(r)$};
+\foreach \val/\lbl in {0.25/{$1/4$},0/{$0$},-0.5/{$-1/2$}}{
+ \draw[secondary] (1.2,{3.5+4.4*\val})--(1.4,{3.5+4.4*\val});
+ \node[left,secondary] at (1.15,{3.5+4.4*\val}) {\sizeat{9}{11}\lbl};}
+% Shaded power-family band [0, 1/4]
+\fill[blue!8] (1.3,3.5) rectangle (11.3,{3.5+4.4*0.25});
+\draw[solidline,line width=1.3pt] (1.3,{3.5+4.4*0.25})--(11.3,{3.5+4.4*0.25}) node[above left] {\sizeat{9}{11}SLD ($1/4$)};
+\draw[other] (1.3,{3.5+4.4*0.0625})--(11.3,{3.5+4.4*0.0625}) node[above left] {\sizeat{9}{11}WY ($1/16$)};
+\draw[solidline,dash dot] (1.3,3.5)--(11.3,3.5);
+\node[below right,blue] at (1.5,3.44) {\sizeat{9}{11}BKM ($0$)};
+% Harmonic mean: -1/(2 cosh^2(r/2))
+\draw[highlight,line width=1.45pt,domain=0:4,samples=81,smooth]
+ plot ({1.3+2.5*\x},{3.5-2.2/(cosh(\x/2)*cosh(\x/2))});
+\node[below right,red] at (4.4,1.65) {\sizeat{9.5}{11.5}$h_{\mathrm{harm}}(r)=-\frac{1}{2}\operatorname{sech}^2(r/2)$};
+\end{fig}
+\captionline{Exact plot on $r\in[0,4]$. The shaded strip $[0,1/4]$ contains all power metrics $f_q$; every other symmetric Petz metric has $h'(r)\not\equiv 0$.}
+\medskip
+Because $C(x,y)$ only sees two gaps at once, two-level systems ($n=2$) never trigger $h'(r)$. Three levels ($n=3$) are the exact threshold where $h'(r)$ appears.
+\end{panel}
+\takeaway{Theorem 3.2: Constant curvature $h\equiv q^2/4$ ($0\le q\le 1$) is equivalent to $f\in\{f_q\}$, finite Lie closure, and one commuting qutrit leaf.}
+
+% ==================== PLATE 3 ====================
+\plate{3}{ONE QUTRIT WITNESS}{For commuting qutrit scores, connectivity decides integrability}
+{Outside the power family $f_q$, a faithful qutrit state admits a local leaf for $P=\mathrm{span}\{E_{11},E_{22}\}$ if and only if its coherence graph is disconnected.}
+\begin{panel}
+\sub{Three vertices, two regimes}{visual proof}
+Draw an edge $ab$ whenever $\rho_{ab}\neq 0$. A disconnected graph isolates one level, reducing $F_P$ to a qubit block plus a spectator---which integrates for every $f$.
+\begin{fig}
+% Left: Disconnected (2+1 block)
+\begin{scope}[shift={(2.2,2.9)}]
+ \node[above,blue] at (0,1.65) {\sizeat{10}{12}block slice (integrable)};
+ \coordinate (a1) at (-0.95,-0.8);
+ \coordinate (a2) at (0.95,-0.8);
+ \coordinate (a3) at (0,0.95);
+ \draw[solidline,line width=1.6pt] (a1)--(a2);
+ \foreach \p/\l/\pos in {a1/1/below left,a2/2/below right,a3/3/above}{\fill[blue] (\p) circle(3pt) node[\pos,ink] {$\l$};}
+ \node[below,secondary] at (0,-1.45) {\sizeat{9}{11}any $f$: $2\times 2$ block $+$ scalar};
+\end{scope}
+% Divider
+\draw[quiet,line width=1pt] (5.2,0.5)--(5.2,4.9);
+% Right: Connected (path P3 and triangle K3, including witness rho_*)
+\begin{scope}[shift={(8.6,2.9)}]
+ \node[above,red] at (0,1.65) {\sizeat{10}{12}connected (obstructed)};
+ \coordinate (b1) at (-1.8,-0.8);
+ \coordinate (b2) at (-0.4,-0.8);
+ \coordinate (b3) at (-1.1,0.85);
+ \draw[highlight,line width=1.5pt] (b1)--(b3)--(b2);
+ \foreach \p in {b1,b2,b3}\fill[red] (\p) circle(2.7pt);
+ \node[below,secondary] at (-1.1,-1.1) {\sizeat{9}{11}path $P_3$};
+ \coordinate (c1) at (0.7,-0.8);
+ \coordinate (c2) at (2.1,-0.8);
+ \coordinate (c3) at (1.4,0.85);
+ \draw[highlight,line width=1.5pt] (c1)--(c2)--(c3)--cycle;
+ \foreach \p in {c1,c2,c3}\fill[red] (\p) circle(2.7pt);
+ \node[below,secondary] at (1.4,-1.1) {\sizeat{9}{11}triangle $K_3$ ($\rho_*$)};
+ \node[below,red] at (0.15,-1.65) {\sizeat{9}{11}no leaf for any $f\notin\{f_q\}$};
+\end{scope}
+\end{fig}
+\captionline{Theorem 4.1: Adding a single coherence edge to connect the three levels kills local integrability for every non-power metric $f$.}
+\medskip
+At the explicit witness $\rho_*=\frac{1}{7}U\operatorname{diag}(4,2,1)U^*$ with $U=I-\frac{2}{3}\mathbf{1}\mathbf{1}^T$, all three gaps $\log 2,\log 2,2\log 2$ are active; integrability forces $h(r)$ constant on all of $\mathbb{R}$.
+\end{panel}\hfill
+\begin{panel}
+\sub{The determinant funnel hits a regular point}{local argument}
+Suppose a non-block qutrit leaf $L$ contained no regular point ($\det M\equiv 0$). By Plate 1, $L$ is global and carries a unique center $c$ minimizing $d(\sigma)=-\log\det(\sigma)$.
+\begin{fig}
+% Morse funnel: contours of d = -log det around center c, singular locus vs regular point
+\begin{scope}[shift={(6.0,2.7)}]
+ \foreach \r in {0.6,1.25,1.95}{
+  \draw[secondary!55,dashed] (0,0) ellipse ({1.65*\r} and {\r});}
+ \fill[red] (0,0) circle(2.8pt) node[below=4pt,red] {center $c$};
+ % Flow ray along F_{E11}
+ \draw[solidline,->,line width=1.45pt] (0,0)--(3.8,1.15) node[right,blue] {$F_{E_{11}}$};
+ \draw[other,->,line width=1.2pt] (0,0)--(-3.2,1.25) node[left,gold] {$F_{E_{22}}$};
+ % Mark second/third derivative vectors V, W forcing spectral drift
+ \fill[blue] (2.4,0.72) circle(2.4pt) node[below right,blue] {\sizeat{9.5}{11.5}$\det M\neq 0$};
+ \node[above,secondary] at (0,2.08) {\sizeat{9.5}{11.5}contours of $d(\sigma)=-\log\det(\sigma)$};
+\end{scope}
+\end{fig}
+\captionline{\argumentlabel{illustration} At a Fourier center $c$ ($\det M=0$), moving along $F_{E_{11}}$ produces $\ell''=\frac{2}{9}V$ and $\ell'''=\frac{4}{27}W$, whose collinearity is ruled out by strict monotonicity of $k$.}
+\medskip
+Hence every non-block leaf hits a regular point where the gaps $(x,y)$ are local coordinates. Analyticity of $C(x,y)+h(x+y)$ then forces $h'(r)\equiv 0$, so $f\in\{f_q\}$.
+\end{panel}
+\takeaway{Theorem 4.1: Outside $\{f_q\}$, commuting qutrit scores integrate at $\rho$ if and only if $\rho$ lies in one of the three block slices.}
+
+% ==================== PLATE 4 ====================
+\plate{4}{ARBITRARY ESCAPE DELAY}{No fixed Lie-bracket length can certify a power metric}
+{At the fixed witness $\rho_*$, perturbing BKM flattens $h_\varepsilon$ to arbitrary order $m+1$ at $b=2\log 2$, pushing the first escaping bracket to length $m+2$.}
+\begin{panel}
+\sub{Flatten $h_\varepsilon$ to order $m+1$ at one gap}{exact example}
+Perturb $f_0(e^r)$ by a zero-mean $L^2$-weight $w(u)$ on $[-1/2,1/2]$ orthogonal to $\partial_t^j\cosh(ut)$ ($0\le j\le m+1$) at $t=b=2\log 2$.
+\begin{fig}
+% Plot of (h_eps - h_0) near b = 2 log 2 ~ 1.386, flat of order 2 vs order 4
+\draw[axis] (1.0,2.7)--(11.4,2.7) node[right] {$r$};
+\draw[axis] (1.0,0.8)--(1.0,4.8) node[above] {$h_\varepsilon(r)-h_0(r)$};
+% Mark a = log 2 and b = 2 log 2
+% Map r in [0, 2.5] to x in [1.0, 11.0] (scale 4.0)
+\draw[secondary,dashed] ({1.0+4.0*1.386},0.9)--({1.0+4.0*1.386},4.6);
+\node[below,ink] at ({1.0+4.0*1.386},0.88) {$b=2\log 2$};
+% Schematic exact power-law flatness (r-b)^2 vs (r-b)^4 normalized
+\draw[other,line width=1.3pt,domain=0.25:2.45,samples=81,smooth]
+ plot ({1.0+4.0*\x},{2.7+1.45*(\x-1.386)*(\x-1.386)});
+\node[above right,gold] at (8.7,4.15) {\sizeat{9.5}{11.5}$m=1$ (order $2$)};
+\draw[highlight,line width=1.5pt,domain=0.25:2.45,samples=81,smooth]
+ plot ({1.0+4.0*\x},{2.7+1.25*(\x-1.386)*(\x-1.386)*(\x-1.386)*(\x-1.386)});
+\node[below right,red] at (9.4,3.35) {\sizeat{9.5}{11.5}$m=3$ (order $4$)};
+\fill[red] ({1.0+4.0*1.386},2.7) circle(2.6pt);
+\end{fig}
+\captionline{\argumentlabel{illustration} Local Taylor profiles $(r-b)^{m+1}$ of $h_\varepsilon(r)-h_0(r)$ at $b=2\log 2$. Higher orthogonality order flattens $h_\varepsilon$ arbitrarily closely to BKM at $\rho_*$ while remaining non-flat globally.}
+\medskip
+Because $S+h_\varepsilon(b)$ vanishes to exact order $m+1$, all Lie brackets of length $\le m+1$ stay inside $F_P(\rho_*)$, and the first escape occurs at length $L(\rho_*,f_\varepsilon)=m+2$.
+\end{panel}\hfill
+\begin{panel}
+\sub{One zero entry adds a $+1$ shift}{local argument}
+On any regular non-block qutrit frame $U$, each unordered column pair $(i,j)$ has an escape order controlled by the vanishing order $m_{ij}$ of $S+h(t)$ at $t=|s_i-s_j|$ plus a binary shift $\delta_{ij}\in\{0,1\}$.
+\begin{fig}
+% 3x3 matrix schematic showing unique zero entry U_{bl} = 0
+\begin{scope}[shift={(1.6,1.15)}]
+ \node[above] at (2.1,3.35) {\sizeat{10}{12}eigenframe $U$};
+ \draw[secondary] (0.5,0.4) rectangle (3.7,3.2);
+ \foreach \r/\y in {1/2.65,2/1.8,3/0.95}{
+  \foreach \c/\x in {1/1.15,2/2.1,3/3.05}{
+   \ifnum\r=2\ifnum\c=3
+    \fill[red!14] (\x-0.42,\y-0.36) rectangle (\x+0.42,\y+0.36);
+    \node[red] at (\x,\y) {\bfseries $0$};
+   \else
+    \node[blue] at (\x,\y) {$\ast$};
+   \fi\else
+    \node[blue] at (\x,\y) {$\ast$};
+   \fi}}
+ \node[left,secondary] at (0.4,1.8) {\sizeat{9}{11}row $b$};
+ \node[below,secondary] at (3.05,0.35) {\sizeat{9}{11}col $l$};
+\end{scope}
+% Arrow to exact formula
+\draw[->,secondary,line width=1.1pt] (5.6,2.8)--(6.7,2.8);
+\node[anchor=west,align=left] at (6.9,3.35) {\sizeat{10}{12}pair $(i,j)$ avoiding col $l$:};
+\node[anchor=west,red] at (6.9,2.65) {\sizeat{10.5}{12.6}$m_{\mathrm{hid}}(\rho)=0 \;\Rightarrow\; \delta_{ij}=1$};
+\node[anchor=west,align=left,secondary] at (6.9,1.85) {\sizeat{9.5}{11.5}other pairs: $\delta=0$};
+\end{fig}
+\captionline{Theorem 4.3: When $U$ has a unique zero entry $U_{bl}=0$, the intermediate minor $m_{\mathrm{hid}}$ vanishes at $\rho$ for the pair $(i,j)$ whose third column is $l$, delaying that pair's escape by $+1$.}
+\medskip
+Taking the minimum over all three pairs gives $L(\rho,f)=\min_{i<j}(m_{ij}+\delta_{ij}+2)$. By Proposition 4.4, every integer $\ge 2$ is realized at $\rho_*$, defeating every deterministic finite adaptive jet oracle.
+\end{panel}
+\takeaway{Theorem 4.3 \& Proposition 4.4: Non-integrability at $\rho_*$ can hide behind arbitrarily many vanishing Lie brackets.}
+
+% ==================== PLATE 5 ====================
+\plate{5}{HIGHER-DIMENSIONAL LEAVES}{Matching coherence graphs build global convex leaves in every dimension}
+{For diagonal scores $P$ on $\mathcal{S}_n$, any state whose coherence graph is a disjoint union of isolated vertices and edges decouples into independent qubits and integrates for every $f$.}
+\begin{panel}
+\sub{Connected components decouple}{exact example}
+Decompose $\rho=\bigoplus_c p_c\,\sigma_c$ across the connected components of $\Gamma(\rho)$. When every component has size $1$ or $2$, every $F_A$ ($A\in P$) acts independently on each $2\times 2$ block.
+\begin{fig}
+% Matching graph on n=6: two edges (1-2, 3-4) and two isolated vertices (5, 6)
+\begin{scope}[shift={(1.2,2.7)}]
+ % Block 1: edge 1-2
+ \draw[blue!18,fill=blue!6,rounded corners=6pt] (-0.3,-1.2) rectangle (1.7,1.2);
+ \draw[solidline,line width=1.6pt] (0.7,-0.65)--(0.7,0.65);
+ \fill[blue] (0.7,0.65) circle(2.8pt) node[right=4pt,ink] {$1$};
+ \fill[blue] (0.7,-0.65) circle(2.8pt) node[right=4pt,ink] {$2$};
+ \node[below,blue] at (0.7,-1.3) {\sizeat{9}{11}qubit block};
+ % Block 2: edge 3-4
+ \draw[blue!18,fill=blue!6,rounded corners=6pt] (2.4,-1.2) rectangle (4.4,1.2);
+ \draw[solidline,line width=1.6pt] (3.4,-0.65)--(3.4,0.65);
+ \fill[blue] (3.4,0.65) circle(2.8pt) node[right=4pt,ink] {$3$};
+ \fill[blue] (3.4,-0.65) circle(2.8pt) node[right=4pt,ink] {$4$};
+ \node[below,blue] at (3.4,-1.3) {\sizeat{9}{11}qubit block};
+ % Isolated 5, 6
+ \draw[gold!30,fill=gold!8,rounded corners=6pt] (5.1,-1.2) rectangle (8.7,1.2);
+ \fill[gold] (6.1,0) circle(2.8pt) node[above=5pt,ink] {$5$};
+ \fill[gold] (7.7,0) circle(2.8pt) node[above=5pt,ink] {$6$};
+ \node[below,gold] at (6.9,-1.3) {\sizeat{9}{11}classical scalars};
+\end{scope}
+\end{fig}
+\captionline{Theorem 5.1: A matching graph on $n=6$ vertices. Because qubit distributions always integrate (Plate 2) and weights $p_c$ evolve classically, the full $(n-1)$-dimensional leaf exists for every symmetric Petz metric.}
+\medskip
+On each qubit edge $e$, the transverse linearized coordinate $d_e=(H(r_e)\hat{v}_e)_\perp$ is invariant along the leaf, fixing a clean radial factor $\eta_e=\sqrt{1-|d_e|^2/H(\infty)^2}\in(0,1]$.
+\end{panel}\hfill
+\begin{panel}
+\sub{Exact convex expectation regions}{exact example}
+For a qutrit leaf with one edge $\{1,2\}$ and one isolated level $\{3\}$, the expectation image $u(L)$ inside the probability simplex $\Delta_2$ is an explicit convex triangle.
+\begin{fig}
+% Probability simplex Delta_2: vertices (0,0), (4.6,0), (2.3,3.98)
+\begin{scope}[shift={(3.6,0.65)}]
+ \coordinate (V1) at (0,0);
+ \coordinate (V2) at (4.6,0);
+ \coordinate (V3) at (2.3,3.98);
+ % Outer simplex (H(inf) = inf: full simplex for BKM / f_q)
+ \fill[blue!8] (V1)--(V2)--(V3)--cycle;
+ \draw[solidline,line width=1.3pt] (V1)--(V2)--(V3)--cycle;
+ % Truncated inner triangle (eta = 0.65 for harmonic mean with d != 0)
+ % Edge 1-2 truncated to [(1-eta)/2, (1+eta)/2] = [0.175, 0.825]
+ \coordinate (T1) at ({0.175*4.6},0);
+ \coordinate (T2) at ({0.825*4.6},0);
+ \fill[red!12] (T1)--(T2)--(V3)--cycle;
+ \draw[highlight,line width=1.35pt,dashed] (T1)--(T2)--(V3)--cycle;
+ % Center c
+ \fill[ink] (2.3,1.33) circle(2.5pt) node[right=4pt] {$c$};
+ % Vertex labels
+ \node[below left] at (V1) {$e_1$};
+ \node[below right] at (V2) {$e_2$};
+ \node[above] at (V3) {$e_3$};
+ \node[right,blue] at (3.7,2.45) {\sizeat{9.5}{11.5}$H(\infty)=\infty$ (full $\Delta_2$)};
+ \node[right,red] at (4.0,1.45) {\sizeat{9.5}{11.5}$H(\infty)<\infty$ ($\eta<1$)};
+\end{scope}
+\end{fig}
+\captionline{Exact expectation image in $\Delta_2$ for one edge $\{1,2\}$ plus spectator $3$. When $H(\infty)=\infty$ (BKM and all $f_q$), the leaf fills the entire open simplex; when $H(\infty)<\infty$, off-center leaves shrink by $\eta<1$ along the edge.}
+\medskip
+In general dimension $n$, the expectation image is the open polytope cut out by $|u_i-u_j|<\eta_e(u_i+u_j)$ on every edge $e=ij$, always containing the determinant center $c$.
+\end{panel}
+\takeaway{Theorem 5.1: Matching coherence graphs produce global convex expectation polytopes for every symmetric Petz metric.}
+
+% ==================== PLATE 6 ====================
+\plate{6}{UNCONDITIONAL ALL-$n$ OBSTRUCTION}{Zero-free eigenframes rule out every regular connected point in all $n\ge 3$}
+{Simple spectrum and zero-free eigenframes are open and dense on every connected-coherence diagonal-score leaf, eliminating all regular points outside $\{f_q\}$.}
+\begin{panel}
+\sub{Zero entries cannot persist}{local argument}
+Suppose an eigenframe entry $M_{ai}=|U_{ai}|^2$ vanishes identically on a nonempty open simple-spectrum set $N'\subset L$. Partition $\{1,\ldots,n\}=Z_i\sqcup S_i$ by $M_{ai}\equiv 0$ vs. $M_{bi}>0$.
+\begin{fig}
+% Block-diagonal matrix W^(i) on Z_i (+) S_i
+\begin{scope}[shift={(1.2,0.8)}]
+ \node[above] at (2.0,3.6) {\sizeat{10}{12}$W^{(i)}=\sum_{j\neq i}k(s_j-s_i)u_j u_j^*$};
+ \draw[secondary] (0.3,0.4) rectangle (3.7,3.5);
+ % Z_i block (top left)
+ \fill[red!12] (0.3,2.2) rectangle (1.6,3.5);
+ \node[red] at (0.95,2.85) {$Z_i$};
+ % S_i block (bottom right)
+ \fill[blue!10] (1.6,0.4) rectangle (3.7,2.2);
+ \node[blue] at (2.65,1.3) {$S_i$};
+ % Off-diagonal zeros
+ \node[secondary] at (2.65,2.85) {\bfseries $0$};
+ \node[secondary] at (0.95,1.3) {\bfseries $0$};
+ \draw[secondary,dashed] (1.6,0.4)--(1.6,3.5) (0.3,2.2)--(3.7,2.2);
+\end{scope}
+\draw[->,secondary,line width=1.1pt] (5.3,2.75)--(6.3,2.75);
+\node[anchor=west,align=left] at (6.5,3.55) {\sizeat{9.5}{11.5}$k$ strictly injective on $\mathbb{R}\setminus\{0\}$};
+\node[anchor=west,align=left,blue] at (6.5,2.85) {\sizeat{9.5}{11.5}$\Rightarrow$ simple spectrum for $W^{(i)}$};
+\node[anchor=west,align=left,red] at (6.5,2.15) {\sizeat{9.5}{11.5}$\Rightarrow$ $\sigma'$ block-diagonal on $Z_i\sqcup S_i$};
+\node[anchor=west,align=left,ink] at (6.5,1.45) {\sizeat{9.5}{11.5}connected $\Gamma(\sigma')\Rightarrow Z_i=\emptyset$};
+\end{fig}
+\captionline{Lemma 5.3: Differentiating $e_a^*P_i e_b\equiv 0$ along $F_{E_{bb}-I/n}$ yields $-M_{bi}W^{(i)}_{ab}=0$, forcing $W^{(i)}$ to be block-diagonal on $Z_i\sqcup S_i$.}
+\medskip
+Strict monotonicity and oddness of $k$ (Lemma 3.1) make all $n$ eigenvalues of $W^{(i)}$ distinct at every simple-spectrum point, so $Z_i=\emptyset$ and zero-free eigenframes are open and dense on all of $L$.
+\end{panel}\hfill
+\begin{panel}
+\sub{Ratio classes break every regular point}{local argument}
+At a regular zero-free point $\sigma'$, pick generic gaps so $c^{(ij)}_l=C(s_i-s_l,s_l-s_j)+h(s_i-s_j)$ ($l\neq i,j$) are nonzero and distinct. Vanishing of $[F_A,F_B]$ forces $X^{(ij)}=\sum_{l\neq i,j}c^{(ij)}_l u_l u_l^*$ to be block-diagonal on the ratio classes $B_1,\ldots,B_K$ of $M_{ai}/M_{aj}$.
+\begin{fig}
+% Two cases: K=1 vs K>=2
+\begin{scope}[shift={(0.5,0.75)}]
+ % K=1 box
+ \draw[blue!35,fill=blue!6,rounded corners=5pt] (0,2.2) rectangle (5.25,4.1);
+ \node[anchor=west,blue] at (0.3,3.55) {\bfseries Case $K=1$};
+ \node[anchor=west] at (0.3,2.85) {\sizeat{9.5}{11.5}cols $i,j$ of $M$ equal $\Rightarrow\det M=0$};
+ % K>=2 box
+ \draw[red!35,fill=red!6,rounded corners=5pt] (5.65,2.2) rectangle (11.35,4.1);
+ \node[anchor=west,red] at (5.95,3.55) {\bfseries Case $K\ge 2$};
+ \node[anchor=west] at (5.95,2.85) {\sizeat{9.5}{11.5}$u_l$ ($l\neq i,j$) supported in one $B_r$};
+ % Contradiction arrows down
+ \draw[->,red,line width=1.2pt] (2.62,2.1)--(2.62,1.25);
+ \draw[->,red,line width=1.2pt] (8.5,2.1)--(8.5,1.25);
+ \node[red] at (2.62,0.9) {\sizeat{9.5}{11.5}contradicts regularity};
+ \node[red] at (8.5,0.9) {\sizeat{9.5}{11.5}contradicts zero-free $U$};
+\end{scope}
+\end{fig}
+\captionline{Theorem 5.4: Because $n\ge 3$, at least one eigenvector $u_l$ ($l\neq i,j$) exists. When $K\ge 2$, every block $B_r$ is proper, forcing $u_l$ to vanish outside $B_r$---contradicting that $U$ is zero-free.}
+\medskip
+Together with Lemma 5.3, this eliminates every regular connected-coherence point in all dimensions $n\ge 3$ with no extra zero-pattern hypothesis.
+\end{panel}
+\takeaway{Theorem 5.4: For every $n\ge 3$ and $f\notin\{f_q\}$, no connected-coherence diagonal-score leaf can contain any regular point.}
+
+% ==================== PLATE 7 ====================
+\plate{7}{BOUNDARIES AND NONCOMMUTING RIGIDITY}{Qubit truncation and two-exponent rigidity complete the picture}
+{On qubits, the integral of $f(t)/t$ near zero decides whether off-center leaves fill the Bloch ball; for noncommuting planes, two passing power exponents force all of $(0,1]$.}
+\begin{panel}
+\sub{A qubit leaf can miss an outer annulus}{exact example}
+On $\mathcal{S}_2$, $y=H(r)\hat{n}$ maps the Bloch ball onto the ball of radius $H(\infty)$, turning every score leaf into a parallel section $y_\perp=d$ of expectation radius $\sqrt{1-|d|^2/H(\infty)^2}$.
+\begin{fig}
+% Exact Bloch disk cross-section: radius 1 (blue) vs harmonic off-center d=1.2 -> sqrt(1 - 1.44/4) = 0.8 (red)
+\begin{scope}[shift={(5.8,2.7)}]
+ \fill[blue!8] (0,0) circle(2.15cm);
+ \draw[solidline,line width=1.35pt] (0,0) circle(2.15cm);
+ \fill[red!12] (0,0) circle(1.72cm);
+ \draw[highlight,line width=1.4pt,dashed] (0,0) circle(1.72cm);
+ \fill[ink] (0,0) circle(2.2pt);
+ \draw[->,blue] (0,0)--(45:2.15cm) node[above right,blue] {\sizeat{9.5}{11.5}$R=1$ (BKM, $f_q$)};
+ \draw[->,red] (0,0)--(-35:1.72cm);
+ \node[anchor=west,red] at (2.25,-1.2) {\sizeat{9.5}{11.5}$R=0.8$ (harmonic, $|d|=1.2$)};
+ \node[left,secondary] at (-2.35,0.5) {\sizeat{9}{11}missed};
+ \node[left,secondary] at (-2.35,0.0) {\sizeat{9}{11}annulus};
+\end{scope}
+\end{fig}
+\captionline{Proposition 6.3: Exact expectation disk for a qubit plane. For the harmonic mean, $H(\infty)=2$, so an off-center leaf at $|d|=1.2$ reaches only radius $\sqrt{1-1.2^2/4}=0.8$.}
+\medskip
+Every qubit leaf fills the full expectation interior if and only if $\int_0^{1/2}\frac{f(t)}{t}\,dt=\infty$ (satisfied by BKM and all $f_q$, failed by the harmonic mean).
+\end{panel}\hfill
+\begin{panel}
+\sub{Two exponents force all of $(0,1]$}{exact example}
+For a two-dimensional noncommuting score space $P=\mathrm{span}\{A,B\}$, tangency at $q\in(0,1]$ requires $H_q=-\tanh(\frac{q}{2}\mathrm{ad}_L)D\in P\cap L^\perp$ (1-dimensional).
+\begin{fig}
+% Exact plot of tanh(0.2 x) / tanh(0.5 x) on x in [0, 4] -> px in [1.3, 11.3], py in [1.0, 4.7]
+\draw[axis] (1.3,1.0)--(11.7,1.0) node[right] {$x$};
+\draw[axis] (1.3,1.0)--(1.3,4.85) node[above] {\sizeat{9.5}{11.5}$\frac{\tanh(q_1 x/2)}{\tanh(q_2 x/2)}$};
+\foreach \val/\lbl in {0.4/{$0.4$},0.6/{$0.6$},0.8/{$0.8$}}{
+ \draw[secondary] (1.2,{1.0+5.0*(\val-0.3)})--(1.4,{1.0+5.0*(\val-0.3)});
+ \node[left,secondary] at (1.15,{1.0+5.0*(\val-0.3)}) {\sizeat{9}{11}\lbl};}
+\foreach \x in {1,2,3,4}{
+ \draw[secondary] ({1.3+2.5*\x},0.92)--({1.3+2.5*\x},1.08);
+ \node[below,secondary] at ({1.3+2.5*\x},0.9) {\sizeat{9}{11}$\x$};}
+% Exact curve for q1=0.4, q2=1.0
+\draw[solidline,line width=1.5pt,domain=0.05:4,samples=81,smooth]
+ plot ({1.3+2.5*\x},{1.0+5.0*(tanh(0.2*\x)/tanh(0.5*\x)-0.3)});
+\fill[blue] (1.3,{1.0+5.0*(0.4-0.3)}) circle(2.3pt);
+% Horizontal line hitting only ONE x
+\draw[highlight,dashed,line width=1.2pt] (1.3,{1.0+5.0*(0.55-0.3)})--(11.2,{1.0+5.0*(0.55-0.3)});
+\fill[red] ({1.3+2.5*2.55},{1.0+5.0*(0.55-0.3)}) circle(2.6pt) node[below right,red] {\sizeat{9.5}{11.5}unique active gap};
+\node[above left,blue] at (11.3,3.15) {\sizeat{9.5}{11.5}$q_1=0.4,\; q_2=1$};
+\end{fig}
+\captionline{Proposition 6.2: Exact ratio $\tanh(0.2x)/\tanh(0.5x)$ on $x\in(0,4]$. Strict monotonicity allows at most one active spectral gap $x=|s_i-s_j|$ whenever $q_1\neq q_2$ both pass.}
+\medskip
+With only one active gap, all $H_q$ are proportional and every $q\in(0,1]$ passes. Hence the passing set for any 2D score plane is $\emptyset$, a singleton $\{q_0\}$, or $(0,1]$---and all three occur in $n=3$.
+\end{panel}
+\takeaway{Global compactness, flat two-gap curvature, and zero-free eigenframes unify quantum exponential families.}
+
+\end{document}
