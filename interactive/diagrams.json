@@ -3,8 +3,20 @@
     "figure": "fig:coherence-graphs",
     "caption": "Coherence graphs on three levels for fixed commuting diagonal scores. Solid edges mark nonzero off-diagonal entries; the open circle marks an isolated vertex, the dashed box marks a decoupled 2x2 block, and the dashed segment marks a zero entry. Outside the power and BKM family, every connected graph obstructs a local leaf."
   },
+  "retraction": {
+    "figure": "fig:retraction-vs-spiral",
+    "caption": "Inward determinant compactness on faithful density matrices versus the four-dimensional affine separation counterexample. On S_n, E_s(p) increases log det onto c(p) in B; without inward compactness, simply connected leaves wrap infinitely over expectation coordinates."
+  },
+  "curvature": {
+    "figure": "fig:curvature-family",
+    "caption": "Exact bracket curvature h(r) = k'(r) + k(r)^2 on r in [0, 4]. The shaded band [0, 1/4] is foliated by flat lines h_q = q^2/4 of the BKM and power family; every other symmetric Petz metric curves away, illustrated by the harmonic mean."
+  },
   "regions": {
     "figure": "fig:expectation-regions",
     "caption": "Exact expectation regions when H(infinity) is finite: a strictly smaller open triangle inside the qutrit simplex for a single-edge block slice (left), and a strictly smaller open disk missing an outer annulus for an off-center qubit leaf (right), both retracting radially to their unique determinant maximizer c."
+  },
+  "rigidity": {
+    "figure": "fig:two-exponent-rigidity",
+    "caption": "Strict monotonicity of tanh(q_1 x / 2) / tanh(q_2 x / 2) on x in (0, 4]. Proportionality of H_{q_1} and H_{q_2} allows at most one active spectral gap whenever two distinct power exponents pass, forcing all of (0, 1] to pass."
   }
 }

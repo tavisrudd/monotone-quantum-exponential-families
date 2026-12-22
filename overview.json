@@ -4,6 +4,12 @@
     "title": "One missing coherence changes everything",
     "text": "For commuting diagonal scores on three levels outside the power family, an isolated level decouples a two-by-two block and integrates for every metric. Add one more off-diagonal coherence to connect the graph and no local leaf survives — see [the all-state classification](result:thm:all-state-qutrit) and [the exact expectation regions](result:thm:matching-leaves)."
   },
+  "guides": [
+    {
+      "pdf": "visual_proof/monotone_visual_proof.pdf",
+      "text": "Visual guide in seven plates"
+    }
+  ],
   "results": [
     [
       "thm:global-det-retraction",

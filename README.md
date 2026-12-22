@@ -56,7 +56,7 @@ When does a fixed subspace of Hermitian scores integrate to an autoparallel quan
 
 <a id="proof-plate-7" name="proof-plate-7"></a><a name="user-content-proof-plate-7"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 7. Off-center qubit leaves miss an outer annulus whenever H(infinity) is finite, and strict monotonicity of tanh(q_1 x/2)/tanh(q_2 x/2) forces two passing power exponents to pass on all of (0, 1].](visual_proof/pages/page-8.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=8)
+[![Plate 7. Off-center qubit leaves miss an outer annulus whenever H(infinity) is finite, and strict monotonicity of tanh(q_1 x/2)/tanh(q_2 x/2) forces two passing power exponents to pass on all positive exponents up to 1.](visual_proof/pages/page-8.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=8)
 
 </details>
 

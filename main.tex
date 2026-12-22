@@ -5,6 +5,12 @@
 \usepackage{lmodern,microtype}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{tikz,float}
+\usetikzlibrary{arrows.meta}
+\definecolor{waInk}{HTML}{282820}
+\definecolor{waBlue}{HTML}{254C87}
+\definecolor{waRust}{HTML}{AD3D28}
+\definecolor{waOchre}{HTML}{94712B}
+\definecolor{waMuted}{HTML}{514F45}
 \tikzset{every picture/.style={scale=.82},every node/.style={font=\fontfamily{stix2}\mdseries\footnotesize\selectfont}}
 \usepackage[hidelinks,pdfusetitle]{hyperref}
 \hypersetup{pdfsubject={Quantum exponential families for Petz monotone metrics},
@@ -111,6 +117,8 @@ Fix a basis $A_1,\ldots,A_d$ of $P$, write $u(\rho)=(\operatorname{Tr}(\rho A_i)
 and let $\mathcal{B}=u^{-1}(0)\subset\mathcal{S}_n$.
 
 \begin{theorem}[Global determinant retraction]\label{thm:global-det-retraction}
+\ReaderPlate{1}
+\ReaderInteractive{retraction}
 For every normalized symmetric Petz monotone metric $g_f$ and every real score
 subspace $P$ on $\mathcal{S}_n$, there exists a real-analytic retraction
 $c:\mathcal{S}_n\to\mathcal{B}$ such that $(c,u)$ is a real-analytic
@@ -147,6 +155,8 @@ diagonal matrix unit, and write $E_{11},E_{22}$ for their traceless projections
 in $P$.
 
 \begin{theorem}[Single commuting witness and every-state classification]\label{thm:single-witness}
+\ReaderPlate{2}
+\ReaderInteractive{curvature}
 \uses{eq:power-family}\ReaderCites{CDN22}
 Let $f$ be a normalized symmetric operator monotone function. The following
 four conditions are equivalent:
@@ -189,6 +199,7 @@ fixed commuting qutrit scores. For any $\rho\in\mathcal{S}_n$, define its
 between distinct $a,b$ whenever $\rho_{ab}\neq 0$.
 
 \begin{theorem}[All-state commuting qutrit classification]\label{thm:all-state-qutrit}
+\ReaderPlate{3}
 \uses{eq:power-family}
 Let $P$ be the two-dimensional space of real diagonal $3\times 3$ scores modulo
 scalars, and let $f$ be a normalized symmetric operator monotone function. For
@@ -339,8 +350,10 @@ connected, closed, simply connected graph over $(a,b)$ and a maximal leaf, yet
 $u$ covers $\mathbb{R}^2\setminus\{c_0\}$ infinitely often via $b\mapsto b+2\pi$.
 Radial lifting toward $u=0$ on the leaf $c_0=0$ sends $a\to-\infty$. Thus even
 global affine coordinates, simple connectivity, and universal involutivity
-cannot replace the inward compactness of~\eqref{eq:inward-det-increase}.
+cannot replace the inward compactness of~\eqref{eq:inward-det-increase}
+(Figure~\ref{fig:retraction-vs-spiral}).
 \end{example}
+\input{retraction-vs-spiral}
 
 \section{Two-gap brackets, single witness, and finite Lie closure}\label{sec:two-gap}
 \ReaderFocus{thm:single-witness}
@@ -530,6 +543,7 @@ independent on any ray transverse to axis $j$, contradicting finite dimension.
 Hence $h$ is constant and $f=f_q$.
 \end{proof}
 \proves{thm:single-witness}\uses{eq:power-family,eq:witness-state,lem:two-gap-bracket}
+\input{curvature-family}
 
 \begin{remark}[Corollaries recovering prior theorems]\label{rem:prior-corollaries}
 \uses{thm:single-witness,eq:power-bracket,eq:k-h-def,lem:two-gap-bracket}\ReaderCites{NF26,GS00}
@@ -765,6 +779,7 @@ and a visible pair of order $m$ escapes at length $m+2$.
 \end{proof}
 
 \begin{proposition}[Arbitrary detection delays and finite-query limit]\label{prop:all-delays}
+\ReaderPlate{4}
 \uses{eq:witness-state,thm:exact-length}
 At the fixed commuting witness $\rho_*$ of~\eqref{eq:witness-state}, for every
 integer $m\ge 0$ there exists a normalized symmetric operator monotone function
@@ -825,6 +840,7 @@ into blocks $\rho=\bigoplus_c B_c$ with masses $p_c=\operatorname{Tr}(B_c)>0$
 and normalized blocks $\sigma_c=B_c/p_c$.
 
 \begin{theorem}[Matching-graph global leaves and three-vertex obstruction]\label{thm:matching-leaves}
+\ReaderPlate{5}
 \uses{thm:all-state-qutrit,thm:global-det-retraction,lem:k-decreasing}
 \begin{enumerate}
 \item If $f$ lies outside $\{f_q:0\le q\le 1\}$ and $\Gamma(\rho)$ has a
@@ -986,6 +1002,7 @@ all $a,i$ on $N'$, proving density.
 \proves{lem:zero-free-dense}\uses{lem:simple-spectrum,lem:k-decreasing,eq:score-field,eq:k-h-def,lem:two-gap-bracket}
 
 \begin{theorem}[Unconditional higher-dimensional regular obstruction]\label{thm:higher-n-regular}
+\ReaderPlate{6}
 \uses{lem:zero-free-dense,lem:two-gap-bracket}
 Fix $n\ge 3$ and assume $f$ is outside $\{f_q:0\le q\le 1\}$. Let $L$ be a
 connected local integral manifold of $F_P$ through a faithful state $\rho$
@@ -1077,6 +1094,8 @@ $\rho$ (and curvature vanishes everywhere since $\nabla^{(f)}$ is flat).
 \end{proof}
 
 \begin{proposition}[Two-exponent rigidity across power metrics]\label{prop:two-exponents}
+\ReaderPlate{7}
+\ReaderInteractive{rigidity}
 \uses{eq:power-family,eq:power-bracket}
 Fix $\rho\in\mathcal{S}_n$ and a two-dimensional score subspace
 $P\subset\mathrm{Herm}_0(n)$ (allowing $F_P(\rho)$ to vary with $q$). The set
@@ -1149,6 +1168,7 @@ realizes the empty set (tangency holds iff $\lambda_+\lambda_-=\lambda_a^2$,
 which fails for all permutations of $1,2,6$), and any state commuting with
 $J_z$ realizes $(0,1]$.
 \end{proof}
+\input{two-exponent-rigidity}
 
 \begin{proposition}[Exact qubit expectation boundary]\label{prop:qubit-boundary}
 \uses{eq:H-radial,lem:k-decreasing}

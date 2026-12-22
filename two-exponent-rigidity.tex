@@ -1,0 +1,31 @@
+\ReaderFigure{Exact plot of the hyperbolic tangent ratio for power exponents 0.4 and 1 on positive spectral gaps up to 4. Strict monotonicity forces any horizontal line to intersect the curve at most once, allowing at most one active spectral gap whenever two distinct power exponents both pass for a two-dimensional noncommuting score plane.}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[>=Stealth,line cap=round,line join=round]
+  % Axes: x in [0, 4] -> px in [0, 8.8] (scale 2.2), y in [0.3, 0.85] -> py = 5.6*(y - 0.3)
+  \draw[waMuted,thin,->] (0,0) -- (9.2,0) node[right,waInk] {$x$};
+  \draw[waMuted,thin,->] (0,0) -- (0,3.25) node[above,waInk] {$\tanh(q_1 x/2)/\tanh(q_2 x/2)$};
+  \foreach \val/\lbl in {0.4/{$0.4$},0.6/{$0.6$},0.8/{$0.8$}}{
+    \draw[waMuted,thin] (-0.08,{5.6*(\val-0.3)}) -- (0.08,{5.6*(\val-0.3)});
+    \node[left,waMuted] at (-0.12,{5.6*(\val-0.3)}) {\lbl};
+  }
+  \foreach \x in {1,2,3,4}{
+    \draw[waMuted,thin] ({2.2*\x},-0.07) -- ({2.2*\x},0.07);
+    \node[below,waMuted] at ({2.2*\x},-0.09) {$\x$};
+  }
+  \draw[waBlue,line width=1.4pt,domain=0.05:4,samples=81,smooth]
+    plot ({2.2*\x},{5.6*(tanh(0.2*\x)/tanh(0.5*\x)-0.3)});
+  \fill[waBlue] (0,{5.6*(0.4-0.3)}) circle (2.1pt);
+  \draw[waRust,dashed,line width=1.15pt] (0,{5.6*(0.55-0.3)}) -- (8.8,{5.6*(0.55-0.3)});
+  \fill[waRust] ({2.2*2.55},{5.6*(0.55-0.3)}) circle (2.4pt);
+  \node[below right,waRust] at ({2.2*2.55+0.12},{5.6*(0.55-0.3)-0.08}) {unique active gap};
+  \node[above left,waBlue] at (8.8,2.28) {$q_1=0.4,\; q_2=1$};
+\end{tikzpicture}
+\caption{Strict monotonicity of $\tanh(q_1 x/2)/\tanh(q_2 x/2)$ on
+$x\in(0,\infty)$ (shown for $q_1=0.4$, $q_2=1$). When two distinct power
+exponents $q_1\neq q_2$ both pass for a two-dimensional noncommuting score
+plane, proportionality of $H_{q_1}$ and $H_{q_2}$ restricts all active spectral
+gaps $x=|s_i-s_j|$ to a single horizontal level, forcing every $q\in(0,1]$ to
+pass (Proposition~\ref{prop:two-exponents}).}
+\label{fig:two-exponent-rigidity}
+\end{figure}

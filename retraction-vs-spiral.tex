@@ -1,0 +1,44 @@
+\ReaderFigure{Two-panel geometric comparison of Theorem 2.1 and Example 2.2. Left: on the faithful state manifold, the inward radial flow scales expectations toward zero while strictly increasing log det, landing at the unique determinant center c(p) on the zero-expectation slice B. Right: in Example 2.2 on four-dimensional Euclidean space, the expectation spiral wraps infinitely many times around the base point despite local full rank, simple connectivity, and universal involutivity.}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[>=Stealth,line cap=round,line join=round]
+% Left panel: inward determinant retraction
+\begin{scope}[shift={(0,0)}]
+  \fill[waBlue,fill opacity=0.08] (-0.5,-1.55) rectangle (0.5,1.55);
+  \draw[waBlue,line width=1.2pt] (0,-1.55) -- (0,1.55);
+  \node[above,waBlue] at (0,1.58) {$\mathcal{B}=u^{-1}(0)$};
+  \foreach \rx/\ry in {0.8/0.48,1.6/0.85,2.45/1.22}{
+    \draw[waMuted,dashed,line width=0.55pt] (0,0) ellipse (\rx cm and \ry cm);
+  }
+  \node[waMuted] at (2.25,1.42) {contours of $\log\det$};
+  \draw[waBlue,line width=1.2pt] (0,0) .. controls (1.5,0.28) and (3.0,-0.25) .. (4.4,0.18);
+  \node[above,waBlue] at (3.95,0.25) {fiber $c^{-1}(c(p))$};
+  \draw[waRust,->,line width=1.25pt] (3.65,0.03) -- (2.1,0.02);
+  \draw[waRust,->,line width=1.25pt] (1.85,0.02) -- (0.3,0.01);
+  \node[below,waRust] at (2.1,-0.22) {$E_s(p)$, $\log\det\uparrow$};
+  \fill[waInk] (3.9,0.06) circle (2.2pt) node[below right] {$p$};
+  \fill[waRust] (0,0) circle (2.5pt) node[left=3pt,waRust] {$c(p)$};
+  \node[align=center,waInk] at (1.95,-2.05) {\textbf{Inward retraction on $\mathcal{S}_n$}\\Compact sublevels force global $u$};
+\end{scope}
+% Right panel: 4D spiral counterexample
+\begin{scope}[shift={(8.4,0)}]
+  \draw[waMuted,thin,->] (-2.25,0) -- (2.35,0) node[right,waInk] {$u_1$};
+  \draw[waMuted,thin,->] (0,-1.5) -- (0,1.55) node[above,waInk] {$u_2$};
+  \draw[waBlue,line width=1.15pt,domain=0:620,samples=140,smooth]
+    plot ({0.14*exp(0.0042*\x)*cos(\x)},{0.14*exp(0.0042*\x)*sin(\x)});
+  \draw[waOchre,densely dashed,line width=1.0pt,domain=0:540,samples=120,smooth]
+    plot ({0.52+0.13*exp(0.0042*\x)*cos(\x)},{0.2+0.13*exp(0.0042*\x)*sin(\x)});
+  \fill[waRust] ({0.14*exp(0.0042*360)},0) circle (2.3pt);
+  \node[below right,waRust] at ({0.14*exp(0.0042*360)+0.22},-0.22) {$b,\;b+2\pi$};
+  \fill[waInk] (0,0) circle (1.8pt) node[below left] {$c_0$};
+  \node[align=center,waInk] at (0,-2.05) {\textbf{Four-dimensional spiral in $\mathbb{R}^4$}\\Spirals wrap infinitely over $u$};
+\end{scope}
+\end{tikzpicture}
+\caption{Inward determinant compactness (Theorem~\ref{thm:global-det-retraction})
+versus the four-dimensional affine separation counterexample
+(Example~\ref{ex:affine-separation}). On $\mathcal{S}_n$, the inward flow
+$E_s(p)$ stays in compact $\log\det$-sublevels and retracts onto the unique
+center $c(p)\in\mathcal{B}$; without inward compactness, simply connected
+maximal leaves can wrap infinitely many times over expectation coordinates.}
+\label{fig:retraction-vs-spiral}
+\end{figure}
