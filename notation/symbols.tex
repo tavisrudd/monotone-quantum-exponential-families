@@ -7,10 +7,6 @@
   {Petz monotone metric}{Riemannian metric}
   {Normalized symmetric monotone metric on faithful density matrices determined by the operator monotone function $f$.}
   {}{paper-start}
-\ReaderSymbol{paper-start}{f}
-  {Operator monotone function}{Function $(0,\infty)\to(0,\infty)$}
-  {Normalized symmetric operator monotone function satisfying $f(1)=1$ and $t f(1/t)=f(t)$.}
-  {}{paper-start}
 \ReaderSymbol{paper-start}{F_A}
   {Expectation gradient field}{Vector field on $\mathcal{S}_n$}
   {The $g_f$-gradient of the linear expectation functional $\rho\mapsto\operatorname{Tr}(\rho A)$, given by $J_\rho A - \operatorname{Tr}(\rho A)\rho$.}
@@ -51,7 +47,6 @@
 % sec:intro
 \ReaderUse{sec:intro}{paper-start}{n}
 \ReaderUse{sec:intro}{paper-start}{g_f}
-\ReaderUse{sec:intro}{paper-start}{f}
 \ReaderUse{sec:intro}{paper-start}{F_A}
 \ReaderUse{sec:intro}{paper-start}{P}
 \ReaderUse{sec:intro}{paper-start}{F_P}
@@ -61,6 +56,10 @@
 \ReaderUse{sec:intro}{paper-start}{E_{22}}
 \ReaderUse{sec:intro}{paper-start}{f_q}
 \ReaderUse{sec:intro}{paper-start}{q}
+\ReaderSymbol{sec:intro}{f}
+  {Operator monotone function}{Function $(0,\infty)\to(0,\infty)$}
+  {Normalized symmetric operator monotone function satisfying $f(1)=1$ and $t f(1/t)=f(t)$.}
+  {}{sec:intro}
 \ReaderSymbol{sec:intro}{\mathcal{S}_n}
   {Faithful state manifold}{Real-analytic manifold}
   {Manifold of positive definite Hermitian $n\times n$ matrices with trace one.}
@@ -141,10 +140,6 @@
   {Hermitian score}{Hermitian matrix}
   {Observable defining the linear expectation $u_A(\rho)=\operatorname{Tr}(\rho A)$ and gradient field $F_A$.}
   {}{sec:intro}
-\ReaderSymbol{sec:intro}{B}
-  {Hermitian score}{Hermitian matrix}
-  {Second score observable paired with $A$ in a Lie bracket.}
-  {}{sec:intro}
 \ReaderSymbol{sec:intro}{F_B}
   {Second gradient field}{Vector field on $\mathcal{S}_n$}
   {Expectation gradient field associated with the score $B$.}
@@ -186,12 +181,12 @@
   {Last element of a chosen real basis of $P$.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{u}
-  {Expectation map}{Linear map $\mathcal{S}_n\to\mathbb{R}^d$}
-  {Vector of expectations $(\operatorname{Tr}(\rho A_i))_{i=1}^d$ for a basis of $P$.}
+  {Expectation map}{Affine map $\mathcal{S}_n\to\mathbb{R}^d$}
+  {Restriction to $\mathcal{S}_n$ of the linear map $\rho\mapsto(\operatorname{Tr}(\rho A_i))_{i=1}^d$ for a basis of $P$.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{d}
-  {Dimension of score space}{Positive integer}
-  {Real dimension $\dim P$ of the score subspace.}
+  {Dimension of score space}{Nonnegative integer}
+  {Real dimension $\dim P$ of the score subspace (allowing $P=\{0\}$ with $d=0$).}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{\mathbb{R}}
   {Real numbers}{Field}
@@ -202,8 +197,8 @@
   {Level set $u^{-1}(0)$ of states with zero expectation on $P$.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{b}
-  {Base point in zero slice}{Faithful density matrix}
-  {Element of the zero-expectation slice $\mathcal{B}=u^{-1}(0)$, or second vertex index in $\Gamma(\rho)$.}
+  {Base point or vertex index}{Faithful density matrix or integer in $\{1,\ldots,n\}$}
+  {Element of the zero-expectation slice $\mathcal{B}=u^{-1}(0)$, or second vertex index in the coherence graph $\Gamma(\rho)$.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{X_v}
   {Horizontal expectation lift}{Vector field in $F_P$}
@@ -244,11 +239,10 @@
 
 % sec:global
 \ReaderUse{sec:global}{paper-start}{n}
-\ReaderUse{sec:global}{paper-start}{f}
+\ReaderUse{sec:global}{sec:intro}{f}
 \ReaderUse{sec:global}{paper-start}{g_f}
 \ReaderUse{sec:global}{paper-start}{P}
 \ReaderUse{sec:global}{paper-start}{F_P}
-\ReaderUse{sec:global}{paper-start}{F_A}
 \ReaderUse{sec:global}{paper-start}{\rho}
 \ReaderUse{sec:global}{paper-start}{c}
 \ReaderUse{sec:global}{sec:intro}{\mathcal{S}_n}
@@ -263,11 +257,14 @@
 \ReaderUse{sec:global}{sec:intro}{u}
 \ReaderUse{sec:global}{sec:intro}{d}
 \ReaderUse{sec:global}{sec:intro}{\mathcal{B}}
-\ReaderUse{sec:global}{sec:intro}{b}
 \ReaderUse{sec:global}{sec:intro}{G}
 \ReaderUse{sec:global}{sec:intro}{X_v}
 \ReaderUse{sec:global}{sec:intro}{v}
 \ReaderUse{sec:global}{sec:intro}{\mathbb{R}}
+\ReaderSymbol{sec:global}{b}
+  {Base point or periodic angle}{Faithful density matrix or real angle}
+  {Base point in the zero-expectation slice $\mathcal{B}=u^{-1}(0)$, or real periodic angle coordinate in Example~\ref{ex:affine-separation}.}
+  {}{sec:global}
 \ReaderSymbol{sec:global}{F_\rho}
   {Score-to-tangent map}{Linear map $\mathbb{R}^d\to F_P(\rho)$}
   {Map $v\mapsto F_{A(v)}(\rho)$ evaluating the gradient frame at $\rho$.}
@@ -285,8 +282,8 @@
   {Time-$s$ flow of the horizontal expectation lift $X_v$.}
   {}{sec:global}
 \ReaderSymbol{sec:global}{s}
-  {Flow time parameter}{Real number in $[0,1]$}
-  {Time parameter along the inward radial trajectory $E_s(p)$.}
+  {Flow time parameter}{Real number}
+  {Time parameter along the horizontal flow $\Phi^s_v$ and inward radial trajectory $E_s(p)$ (including a neighborhood of $[0,1]$).}
   {}{sec:global}
 \ReaderSymbol{sec:global}{p}
   {Starting state}{Faithful density matrix}
@@ -351,7 +348,7 @@
 
 % sec:two-gap
 \ReaderUse{sec:two-gap}{paper-start}{n}
-\ReaderUse{sec:two-gap}{paper-start}{f}
+\ReaderUse{sec:two-gap}{sec:intro}{f}
 \ReaderUse{sec:two-gap}{paper-start}{g_f}
 \ReaderUse{sec:two-gap}{paper-start}{f_q}
 \ReaderUse{sec:two-gap}{paper-start}{q}
@@ -364,20 +361,69 @@
 \ReaderUse{sec:two-gap}{sec:intro}{\mathcal{S}_n}
 \ReaderUse{sec:two-gap}{sec:intro}{J_\rho}
 \ReaderUse{sec:two-gap}{sec:intro}{A}
-\ReaderUse{sec:two-gap}{sec:intro}{B}
 \ReaderUse{sec:two-gap}{sec:intro}{F_B}
+\ReaderUse{sec:two-gap}{sec:intro}{G}
 \ReaderUse{sec:two-gap}{sec:intro}{I}
 \ReaderUse{sec:two-gap}{sec:intro}{f_0}
 \ReaderUse{sec:two-gap}{sec:intro}{i}
-\ReaderUse{sec:two-gap}{sec:intro}{j}
 \ReaderUse{sec:two-gap}{sec:intro}{a}
-\ReaderUse{sec:two-gap}{sec:intro}{t}
 \ReaderUse{sec:two-gap}{sec:intro}{\lambda_i}
 \ReaderUse{sec:two-gap}{sec:intro}{\lambda_j}
 \ReaderUse{sec:two-gap}{sec:intro}{\rho_*}
 \ReaderUse{sec:two-gap}{sec:intro}{\mathbb{R}}
 \ReaderUse{sec:two-gap}{sec:intro}{\nabla^{(f)}}
-\ReaderUse{sec:two-gap}{sec:intro}{m}
+\ReaderSymbol{sec:two-gap}{B}
+  {Hermitian score}{Hermitian matrix}
+  {Second score observable paired with $A$ in a Lie bracket.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{A_{ij}}
+  {Score matrix entry}{Complex number}
+  {The $(i,j)$ matrix entry of $A$ in a moving eigenbasis of $\rho$.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{\sigma_x}
+  {Pauli x-matrix}{Traceless Hermitian $2\times 2$ matrix}
+  {First Pauli matrix $\begin{pmatrix}0&1\\1&0\end{pmatrix}$.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{\sigma_y}
+  {Pauli y-matrix}{Traceless Hermitian $2\times 2$ matrix}
+  {Second Pauli matrix $\begin{pmatrix}0&-\mathrm{i}\\\mathrm{i}&0\end{pmatrix}$.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{\sigma_z}
+  {Pauli z-matrix}{Traceless Hermitian $2\times 2$ matrix}
+  {Third Pauli matrix $\begin{pmatrix}1&0\\0&-1\end{pmatrix}$.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{s_1}
+  {First log eigenvalue}{Real number}
+  {Natural logarithm $\log\lambda_1$ of the first eigenvalue.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{s_2}
+  {Second log eigenvalue}{Real number}
+  {Natural logarithm $\log\lambda_2$ of the second eigenvalue.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{s_3}
+  {Third log eigenvalue}{Real number}
+  {Natural logarithm $\log\lambda_3$ of the third eigenvalue.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{F_{E_{11}}}
+  {First diagonal score field}{Vector field on $\mathcal{S}_3$}
+  {Expectation gradient field associated with the first diagonal projector $E_{11}$.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{F_{E_{22}}}
+  {Second diagonal score field}{Vector field on $\mathcal{S}_3$}
+  {Expectation gradient field associated with the second diagonal projector $E_{22}$.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{j}
+  {Matrix index or Pauli axis}{Integer or axis label in $\{x,y,z\}$}
+  {Second index labeling matrix columns or eigenvalues, or Pauli rotation axis in $R_j$.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{t}
+  {Spectral ratio or curve parameter}{Real number}
+  {Positive eigenvalue ratio argument of $f$, or real curve parameter $t\in\mathbb{R}$ in $Z=\sigma_z+t\sigma_x$.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{m}
+  {Bracket iteration count}{Positive integer}
+  {Positive integer $m\ge 1$ counting iterated Lie brackets in Remark~\ref{rem:prior-corollaries}.}
+  {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{s_i}
   {Log eigenvalue}{Real number}
   {Natural logarithm $\log\lambda_i$ of the $i$-th eigenvalue of $\rho$.}
@@ -404,7 +450,7 @@
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{r}
   {Log eigenvalue gap}{Real number}
-  {Difference $s_i-s_j$ of two log eigenvalues.}
+  {Nonzero real gap parameter $r$ (such as a log-eigenvalue difference $s_i-s_j$), or real argument of $k$ and $h$.}
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{x}
   {First spectral gap}{Real number}
@@ -415,8 +461,8 @@
   {Second argument of the two-gap kernel $C(x,y)$.}
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{C}
-  {Two-gap bracket kernel}{Real-analytic function on $\mathbb{R}^2$}
-  {Kernel $C(x,y)=k(x)k(y)-k(x+y)(k(x)+k(y))$ appearing in $[F_A,F_B]$.}
+  {Two-gap kernel, score, or constant}{Real-analytic function, matrix, or real number}
+  {Two-gap kernel $C(x,y)=k(x)k(y)-k(x+y)(k(x)+k(y))$ in $[F_A,F_B]$, traceless score $C\in P$, or real line constant in Remark~\ref{rem:prior-corollaries}.}
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{V}
   {Moving eigenframe}{Unitary $n\times n$ matrix}
@@ -444,7 +490,7 @@
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{M}
   {Squared-modulus matrix}{Doubly stochastic $n\times n$ matrix}
-  {Matrix with entries $M_{ai}=|U_{ai}|^2$; its transpose gives the differential of log eigenvalues on diagonal scores.}
+  {Matrix with entries $M_{ai}=|U_{ai}|^2$; its transpose gives the differential of log eigenvalues on diagonal scores modulo $\mathbb{R}\mathbf{1}$, namely $M^T a - (\lambda^T M^T a)\mathbf{1}$.}
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{c}
   {Constant curvature value}{Real constant}
@@ -463,8 +509,8 @@
   {Real span $\mathrm{span}[P,P]$ of commutators of scores in $P$.}
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{D}
-  {Skew-Hermitian commutator}{Matrix in $K$}
-  {Element of $K=\mathrm{span}[P,P]$ (or $\mathfrak{so}(n)$ in the real-symmetric slice).}
+  {Directional derivative or skew commutator}{Differential operator or matrix in $K$}
+  {Ordinary directional derivative operator on $\mathcal{S}_n$, or skew-Hermitian commutator in $K=\mathrm{span}[P,P]$ (or $\mathfrak{so}(n)$ in the real-symmetric slice).}
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{E_{ij}}
   {Off-diagonal matrix unit}{$n\times n$ matrix}
@@ -521,60 +567,131 @@
 
 % sec:qutrit
 \ReaderUse{sec:qutrit}{paper-start}{n}
-\ReaderUse{sec:qutrit}{paper-start}{f}
+\ReaderUse{sec:qutrit}{sec:intro}{f}
 \ReaderUse{sec:qutrit}{paper-start}{f_q}
 \ReaderUse{sec:qutrit}{paper-start}{q}
 \ReaderUse{sec:qutrit}{paper-start}{P}
 \ReaderUse{sec:qutrit}{paper-start}{F_P}
 \ReaderUse{sec:qutrit}{paper-start}{F_A}
 \ReaderUse{sec:qutrit}{paper-start}{\rho}
-\ReaderUse{sec:qutrit}{paper-start}{c}
 \ReaderUse{sec:qutrit}{paper-start}{E_{11}}
 \ReaderUse{sec:qutrit}{paper-start}{E_{22}}
-\ReaderUse{sec:qutrit}{sec:intro}{A}
-\ReaderUse{sec:qutrit}{sec:intro}{B}
 \ReaderUse{sec:qutrit}{sec:intro}{I}
-\ReaderUse{sec:qutrit}{sec:intro}{u}
 \ReaderUse{sec:qutrit}{sec:intro}{G}
 \ReaderUse{sec:qutrit}{sec:intro}{f_0}
 \ReaderUse{sec:qutrit}{sec:intro}{\rho_*}
 \ReaderUse{sec:qutrit}{sec:intro}{i}
-\ReaderUse{sec:qutrit}{sec:intro}{j}
 \ReaderUse{sec:qutrit}{sec:intro}{m}
 \ReaderUse{sec:qutrit}{sec:two-gap}{k}
-\ReaderUse{sec:qutrit}{sec:two-gap}{h}
 \ReaderUse{sec:qutrit}{sec:two-gap}{C}
 \ReaderUse{sec:qutrit}{sec:two-gap}{M}
 \ReaderUse{sec:qutrit}{sec:two-gap}{M_{ai}}
+\ReaderUse{sec:qutrit}{sec:two-gap}{s_1}
+\ReaderUse{sec:qutrit}{sec:two-gap}{s_2}
+\ReaderUse{sec:qutrit}{sec:two-gap}{s_3}
 \ReaderUse{sec:qutrit}{sec:two-gap}{s_i}
 \ReaderUse{sec:qutrit}{sec:two-gap}{s_j}
 \ReaderUse{sec:qutrit}{sec:two-gap}{s_l}
 \ReaderUse{sec:qutrit}{sec:two-gap}{l}
-\ReaderUse{sec:qutrit}{sec:two-gap}{r}
-\ReaderUse{sec:qutrit}{sec:two-gap}{x}
-\ReaderUse{sec:qutrit}{sec:two-gap}{y}
 \ReaderUse{sec:qutrit}{sec:two-gap}{T}
 \ReaderUse{sec:qutrit}{sec:two-gap}{T_{ij}}
-\ReaderUse{sec:qutrit}{sec:two-gap}{g}
+\ReaderUse{sec:qutrit}{sec:two-gap}{F_{E_{11}}}
+\ReaderUse{sec:qutrit}{sec:two-gap}{F_{E_{22}}}
+\ReaderSymbol{sec:qutrit}{I_2}
+  {Quadratic spectral invariant}{Smooth function on $\mathcal{S}_3$}
+  {Trace $\operatorname{Tr}(Z^2)$ of the square of the traceless log state $Z$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{I_3}
+  {Cubic spectral invariant}{Smooth function on $\mathcal{S}_3$}
+  {Trace $\operatorname{Tr}(Z^3)$ of the cube of the traceless log state $Z$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{F_H}
+  {Differentiating score field}{Vector field in $F_P$}
+  {Expectation gradient field associated with the differentiating score $H\in P$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{p_j}
+  {First-row frame weight}{Nonnegative real number}
+  {Squared modulus $|U_{1j}|^2$ of entry $(1,j)$ in the eigenframe $U$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{t_0}
+  {Target spectral gap}{Positive real number}
+  {Chosen positive log gap at which the curvature derivative is evaluated.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{f_\varepsilon}
+  {Perturbed monotone function}{Operator monotone function}
+  {Small perturbation of the BKM function $f_0$ realizing arbitrary finite escape length.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{k_\varepsilon}
+  {Perturbed spectral kernel}{Odd real-analytic function}
+  {Odd spectral kernel $f_\varepsilon(e^r)/(e^r-1)$ of the perturbed function $f_\varepsilon$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{h_\varepsilon}
+  {Perturbed curvature function}{Even real-analytic function}
+  {Bracket curvature $k_\varepsilon'+k_\varepsilon^2$ of the perturbed function $f_\varepsilon$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{C_\varepsilon}
+  {Perturbed two-gap kernel}{Real-analytic function on $\mathbb{R}^2$}
+  {Two-gap bracket kernel associated with the perturbed function $f_\varepsilon$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{c}
+  {Determinant retraction or leaf center}{Real-analytic map $\mathcal{S}_3\to\mathcal{B}$ or state in $L$}
+  {Inward radial retraction $c$, or the unique determinant-maximizer center state $c=c(\rho)\in L$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{A}
+  {Hermitian score or kernel shorthand}{Hermitian matrix or real number}
+  {Diagonal score observable $A\in P$, or scalar shorthand $A=k(x)$ in differentiating $S+a$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{B}
+  {Active block or kernel shorthand}{$2\times 2$ positive definite matrix or real number}
+  {Active $2\times 2$ block $B$ of a block-diagonal qutrit state, or scalar shorthand $B=k(y)$ in differentiating $S+a$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{u}
+  {Expectation map or scalar variable}{Affine map $\mathcal{S}_3\to\mathbb{R}^2$ or real number}
+  {Affine expectation map on $\mathcal{S}_3$, real integration variable $u\in[-1/2,1/2]$, or positive argument $u$ in the delay tail bound.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{j}
+  {Index or derivative order}{Nonnegative integer}
+  {Matrix column or eigenvalue index, derivative order $0\le j\le m+1$ in $G_j$, or mixture summation index.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{h}
+  {Bracket curvature or log-derivative vector}{Even function on $\mathbb{R}$ or vector in $\mathbb{R}^3$}
+  {Bracket curvature function $h(r)=k'(r)+k(r)^2$, or log-derivative vector $h_i=\lambda_i\partial_{\lambda_i}\Phi$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{r}
+  {Log gap, radial coordinate, or argument}{Real number}
+  {Log-eigenvalue gap, Morse radial coordinate $r$ on $L$, or general real argument of $f_\varepsilon(e^r)$.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{x}
+  {First spectral gap or kernel value}{Real number}
+  {First log-eigenvalue gap $s_1-s_2$, or spectral-kernel value $x=k(s_1-s_2)$ at a Fourier center.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{y}
+  {Second spectral gap or kernel value}{Real number}
+  {Second log-eigenvalue gap $s_2-s_3$, or spectral-kernel value $y=k(s_2-s_3)$ at a Fourier center.}
+  {}{sec:qutrit}
+\ReaderSymbol{sec:qutrit}{g}
+  {Log-coordinate multiplier or scalar function}{Smooth real function}
+  {Even spectral multiplier $g(r)=rk(r)$, or arbitrary smooth scalar function $g$ in $\operatorname{Tr}(g(\sigma))$.}
+  {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{U}
   {Qutrit eigenframe}{Unitary $3\times 3$ matrix}
   {Unitary matrix diagonalizing a faithful qutrit state.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{L}
-  {Maximal qutrit leaf}{Two-dimensional submanifold of $\mathcal{S}_3$}
-  {Maximal connected fiber $c^{-1}(c(\rho))$ of $F_P$.}
+  {Maximal qutrit leaf or escape length}{Two-dimensional submanifold of $\mathcal{S}_3$ or integer $\ge 2$}
+  {Maximal connected fiber $c^{-1}(c(\rho))$ of $F_P$, or exact first Lie-bracket escape length $L(\rho,f)$.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{d}
-  {Negative log determinant}{Smooth function on $L$}
-  {Function $d(\sigma)=-\log\det(\sigma)$, minimized at the center $c$, or row index $d\neq b$ in Case~2.}
+  {Negative log determinant or row index}{Smooth function on $L$ or integer in $\{1,2,3\}$}
+  {Function $d(\sigma)=-\log\det(\sigma)$ minimized at $c$, or row index $d\neq b$ in Case~2.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{\sigma}
   {Variable state on leaf}{Faithful density matrix in $L$}
   {Point moving along the integral leaf $L$.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{Z}
-  {Traceless log state}{Traceless Hermitian $3\times 3$ matrix}
-  {Matrix $\log\sigma-\frac{1}{3}\operatorname{Tr}(\log\sigma)I$.}
+  {Traceless log state or block}{Traceless Hermitian $3\times 3$ or $2\times 2$ matrix}
+  {Traceless logarithm $\log\sigma-\frac{1}{3}\operatorname{Tr}(\log\sigma)I$ of $\sigma$, or traceless logarithm of the $2\times 2$ active block $B$.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{I_j}
   {Spectral trace invariant}{Smooth function on $\mathcal{S}_3$}
@@ -601,24 +718,24 @@
   {Shortest Lie bracket of $F_{E_{11}},F_{E_{22}}$ transverse to $F_P(\rho)$.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{\delta}
-  {Hidden-pair shift}{Binary shift in $\{0,1\}$}
-  {Equals $1$ for the pair whose intermediate column contains the unique zero entry of $U$, and $0$ otherwise.}
+  {Hidden-pair shift or decay exponent}{Binary shift in $\{0,1\}$ or positive real number}
+  {Equals $1$ for the pair whose intermediate column contains the unique zero entry of $U$ (and $0$ otherwise), or positive decay exponent in $O(u^{-\delta})$.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{S}
-  {Two-gap value at witness}{Real number}
-  {Common intermediate coefficient $C(x,y)$ for all three unordered pairs at a qutrit state.}
+  {Common two-gap summand}{Real number}
+  {Common intermediate coefficient $S=C(x,y)$ in $S+h(t)$ for all three unordered pairs at any regular non-block qutrit state.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{a}
-  {Target curvature value or gap}{Real number}
-  {Value $-C(x,y)$ at $\rho$, or the gap $\log 2$ at $\rho_*$.}
+  {Curvature target, gap, row index, or score vector}{Real number, integer, or vector in $\mathbb{R}^3$}
+  {Target value $-C(x,y)$ at $\rho$, gap $\log 2$ at $\rho_*$, row index $a\in\{1,2,3\}$, or diagonal score vector $\operatorname{diag}(A)$.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{b}
   {Zero row or double gap}{Index or real number}
   {Row containing the unique zero entry $U_{bl}=0$, or the gap $2\log 2$ at $\rho_*$.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{t}
-  {Gap value in length formula}{Positive real number}
-  {One of the three positive log gaps $x,y,z$ at $\rho$.}
+  {Gap value or function argument}{Real number}
+  {One of the three positive log gaps $x,y,z$ at $\rho$, differentiation variable in $G_j(t)$, or argument $t=e^r$ of $f(t)$.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{D}
   {Total-gap kernel value}{Positive real number}
@@ -629,8 +746,8 @@
   {Score with $dt(F_H)\neq 0$ used to differentiate the pair bracket $m$ times.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{m_{\mathrm{hid}}}
-  {Hidden intermediate minor}{Complex function on $L$}
-  {Intermediate minor for the pair $(i,j)$ whose third column $l$ carries the zero entry $U_{bl}=0$.}
+  {Hidden intermediate minor}{Local complex function on $\mathcal{S}_3$}
+  {Intermediate minor for the pair $(i,j)$ whose third column $l$ carries the zero entry $U_{bl}=0$, defined on a simple-spectrum neighborhood of $\rho$ in $\mathcal{S}_3$.}
   {}{sec:qutrit}
 \ReaderSymbol{sec:qutrit}{\varepsilon}
   {Perturbation amplitude}{Small nonzero real number}
@@ -651,37 +768,106 @@
 
 % sec:higher-n
 \ReaderUse{sec:higher-n}{paper-start}{n}
-\ReaderUse{sec:higher-n}{paper-start}{f}
+\ReaderUse{sec:higher-n}{sec:intro}{f}
 \ReaderUse{sec:higher-n}{paper-start}{g_f}
 \ReaderUse{sec:higher-n}{paper-start}{f_q}
-\ReaderUse{sec:higher-n}{paper-start}{q}
-\ReaderUse{sec:higher-n}{paper-start}{P}
 \ReaderUse{sec:higher-n}{paper-start}{F_P}
 \ReaderUse{sec:higher-n}{paper-start}{F_A}
 \ReaderUse{sec:higher-n}{paper-start}{\rho}
 \ReaderUse{sec:higher-n}{sec:intro}{\Gamma}
 \ReaderUse{sec:higher-n}{sec:intro}{A}
-\ReaderUse{sec:higher-n}{sec:intro}{B}
+\ReaderUse{sec:higher-n}{sec:two-gap}{B}
 \ReaderUse{sec:higher-n}{sec:intro}{F_B}
 \ReaderUse{sec:higher-n}{sec:intro}{I}
 \ReaderUse{sec:higher-n}{sec:intro}{i}
 \ReaderUse{sec:higher-n}{sec:intro}{j}
-\ReaderUse{sec:higher-n}{sec:intro}{a}
-\ReaderUse{sec:higher-n}{sec:intro}{b}
 \ReaderUse{sec:higher-n}{sec:intro}{E_{aa}}
-\ReaderUse{sec:higher-n}{sec:two-gap}{k}
 \ReaderUse{sec:higher-n}{sec:two-gap}{h}
 \ReaderUse{sec:higher-n}{sec:two-gap}{C}
 \ReaderUse{sec:higher-n}{sec:two-gap}{M}
 \ReaderUse{sec:higher-n}{sec:two-gap}{M_{ai}}
 \ReaderUse{sec:higher-n}{sec:two-gap}{l}
-\ReaderUse{sec:higher-n}{sec:two-gap}{r}
-\ReaderUse{sec:higher-n}{sec:qutrit}{L}
+\ReaderUse{sec:higher-n}{sec:two-gap}{s_l}
 \ReaderUse{sec:higher-n}{sec:qutrit}{\sigma}
-\ReaderUse{sec:higher-n}{sec:qutrit}{U}
+\ReaderSymbol{sec:higher-n}{t}
+  {Spectral ratio or parameter}{Real number}
+  {Spectral ratio argument of $f$, or real parameter along a path in $L$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{s}
+  {Log eigenvalue or integration variable}{Real number}
+  {Log-eigenvalue coordinate, integration variable in $H(r)$, or eigenvalue-interval index.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{A_c}
+  {Component diagonal score}{Diagonal matrix on component $c$}
+  {Restriction of a diagonal score $A\in P$ to connected component $c$ of $\Gamma(\rho)$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{n_c}
+  {Component size}{Positive integer}
+  {Number of vertices in connected component $c$ of the coherence graph $\Gamma(\rho)$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{u_i}
+  {First eigenframe column}{Unit vector in $\mathbb{C}^n$}
+  {The $i$-th orthonormal column of the eigenframe $U$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{u_j}
+  {Second eigenframe column}{Unit vector in $\mathbb{C}^n$}
+  {The $j$-th orthonormal column of the eigenframe $U$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{s_p}
+  {First pair log eigenvalue}{Real number}
+  {Natural logarithm $\log\lambda_p$ of the $p$-th eigenvalue.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{s_q}
+  {Second pair log eigenvalue}{Real number}
+  {Natural logarithm $\log\lambda_q$ of the $q$-th eigenvalue.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{\hat{v}}
+  {Unit Bloch direction}{Unit vector in $\mathbb{R}^3$}
+  {Unit direction vector of the log-Bloch coordinate on a qubit edge.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{V}
+  {Open subset of integral leaf}{Open subset of $L$}
+  {Connected open subset of $L$ on which maximal eigenvalue splitting is analyzed in Lemma~\ref{lem:simple-spectrum}.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{X^{(pq)}_{ab}}
+  {Weighted projector entry}{Complex number}
+  {The $(a,b)$ matrix entry of the weighted eigenprojector sum $X^{(pq)}$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{q}
+  {Second column index or power exponent}{Integer in $\{1,\ldots,n\}$ or parameter in $[0,1]$}
+  {Second column index in an ordered pair $(p,q)$ with $p\neq q$, or power-family exponent in $f_q$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{P}
+  {Diagonal score subspace}{$(n-1)$-dimensional real vector space}
+  {Space of all real diagonal $n\times n$ scores modulo scalars in Section~\ref{sec:higher-n}.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{a}
+  {Row index or traceless score vector}{Integer in $\{1,\ldots,n\}$ or vector in $\mathbb{R}^n$}
+  {Row index of the eigenframe $U$, or traceless diagonal score vector $a\in\mathbb{R}^n$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{b}
+  {Row index or traceless score vector}{Integer in $\{1,\ldots,n\}$ or vector in $\mathbb{R}^n$}
+  {Second row index of the eigenframe $U$, or traceless diagonal score vector $b\in\mathbb{R}^n$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{k}
+  {Eigenvalue count, column index, or kernel}{Integer or odd real-analytic function}
+  {Number $k(\sigma)$ of distinct eigenvalues, column index in $u_k$, or odd spectral kernel $k(r)$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{r}
+  {Index or log eigenvalue gap}{Positive integer or real number}
+  {Eigenvalue-interval index, row or basis index, ratio-block index in $\{1,\ldots,K\}$, or log-eigenvalue gap $s_p-s_q$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{L}
+  {Local integral manifold}{Submanifold of $\mathcal{S}_n$}
+  {Local or connected integral manifold of $F_P$ in $\mathcal{S}_n$ for general $n\ge 3$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{U}
+  {Unitary eigenframe or open neighborhood}{Unitary $n\times n$ matrix or open subset of $V$}
+  {Unitary $n\times n$ matrix diagonalizing a state in $\mathcal{S}_n$, or open neighborhood $U\subset V$ of $\sigma_0$ in Lemma~\ref{lem:simple-spectrum}.}
+  {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{c}
-  {Component index}{Connected component label}
-  {Index labeling a connected component of the coherence graph $\Gamma(\rho)$.}
+  {Component index or determinant maximizer}{Connected component label or state}
+  {Index labeling a connected component of the coherence graph $\Gamma(\rho)$, or unique determinant maximizer $c$ in Figure~\ref{fig:expectation-regions}.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{B_c}
   {Component block}{Positive definite block matrix}
@@ -725,7 +911,7 @@
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{p}
   {First column index}{Integer in $\{1,\ldots,n\}$}
-  {First column index in an unordered column pair $(p,q)$.}
+  {First column index in an ordered column pair $(p,q)$ with $p\neq q$ (distinct from component and edge masses $p_c,p_e$).}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{c^{(pq)}_l}
   {Shifted two-gap coefficient}{Real number}
@@ -748,8 +934,8 @@
   {Number of equivalence classes $B_1,\ldots,B_K$ of $[M_{ai}:M_{aj}]$.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{m_r}
-  {Eigenvector count on block}{Nonnegative integer}
-  {Number of eigenvectors $u_l$ ($l\neq i,j$) supported inside $B_r$.}
+  {Eigenvector count or multiplicity}{Nonnegative integer}
+  {Number of eigenvectors $u_l$ ($l\neq i,j$) supported inside ratio block $B_r$, or multiplicity of eigenvalue $\lambda_r(\sigma_0)$ in Lemma~\ref{lem:simple-spectrum}.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{u_l}
   {Eigenframe column}{Unit vector in $\mathbb{C}^n$}
@@ -770,7 +956,7 @@
 
 % sec:noncommuting
 \ReaderUse{sec:noncommuting}{paper-start}{n}
-\ReaderUse{sec:noncommuting}{paper-start}{f}
+\ReaderUse{sec:noncommuting}{sec:intro}{f}
 \ReaderUse{sec:noncommuting}{paper-start}{f_q}
 \ReaderUse{sec:noncommuting}{paper-start}{q}
 \ReaderUse{sec:noncommuting}{paper-start}{P}
@@ -779,21 +965,80 @@
 \ReaderUse{sec:noncommuting}{paper-start}{\rho}
 \ReaderUse{sec:noncommuting}{paper-start}{E_{11}}
 \ReaderUse{sec:noncommuting}{sec:intro}{A}
-\ReaderUse{sec:noncommuting}{sec:intro}{B}
+\ReaderUse{sec:noncommuting}{sec:two-gap}{B}
 \ReaderUse{sec:noncommuting}{sec:intro}{F_B}
 \ReaderUse{sec:noncommuting}{sec:intro}{I}
 \ReaderUse{sec:noncommuting}{sec:intro}{f_0}
 \ReaderUse{sec:noncommuting}{sec:intro}{i}
 \ReaderUse{sec:noncommuting}{sec:intro}{j}
 \ReaderUse{sec:noncommuting}{sec:intro}{\nabla^{(f)}}
-\ReaderUse{sec:noncommuting}{sec:two-gap}{k}
-\ReaderUse{sec:noncommuting}{sec:two-gap}{h}
 \ReaderUse{sec:noncommuting}{sec:two-gap}{r}
-\ReaderUse{sec:noncommuting}{sec:two-gap}{g}
-\ReaderUse{sec:noncommuting}{sec:two-gap}{b}
 \ReaderUse{sec:noncommuting}{sec:two-gap}{s_i}
 \ReaderUse{sec:noncommuting}{sec:two-gap}{s_j}
-\ReaderUse{sec:noncommuting}{sec:higher-n}{H}
+\ReaderSymbol{sec:noncommuting}{S}
+  {Powered state}{Positive definite matrix}
+  {Matrix $\rho^q$ in the power-family congruence $\rho^q\propto e^W C e^W$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{S_0}
+  {Initial powered state}{Positive definite matrix}
+  {Base matrix $S_0=\rho_0^q$ along the power congruence orbit.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{G}
+  {Congruence subgroup}{Closed subgroup of $\mathrm{SL}(n,\mathbb{C})$}
+  {Lie subgroup of $\mathrm{SL}(n,\mathbb{C})$ acting by congruence on powered states in Proposition~\ref{prop:two-exponents}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{W_m}
+  {Orbit generator sequence}{Traceless Hermitian matrix in $P$}
+  {The $m$-th score matrix along a sequence in $P$ in Proposition~\ref{prop:two-exponents}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{e_s}
+  {Symmetric spin-one basis vector}{Unit vector in $\mathbb{C}^3$}
+  {First orthonormal basis vector in the $n=3$ sharpness construction.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{e_o}
+  {Orthogonal spin-one basis vector}{Unit vector in $\mathbb{C}^3$}
+  {Second orthonormal basis vector in the $n=3$ sharpness construction.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{e_a}
+  {Antisymmetric spin-one basis vector}{Unit vector in $\mathbb{C}^3$}
+  {Third orthonormal basis vector in the $n=3$ sharpness construction.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{H_0}
+  {Cartan element}{Traceless Hermitian matrix}
+  {Cartan element of $\mathfrak{sl}(2,\mathbb{C})$ in Proposition~\ref{prop:two-exponents}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{K}
+  {Compact circle subgroup}{Compact subgroup of $G$}
+  {One-parameter compact subgroup $\exp(\mathbb{R}D)$ generated by $D=[A,B]$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{y_\perp}
+  {Transverse linearized coordinate}{Vector in $\mathbb{R}^2$}
+  {Component of the linearized Bloch vector $y=H(r)\hat{n}$ orthogonal to the score axis $a$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{L_A}
+  {Ray vector field}{Vector field on positive matrices}
+  {Vector field $L_A(S)=\frac{q}{2}\{A,S\}$ generating the power congruence along $A\in P$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\hat{n}}
+  {Unit Bloch direction}{Unit vector in $\mathbb{R}^3$}
+  {Unit direction vector $\hat{n}=x/r$ of the log-Bloch vector in Proposition~\ref{prop:qubit-boundary}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{k}
+  {Spectral kernel or compact circle element}{Odd function or element of $K$}
+  {Odd spectral kernel $k(r)=f(e^r)/(e^r-1)$, or element $k\in K=\exp(\mathbb{R}D)$ in Proposition~\ref{prop:two-exponents}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{g}
+  {Log-coordinate multiplier or group element}{Even function or matrix in $G$}
+  {Spectral multiplier $g(r)=rk(r)$, or group element $g\in G\subset\mathrm{SL}(n,\mathbb{C})$ in Proposition~\ref{prop:two-exponents}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{b}
+  {Reciprocal spectral kernel}{Odd function $1/k$}
+  {Function $b(r)=1/k(r)$ satisfying $b'=1-hb^2$ in general (and $b'=1-cb^2$ under constant curvature $h\equiv c$).}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{H}
+  {Hermitian score or qubit radial function}{Matrix in $P$ or increasing function}
+  {Hermitian score $H\in P$ in Propositions~\ref{prop:bkm-noncommuting} and~\ref{prop:two-exponents}, or qubit radial function $H(r)$ in Proposition~\ref{prop:qubit-boundary}.}
+  {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{V}
   {Fixed tangent plane}{Two-dimensional subspace of $T_\rho\mathcal{S}_3$}
   {Noncommuting tangent plane isolating BKM in Proposition~\ref{prop:bkm-noncommuting}.}
@@ -815,28 +1060,28 @@
   {Spectator eigenvalue of $\rho=\operatorname{diag}(x,y,z)$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{t}
-  {Log-ratio or path parameter}{Real number}
-  {Coordinate $\log(xy/z^2)$ in Proposition~\ref{prop:bkm-noncommuting}, or orbit parameter in Proposition~\ref{prop:two-exponents}.}
+  {Log-ratio, orbit parameter, or function argument}{Real number}
+  {Coordinate $\log(xy/z^2)$ in Proposition~\ref{prop:bkm-noncommuting}, orbit parameter in Proposition~\ref{prop:two-exponents}, or argument $t\in(0,1/2)$ of $f(t)$ in Proposition~\ref{prop:qubit-boundary}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{D}
   {Score commutator}{Skew-Hermitian matrix}
   {Commutator $[A,B]$ of an orthonormal basis of $P$ in Proposition~\ref{prop:two-exponents}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{d}
-  {Squared norm or section offset}{Positive real number or vector}
-  {Norm $\|D\|^2$ in Proposition~\ref{prop:two-exponents}, or transverse offset $y_\perp=d$ in Proposition~\ref{prop:qubit-boundary}.}
+  {Squared norm, section offset, or differential}{Positive real number, vector, or operator}
+  {Norm $\|D\|^2$ in Proposition~\ref{prop:two-exponents}, transverse offset $y_\perp=d$ in Proposition~\ref{prop:qubit-boundary}, or exterior differential $d$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{L}
-  {Matrix logarithm of state}{Hermitian $n\times n$ matrix}
-  {Matrix $\log\rho$ in Proposition~\ref{prop:two-exponents}.}
+  {Matrix logarithm or ray vector field}{Hermitian matrix or vector field}
+  {Matrix $\log\rho$ in Proposition~\ref{prop:two-exponents}; with subscript $A$, the ray vector field $L_A(S)=\frac{q}{2}\{A,S\}$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{H_q}
   {Hyperbolic commutator filter}{Hermitian matrix}
   {Matrix $-\tanh(\frac{q}{2}\mathrm{ad}_L)D$ solving $\{H_q,\rho^q\}=[D,\rho^q]$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{C}
-  {Balanced center matrix}{Positive definite matrix}
-  {Matrix commuting with $D$ on the power orbit $\rho^q\propto e^W C e^W$.}
+  {Balanced center matrix or third score}{Positive definite matrix or Hermitian score}
+  {Matrix $C=c(\rho)^q$ commuting with $D$ on $\rho^q\propto e^W C e^W$, or third score observable $C\in P$ in $L_C$ and $[[A,B],C]$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{W}
   {Orbit generator}{Matrix in $P\setminus\{0\}$}
@@ -877,7 +1122,7 @@
 
 % sec:conclusion
 \ReaderUse{sec:conclusion}{paper-start}{n}
-\ReaderUse{sec:conclusion}{paper-start}{f}
+\ReaderUse{sec:conclusion}{sec:intro}{f}
 \ReaderUse{sec:conclusion}{paper-start}{f_q}
 \ReaderUse{sec:conclusion}{paper-start}{q}
 \ReaderUse{sec:conclusion}{paper-start}{P}
@@ -888,5 +1133,5 @@
 \ReaderUse{sec:conclusion}{sec:two-gap}{h}
 \ReaderUse{sec:conclusion}{sec:two-gap}{r}
 \ReaderUse{sec:conclusion}{sec:two-gap}{M}
-\ReaderUse{sec:conclusion}{sec:qutrit}{L}
+\ReaderUse{sec:conclusion}{sec:higher-n}{L}
 \ReaderUse{sec:conclusion}{sec:higher-n}{Z_{ij}}

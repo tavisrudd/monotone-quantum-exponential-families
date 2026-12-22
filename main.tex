@@ -146,6 +146,7 @@ diagonal matrix unit, and write $E_{11},E_{22}$ for their traceless projections
 in $P$.
 
 \begin{theorem}[Single commuting witness and every-state classification]\label{thm:single-witness}
+\uses{eq:power-family}\ReaderCites{CDN22}
 Let $f$ be a normalized symmetric operator monotone function. The following
 four conditions are equivalent:
 \begin{enumerate}
@@ -187,6 +188,7 @@ fixed commuting qutrit scores. For any $\rho\in\mathcal{S}_n$, define its
 between distinct $a,b$ whenever $\rho_{ab}\neq 0$.
 
 \begin{theorem}[All-state commuting qutrit classification]\label{thm:all-state-qutrit}
+\uses{eq:power-family}
 Let $P$ be the two-dimensional space of real diagonal $3\times 3$ scores modulo
 scalars, and let $f$ be a normalized symmetric operator monotone function. For
 any faithful state $\rho\in\mathcal{S}_3$, $F_P$ admits a local integral
@@ -431,6 +433,7 @@ index $l$ equal in eigenvalue to either $i$ or $j$, so $C=-h(r)$; within each
 repeated block, the factor $\lambda_j-\lambda_i$ kills the bounded angular
 coefficient $T_{ij}$. Continuity yields~\eqref{eq:two-eval-bracket}.
 \end{proof}
+\proves{lem:two-gap-bracket}\uses{eq:score-field,eq:k-h-def,eq:C-kernel}
 
 \begin{proof}[Proof of Theorem~\ref{thm:single-witness}]
 We first solve $h\equiv c$ for a constant $c\in\mathbb{R}$. Setting $b=1/k$
@@ -527,7 +530,7 @@ Hence $h$ is constant and $f=f_q$.
 \proves{thm:single-witness}\uses{eq:power-family,eq:witness-state,lem:two-gap-bracket}
 
 \begin{remark}[Corollaries recovering prior theorems]\label{rem:prior-corollaries}
-\uses{thm:single-witness,eq:power-bracket}
+\uses{thm:single-witness,eq:power-bracket,eq:k-h-def,lem:two-gap-bracket}\ReaderCites{NF26,GS00}
 Theorem~\ref{thm:single-witness} and~\eqref{eq:power-bracket} recover three
 classical results directly:
 \begin{enumerate}
@@ -696,7 +699,7 @@ where order $0$ means $h(t)\neq a$.
 \end{theorem}
 
 \begin{proof}
-\uses{lem:two-gap-bracket,lem:k-decreasing}
+\uses{thm:all-state-qutrit,lem:two-gap-bracket,lem:k-decreasing}
 If two entries of $U$ vanished in the same row or column, $\rho$ would lie in
 a block slice; if two zeros lay in distinct rows and columns, orthogonality of
 those two columns would force a third zero. Thus at most one entry of $U$
@@ -771,7 +774,7 @@ monotone functions.
 \end{proposition}
 
 \begin{proof}
-\uses{eq:witness-state,thm:exact-length}
+\uses{eq:witness-state,eq:power-family,thm:single-witness,thm:exact-length}
 At $\rho_*$, the log gaps are $a=\log 2$, $a=\log 2$, and $b=2a$. Consider
 \[
  f_\varepsilon(e^r) = e^{r/2}\int_{-1/2}^{1/2}\cosh(ur)\bigl(1+\varepsilon w(u)\bigr)\,du,
@@ -852,7 +855,6 @@ and normalized blocks $\sigma_c=B_c/p_c$.
 \input{expectation-regions}
 
 \begin{proof}
-\uses{thm:all-state-qutrit,thm:global-det-retraction}
 Every diagonal score $A=\bigoplus_c A_c$ preserves the block slice. By
 degree-$1$ homogeneity of $J$ and $\operatorname{Tr}(J_{B_c}A_c)=\operatorname{Tr}(B_c A_c)$,
 the quotient rule gives $p_c'=p_c(\operatorname{Tr}(\sigma_c A_c)-\sum_j p_j\operatorname{Tr}(\sigma_j A_j))$
@@ -878,6 +880,7 @@ Finally, $\det(\rho)=\bigl(\prod_c p_c^{n_c}\bigr)\prod_{n_c=2}\frac{1}{4}(1-\ta
 is uniquely maximized at $p_c=n_c/n$ and minimum $r_c$ (zero diagonal Pauli
 component), giving $\rho_{aa}=1/n$ for all $a$.
 \end{proof}
+\proves{thm:matching-leaves}\uses{thm:all-state-qutrit,thm:global-det-retraction,prop:qubit-boundary}
 
 We now probe connected components of size $n\ge 4$. Two general structural
 results hold in arbitrary dimension.
@@ -1008,7 +1011,8 @@ zeros (each covering at most $1$ pair), giving
 $\sum_{i<j}|Z_{ij}|\le 2\cdot 3+3\cdot 1=9<10=\binom{5}{2}$, so at least one
 $Z_{ij}$ is empty.
 \end{proof}
-\proves{thm:higher-n-regular}\uses{lem:two-gap-bracket}
+\proves{thm:higher-n-regular}\uses{lem:two-gap-bracket,thm:single-witness,eq:power-family}
+\proves{cor:n45-regular}\uses{thm:higher-n-regular}
 
 \section{Noncommuting companions and qubit boundaries}\label{sec:noncommuting}
 \ReaderFocus{prop:bkm-noncommuting}
@@ -1057,7 +1061,7 @@ realizable as a singleton).
 \end{proposition}
 
 \begin{proof}
-\uses{eq:power-family,eq:power-bracket}
+\uses{eq:power-family,eq:power-bracket,thm:global-det-retraction}\ReaderCites{Jiang14}
 Commuting $P$ passes for every $q\in(0,1]$. For $0<q\le 1$, lifting to the
 positive ray $S=[\rho^q]$ sends $F_A$ to $L_A(S)=\frac{q}{2}\{A,S\}$ and
 $[[L_A,L_B],L_C]=\frac{q^2}{4}L_{[[A,B],C]}$. Thus local integrability requires
