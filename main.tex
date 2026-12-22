@@ -49,9 +49,10 @@ this family, a local leaf exists at a faithful state if and only if the state
 lies in one of the three block slices, while on regular irreducible frames the
 exact first Lie-bracket escape length realizes every integer at least two at
 one fixed witness. We also establish matching-graph global leaves with convex
-expectation regions, open-dense simple spectrum in all dimensions $n\ge 2$, a
-higher-dimensional regular obstruction that is automatic in dimensions four and
-five, a single noncommuting qutrit characterization of the
+expectation regions, open-dense simple spectrum in all dimensions $n\ge 2$
+(with open-dense zero-free eigenframes on every connected-coherence
+diagonal-score leaf), an unconditional higher-dimensional regular obstruction
+for all $n\ge 3$, a single noncommuting qutrit characterization of the
 Bogoliubov--Kubo--Mori metric, and two-exponent rigidity across power metrics.
 \end{abstract}
 
@@ -223,10 +224,11 @@ Section~\ref{sec:higher-n} extends the commuting-score analysis to arbitrary
 dimension $n$: we construct global matching-graph leaves with explicit convex
 expectation regions (Theorem~\ref{thm:matching-leaves}), prove that simple
 spectrum is open and dense on every diagonal-score leaf for all $n\ge 2$
-(Lemma~\ref{lem:simple-spectrum}), and prove a regular connected-coherence
-obstruction for all $n\ge 3$ that holds automatically at every regular point in
-dimensions four and five (Theorem~\ref{thm:higher-n-regular} and
-Corollary~\ref{cor:n45-regular}). Section~\ref{sec:noncommuting} collects three
+(Lemma~\ref{lem:simple-spectrum}) and that simple-spectrum zero-free
+eigenframes are open and dense on every connected-coherence leaf
+(Lemma~\ref{lem:zero-free-dense}), and deduce an unconditional regular
+connected-coherence obstruction for all $n\ge 3$
+(Theorem~\ref{thm:higher-n-regular}). Section~\ref{sec:noncommuting} collects three
 noncommuting companions: a single noncommuting qutrit plane isolating BKM alone,
 two-exponent rigidity for a fixed score plane across power metrics, and the
 exact qubit expectation boundary. Section~\ref{sec:conclusion} states open
@@ -917,25 +919,20 @@ for all $a=1,\ldots,n$. Summing over $a$ yields $P_E=0$, a contradiction.
 \end{proof}
 
 Call $\sigma\in L$ \emph{regular} if it has simple spectrum and invertible
-squared-modulus matrix $M_{ai}=|U_{ai}|^2$. For distinct columns $i,j$ of $U$,
-put $Z_{ij}=\{a:U_{ai}=U_{aj}=0\}$.
+squared-modulus matrix $M_{ai}=|U_{ai}|^2$, and let $L_{\mathrm{reg}}\subset L$
+denote the open set of regular points.
 
-\begin{theorem}[Higher-dimensional regular obstruction]\label{thm:higher-n-regular}
-\uses{lem:two-gap-bracket}
-Fix $n\ge 3$ and assume $f$ is outside $\{f_q:0\le q\le 1\}$. Let $L$ be a
-connected local integral manifold of $F_P$ through a faithful state $\rho$
-whose coherence graph $\Gamma(\rho)$ is connected. Then $L$ cannot contain a
-regular point at which $Z_{ij}=\emptyset$ for at least one pair $i\neq j$.
-\end{theorem}
+\begin{lemma}[Open-dense zero-free eigenframes]\label{lem:zero-free-dense}
+\uses{lem:simple-spectrum,lem:k-decreasing,lem:two-gap-bracket}
+Fix $n\ge 2$ and any normalized symmetric Petz monotone metric $g_f$. Let $L$
+be a connected local integral manifold of $F_P$ through a faithful state $\rho$
+whose coherence graph $\Gamma(\rho)$ is connected. Then $\Gamma(\sigma)$ is
+connected for every $\sigma\in L$, and the set of points in $L$ with simple
+spectrum and a zero-free eigenframe ($M_{ai}>0$ for all $a,i$) is open and
+dense in $L$ (and hence also open and dense in $L_{\mathrm{reg}}$).
+\end{lemma}
 
-\begin{corollary}[Automatic regular obstruction in dimensions four and five]\label{cor:n45-regular}
-\uses{thm:higher-n-regular}
-For $n\in\{4,5\}$ and $f$ outside $\{f_q:0\le q\le 1\}$, no connected integral
-manifold of $F_P$ through a connected-coherence state can contain any regular
-point.
-\end{corollary}
-
-\begin{proof}[Proof of Theorem~\ref{thm:higher-n-regular} and Corollary~\ref{cor:n45-regular}]
+\begin{proof}
 For any nontrivial partition $S_1\sqcup S_2=\{1,\ldots,n\}$, the block-diagonal
 slice $\mathcal{B}(S_1,S_2)$ is closed in $\mathcal{S}_n$ and invariant under
 all $F_A$ ($A\in P$). Since local compositions of flows of a basis of $F_P$ span
@@ -943,26 +940,82 @@ a neighborhood in $L$ around any point, $L\cap\mathcal{B}(S_1,S_2)$ is both
 open and closed in $L$. Connectedness of $L$ and of $\Gamma(\rho)$ therefore
 implies that $\Gamma(\sigma)$ is connected for every $\sigma\in L$.
 
-Suppose $\sigma\in L$ is regular with $Z_{ij}=\emptyset$. Because $M$ is doubly
-stochastic and invertible, the $n-1$ eigenvalue gaps give a local
-diffeomorphism from a connected open neighborhood $N\subset L$ of $\sigma$ onto
-a connected open set $W\subset\mathbb{R}^{n-1}$, and $[F_A,F_B]=0$ identically
+On the open dense simple-spectrum locus of $L$ (Lemma~\ref{lem:simple-spectrum}),
+ordering the eigenvalues $\lambda_1>\cdots>\lambda_n$ makes the entries
+$M_{ai}=|U_{ai}|^2$ globally well-defined and smooth, so $\{M_{ai}>0\text{ for all }a,i\}$
+is open by continuity. To prove density, let $N\subset L$ be any nonempty open
+subset on which $\sigma$ has simple spectrum. Shrinking $N$ sequentially over
+the $n^2$ pairs $(a,i)$ (replacing the current open set by its nonempty open
+subset $\{M_{ai}>0\}$ whenever $M_{ai}$ does not vanish identically) yields a
+nonempty open subset $N'\subset N$ on which every $M_{ai}$ is either
+identically zero or nowhere zero. Fix any column $i\in\{1,\ldots,n\}$ and
+partition $\{1,\ldots,n\}=Z_i\sqcup S_i$, where
+$Z_i=\{a:M_{ai}\equiv 0\text{ on }N'\}$ and
+$S_i=\{b:M_{bi}>0\text{ on }N'\}$. Since $\sum_a M_{ai}=1$, the set $S_i$ is
+nonempty.
+
+On $N'$, the rank-one spectral projector $P_i(\sigma)=u_i u_i^*$ is smooth.
+For every $a\in Z_i$, positive semidefiniteness of $P_i$ and
+$(P_i)_{aa}=M_{ai}\equiv 0$ imply $e_a^* P_i\equiv 0$ on $N'$. For any
+$b\in S_i$, set $A_b=E_{bb}-\frac{1}{n}I\in P$. Differentiating
+$e_a^* P_i e_b\equiv 0$ along the tangent vector field $F_{A_b}$ using
+$(P_i)'=[U\Omega^{A_b}U^*,P_i]$ and
+$\Omega^{A_b}_{ji}=-k(s_j-s_i)\overline{U_{bj}}U_{bi}$ ($j\neq i$) from the
+proof of Lemma~\ref{lem:two-gap-bracket} gives
+\[
+ 0
+ = e_a^*(U\Omega^{A_b}U^*)P_i e_b
+ = \Bigl(\sum_{j\neq i} U_{aj}\Omega^{A_b}_{ji}\Bigr)\overline{U_{bi}}
+ = -M_{bi}\,W^{(i)}_{ab},
+\]
+where $W^{(i)}=\sum_{j\neq i} k(s_j-s_i)\,u_j u_j^*$ is Hermitian. Since
+$M_{bi}>0$ on $N'$, we obtain $W^{(i)}_{ab}=0$ for all $a\in Z_i$ and
+$b\in S_i$, so $W^{(i)}$ is block-diagonal on $Z_i\sqcup S_i$ throughout $N'$.
+
+Pick any $\sigma'\in N'$. By Lemma~\ref{lem:k-decreasing} and oddness
+$k(-r)=-k(r)$, the kernel $k:\mathbb{R}\setminus\{0\}\to\mathbb{R}\setminus\{0\}$
+is strictly injective. Since $\sigma'$ has simple spectrum, the $n$ eigenvalues
+$\{0\}\cup\{k(s_j-s_i):j\neq i\}$ of $W^{(i)}(\sigma')$ are pairwise distinct.
+Simple spectrum together with block-diagonality of $W^{(i)}(\sigma')$ on
+$Z_i\sqcup S_i$ forces every eigenvector $u_j$ ($j=1,\ldots,n$) to be supported
+inside $Z_i$ or inside $S_i$, making $\sigma'=\sum_j \lambda_j u_j u_j^*$
+block-diagonal on $Z_i\sqcup S_i$. Connectedness of $\Gamma(\sigma')$ and
+$S_i\neq\emptyset$ force $Z_i=\emptyset$. As $i$ was arbitrary, $M_{ai}>0$ for
+all $a,i$ on $N'$, proving density.
+\end{proof}
+\proves{lem:zero-free-dense}\uses{lem:simple-spectrum,lem:k-decreasing,eq:score-field,eq:k-h-def,lem:two-gap-bracket}
+
+\begin{theorem}[Unconditional higher-dimensional regular obstruction]\label{thm:higher-n-regular}
+\uses{lem:zero-free-dense,lem:two-gap-bracket}
+Fix $n\ge 3$ and assume $f$ is outside $\{f_q:0\le q\le 1\}$. Let $L$ be a
+connected local integral manifold of $F_P$ through a faithful state $\rho$
+whose coherence graph $\Gamma(\rho)$ is connected. Then $L$ cannot contain any
+regular point.
+\end{theorem}
+
+\begin{proof}
+Suppose for contradiction that $L_{\mathrm{reg}}$ is nonempty. By
+Lemma~\ref{lem:zero-free-dense}, $\Gamma(\sigma)$ is connected for every
+$\sigma\in L$, and we may pick a regular point $\sigma\in L_{\mathrm{reg}}$
+whose eigenframe $U$ is zero-free ($M_{ai}>0$ for all $a,i$). Shrink to a
+connected open neighborhood $N\subset L_{\mathrm{reg}}$ of $\sigma$ on which
+$M_{ai}>0$ for all $a,i$. Because $M$ is doubly stochastic and invertible on
+$N$, the $n-1$ eigenvalue gaps give a local diffeomorphism from $N$ onto a
+connected open set $W\subset\mathbb{R}^{n-1}$, and $[F_A,F_B]=0$ identically
 on $N$ for all $A,B\in P$. For $p\neq q$ and $l\notin\{p,q\}$, put
 $c^{(pq)}_l(s)=C(s_p-s_l,s_l-s_q)+h(s_p-s_q)$, which is globally real analytic
 on $\mathbb{R}^{n-1}$ by Lemma~\ref{lem:two-gap-bracket}. With $r=s_p-s_q$ and
 $y_l=s_l-s_q$, both $c^{(pq)}_l$ and $c^{(pq)}_l-c^{(pq)}_m$ ($l\neq m$) have
 $y_l$-derivative $h'(r)/2\not\equiv 0$ at $y_l=0$, so none vanishes identically
-on $W$. Shrinking $N$ so that simple spectrum, $\det M\neq 0$, and the
-phase-invariant condition $M_{ai}+M_{aj}>0$ (for all $a$) hold throughout $N$,
-we may choose $\sigma'\in N$ where for every $p\neq q$, the $n-2$ real numbers
-$c^{(pq)}_l$ ($l\neq p,q$) are nonzero and pairwise distinct (vacuously
-distinct for $n=3$).
+on $W$. Hence we may choose $\sigma'\in N$ where for every $p\neq q$, the $n-2$
+real numbers $c^{(pq)}_l$ ($l\neq p,q$) are nonzero and pairwise distinct
+(vacuously distinct for $n=3$).
 
 At $\sigma'$, set $X^{(pq)}=\sum_{l\neq p,q} c^{(pq)}_l u_l u_l^*$ (Hermitian).
 Since $[A,B]=0$ and $C(0,r)=C(r,0)=-h(r)$, expanding $A=\operatorname{diag}(a)$
 and $B=\operatorname{diag}(b)$ in $T_{pq}(A,B)=0$ gives
-$\sum_{a,b} a_a b_b K^{(pq)}_{ab}=0$ for all traceless $a,b\in\mathbb{R}^n$,
-where
+$\sum_{\alpha,\beta} a_\alpha b_\beta K^{(pq)}_{\alpha\beta}=0$ for all
+traceless $a,b\in\mathbb{R}^n$, where
 \[
  K^{(pq)}_{ab}
  = \overline{U_{ap}}U_{bq}X^{(pq)}_{ab}
@@ -974,45 +1027,18 @@ $e_r-\frac{1}{n}\mathbf{1}$ and $e_s-\frac{1}{n}\mathbf{1}$ gives
 $K^{(pq)}_{rs}=0$ for all $r,s$. Taking moduli yields
 $|U_{ap}||U_{bq}||X^{(pq)}_{ab}|=|U_{bp}||U_{aq}||X^{(pq)}_{ab}|$.
 
-For the pair $(i,j)$ with $Z_{ij}=\emptyset$, partition $\{1,\ldots,n\}$ into
-equivalence classes $B_1,\ldots,B_K$ by the projective ratio
-$[M_{ai}:M_{aj}]\in\mathbb{RP}^1$. Cross-class entries of $X^{(ij)}$ vanish, so
-$X^{(ij)}$ is block-diagonal on $B_1\sqcup\cdots\sqcup B_K$. Because its $n-2$
-nonzero eigenvalues $c^{(ij)}_l$ are simple, each eigenvector $u_l$
-($l\neq i,j$) is supported inside a single block $B_r$. Let $m_r$ be the number
-of such $l$ supported on $B_r$. If $m_r=|B_r|$, then $u_i,u_j$ vanish on $B_r$,
-contradicting $Z_{ij}=\emptyset$; thus $m_r\le |B_r|-1$ and
-$n-2=\sum_{r=1}^K m_r\le n-K$, giving $K\le 2$. If $K=1$, columns $i,j$ of $M$
-are proportional and hence equal, contradicting $\det M\neq 0$. Thus $K=2$ and
-$m_r=|B_r|-1$ for $r=1,2$.
-
-Let $v_r\in\mathbb{C}^{B_r}$ be a unit vector orthogonal to the $|B_r|-1$
-eigenvectors supported on $B_r$; then $\{u_i,u_j\}$ is an orthonormal basis of
-$\mathrm{span}\{v_1,v_2\}$. Neither $v_1$ nor $v_2$ has a zero entry on its
-block (else $Z_{ij}\neq\emptyset$). Neither $u_i$ nor $u_j$ is a scalar
-multiple of $v_1$ or $v_2$ (otherwise orthogonality forces the other to be a
-multiple of the other $v_r$, making $\sigma'$ block-diagonal on $B_1\sqcup B_2$
-and contradicting connectedness of $\Gamma(\sigma')$). Hence both $u_i$ and
-$u_j$ are zero-free. Picking any $l\neq i,j$, we now have $Z_{il}=\emptyset$,
-and repeating the $K=2$ argument for $(i,l)$ at $\sigma'$ produces a nontrivial
-partition $B'_1\sqcup B'_2$ such that every $u_k$ ($k\neq i,l$), in particular
-$u_j$, is supported on one block---contradicting that $u_j$ is zero-free.
-
-For Corollary~\ref{cor:n45-regular}, connectedness of $\Gamma(\sigma)$ forces
-every row of $U$ to have at least two nonzero entries. When $n=4$, each of the
-$4$ rows has at most $2$ zeros and belongs to at most $\binom{2}{2}=1$ set
-$Z_{ij}$, leaving at least $\binom{4}{2}-4=2$ empty sets. When $n=5$, every row
-has at most $3$ zeros. Two rows with $3$ zeros (two nonzeros) cannot share one
-column (by orthogonality) and cannot share both columns (forming a $2\times 2$
-unitary subblock and disconnecting $\Gamma(\sigma)$), so their supports are
-pairwise disjoint. Hence at most $\lfloor 5/2\rfloor=2$ rows have $3$ zeros
-(each covering $\binom{3}{2}=3$ pairs) and the remaining rows have at most $2$
-zeros (each covering at most $1$ pair), giving
-$\sum_{i<j}|Z_{ij}|\le 2\cdot 3+3\cdot 1=9<10=\binom{5}{2}$, so at least one
-$Z_{ij}$ is empty.
+Fix any distinct columns $i,j$. Because $M_{ai},M_{aj}>0$ at $\sigma'$,
+partition $\{1,\ldots,n\}$ into equivalence classes $B_1,\ldots,B_K$ by the
+positive ratio $M_{ai}/M_{aj}\in(0,\infty)$. Cross-class entries of $X^{(ij)}$
+vanish, so $X^{(ij)}$ is block-diagonal on $B_1\sqcup\cdots\sqcup B_K$.
+Because its $n-2\ge 1$ nonzero eigenvalues $c^{(ij)}_l$ are simple, each
+eigenvector $u_l$ ($l\neq i,j$) is supported inside a single block $B_r$. If
+$K=1$, then columns $i$ and $j$ of $M$ are proportional and (summing to $1$)
+equal, contradicting $\det M\neq 0$. If $K\ge 2$, then every block $B_r$ is a
+proper subset of $\{1,\ldots,n\}$, so any eigenvector $u_l$ ($l\neq i,j$)
+vanishes on $\{1,\ldots,n\}\setminus B_r$, contradicting that $U$ is zero-free.
 \end{proof}
-\proves{thm:higher-n-regular}\uses{lem:two-gap-bracket,thm:single-witness,eq:power-family}
-\proves{cor:n45-regular}\uses{thm:higher-n-regular}
+\proves{thm:higher-n-regular}\uses{lem:zero-free-dense,lem:two-gap-bracket,thm:single-witness,eq:power-family}
 
 \section{Noncommuting companions and qubit boundaries}\label{sec:noncommuting}
 \ReaderFocus{prop:bkm-noncommuting}
@@ -1170,12 +1196,10 @@ Four concrete problems remain open:
 \item \emph{Arbitrary-$n$ matching converse.} For $n\ge 4$ and $f$ outside
       $\{f_q:0\le q\le 1\}$, does every connected coherence component of size
       at least $4$ obstruct local integrability of diagonal scores $F_P$?
-      Theorem~\ref{thm:higher-n-regular} and Corollary~\ref{cor:n45-regular}
-      reduce this to two explicit boundaries: ruling out a connected leaf on
-      which $\det M\equiv 0$ everywhere on the simple-spectrum locus
-      ($1\le\operatorname{rank}(ds|_L)\le n-2$, for $n\ge 4$), and ruling out
-      a regular point where $Z_{ij}\neq\emptyset$ for every pair $(i,j)$
-      simultaneously (for $n\ge 6$).
+      Theorem~\ref{thm:higher-n-regular} reduces this to a single explicit
+      boundary: ruling out a connected leaf on which $\det M\equiv 0$
+      everywhere on the simple-spectrum locus
+      ($1\le\operatorname{rank}(ds|_L)\le n-2$, for $n\ge 4$).
 \item \emph{Detection length at singular frames.} Theorem~\ref{thm:exact-length}
       gives the exact first Lie-bracket escape length on regular irreducible
       qutrit frames. Determining the exact length at repeated-eigenvalue or

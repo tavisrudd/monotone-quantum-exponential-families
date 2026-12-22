@@ -905,9 +905,33 @@
   {Maximum distinct eigenvalue count}{Integer in $\{1,\ldots,n-1\}$}
   {Value $k(\sigma_0)$ attained on the open neighborhood $U\subset V$.}
   {}{sec:higher-n}
-\ReaderSymbol{sec:higher-n}{Z_{ij}}
-  {Common zero rows}{Subset of $\{1,\ldots,n\}$}
-  {Set $\{a:U_{ai}=U_{aj}=0\}$ of rows where both columns $i$ and $j$ of $U$ vanish.}
+\ReaderSymbol{sec:higher-n}{L_{\mathrm{reg}}}
+  {Regular locus of leaf}{Open subset of $L$}
+  {Open set of regular points in $L$ with simple spectrum and invertible squared-modulus matrix $M$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{Z_i}
+  {Zero rows of column}{Subset of $\{1,\ldots,n\}$}
+  {Set $\{a:M_{ai}\equiv 0\text{ on }N'\}$ of rows where column $i$ vanishes identically on $N'$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{S_i}
+  {Support rows of column}{Nonempty subset of $\{1,\ldots,n\}$}
+  {Set $\{b:M_{bi}>0\text{ on }N'\}$ of rows where column $i$ is nowhere zero on $N'$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{P_i}
+  {Rank-one spectral projector}{Hermitian projection matrix}
+  {Smooth rank-one spectral projector $u_i u_i^*$ onto the $i$-th eigenline on $N'$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{W^{(i)}}
+  {Kernel-weighted spectral matrix}{Hermitian $n\times n$ matrix}
+  {Matrix $\sum_{j\neq i} k(s_j-s_i)\,u_j u_j^*$ shown to be block-diagonal on $Z_i\sqcup S_i$ in Lemma~\ref{lem:zero-free-dense}.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{A_b}
+  {Centered diagonal projector}{Traceless diagonal matrix in $P$}
+  {Diagonal score $E_{bb}-\frac{1}{n}I\in P$ used to differentiate $P_i$ in Lemma~\ref{lem:zero-free-dense}.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{M_{bi}}
+  {Squared-modulus entry}{Nonnegative real number}
+  {Entry $|U_{bi}|^2$ of the doubly stochastic matrix $M$ at row $b$ and column $i$.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{p}
   {First column index}{Integer in $\{1,\ldots,n\}$}
@@ -934,16 +958,12 @@
   {Number of equivalence classes $B_1,\ldots,B_K$ of $[M_{ai}:M_{aj}]$.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{m_r}
-  {Eigenvector count or multiplicity}{Nonnegative integer}
-  {Number of eigenvectors $u_l$ ($l\neq i,j$) supported inside ratio block $B_r$, or multiplicity of eigenvalue $\lambda_r(\sigma_0)$ in Lemma~\ref{lem:simple-spectrum}.}
+  {Eigenvalue multiplicity}{Positive integer}
+  {Multiplicity of eigenvalue $\lambda_r(\sigma_0)$ in Lemma~\ref{lem:simple-spectrum}.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{u_l}
   {Eigenframe column}{Unit vector in $\mathbb{C}^n$}
   {The $l$-th orthonormal column of the eigenframe $U$.}
-  {}{sec:higher-n}
-\ReaderSymbol{sec:higher-n}{v_r}
-  {Block complement vector}{Unit vector in $\mathbb{C}^{B_r}$}
-  {Unit vector orthogonal to the $|B_r|-1$ eigenvectors supported on $B_r$.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{S_1}
   {First partition block}{Nonempty subset of $\{1,\ldots,n\}$}
@@ -1128,10 +1148,7 @@
 \ReaderUse{sec:conclusion}{paper-start}{P}
 \ReaderUse{sec:conclusion}{paper-start}{F_P}
 \ReaderUse{sec:conclusion}{paper-start}{\rho}
-\ReaderUse{sec:conclusion}{sec:intro}{i}
-\ReaderUse{sec:conclusion}{sec:intro}{j}
 \ReaderUse{sec:conclusion}{sec:two-gap}{h}
 \ReaderUse{sec:conclusion}{sec:two-gap}{r}
 \ReaderUse{sec:conclusion}{sec:two-gap}{M}
 \ReaderUse{sec:conclusion}{sec:higher-n}{L}
-\ReaderUse{sec:conclusion}{sec:higher-n}{Z_{ij}}
