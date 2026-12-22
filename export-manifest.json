@@ -1,5 +1,5 @@
 {
-  "content_sha256": "29fc917165a22620edeb72c3c0cd311989bb774d3f3332c5382c3cac7da2b283",
+  "content_sha256": "6fc72112a8c3b93742de576ce91ac0151b7c08bb7a1fa58b608e1a8b2d12e4cf",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,17 +52,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "75987a0abaf61f5e0381ed45e2cffd82e1d0856c30b066cd8d385b162bc186c5",
+      "sha256": "474c6f64cf9069bd3633a70dfc83ce03c744e8b31b5aab0f70cec54705c34662",
       "source_blob": null
     },
     {
-      "bytes": 3647,
+      "bytes": 3871,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "4dcece4fbd8308edb352642e950e0dd08f6b574ed46a85ef0b6593adc7dda4ea",
-      "source_blob": "1c6c447080b393dedb249b4b3bce58bbfe1845ef"
+      "sha256": "e3c3cc27d568c275540cff6f42b6b6efe32a9d91b5cb60aee05b23268729b574",
+      "source_blob": "68dbc5f1e692e67ae80954749f95459c9bc1128e"
     },
     {
       "bytes": 2634,
@@ -162,6 +162,15 @@
       "role": "manuscript-source",
       "sha256": "909d63e61dbec844be763dd9d77a8ab2e20e95d3d5a9ee40b6b5232dcdf42901",
       "source_blob": "cadceb827ca040958604d35f33e38c6de45af692"
+    },
+    {
+      "bytes": 154,
+      "mode": "100644",
+      "path": "release-history.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "198e1d2bc7a26131fa1d40593f3617a00cf16de5bf685194f2eb6ab75adc5c0c",
+      "source_blob": "70803a4564160b64ce2a01701ca68ec30e6c2421"
     }
   ],
   "github": "tavisrudd/monotone-quantum-exponential-families",

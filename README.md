@@ -1,5 +1,7 @@
 # A Single Commuting Qutrit Leaf Characterizes Power Monotone Metrics and Global Quantum Exponential Families
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25508271-blue.svg)](https://doi.org/10.5281/zenodo.25508271) · Originally published 2026-12-22 ([10.5281/zenodo.25508272](https://doi.org/10.5281/zenodo.25508272))
+
 Tavis Rudd · December 2026
 
 [Manuscript (PDF)](https://tavisrudd.github.io/monotone-quantum-exponential-families/main.pdf) · [TeX source](main.tex) · [Build](#building-the-paper)
