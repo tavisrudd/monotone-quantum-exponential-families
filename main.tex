@@ -66,7 +66,8 @@ Bogoliubov--Kubo--Mori metric, and two-exponent rigidity across power metrics.
 \ReaderFocus{thm:single-witness}
 Let $\mathcal{S}_n$ denote the real-analytic manifold of faithful $n\times n$
 density matrices, that is, positive definite Hermitian matrices $\rho$ with
-$\operatorname{Tr}(\rho)=1$. By Petz's classification, every normalized
+$\operatorname{Tr}(\rho)=1$. By Petz's classification~\cite{Petz96} (building
+on Morozova and Chentsov~\cite{MC91}), every normalized
 symmetric monotone Riemannian metric $g_f$ on $\mathcal{S}_n$ is determined by
 an operator monotone function $f:(0,\infty)\to(0,\infty)$ satisfying $f(1)=1$
 and $t f(1/t)=f(t)$. In an eigenbasis of $\rho$ with eigenvalues
@@ -76,8 +77,8 @@ $g_f(U,W)=\operatorname{Tr}(U J_\rho^{-1} W)$ on traceless Hermitian tangent
 vectors $U,W\in T_\rho\mathcal{S}_n$.
 
 Let $\nabla^{(m)}$ be the flat mixture connection on $\mathcal{S}_n$ given by
-ordinary affine differentiation, and let $\nabla^{(f)}$ be its metric dual
-defined by
+ordinary affine differentiation, and let $\nabla^{(f)}$ be its metric
+dual~\cite{AN00} defined by
 \[
  X g_f(Y,Z) = g_f(\nabla^{(f)}_X Y, Z) + g_f(Y, \nabla^{(m)}_X Z).
 \]
@@ -107,8 +108,9 @@ For $0<q\le 1$, define the symmetric operator monotone power family
  f_0(t) = \frac{t-1}{\log t},
 \end{equation}
 both extended continuously at $t=1$, where $f_0$ is the
-Bogoliubov--Kubo--Mori (BKM) metric, $f_{1/2}$ is the Wigner--Yanase metric,
-and $f_1(t)=(t+1)/2$ is the symmetric logarithmic derivative (SLD) metric.
+Bogoliubov--Kubo--Mori (BKM) metric~\cite{Petz96,Hasegawa97}, $f_{1/2}$ is the
+Wigner--Yanase metric~\cite{Hasegawa93,PS96}, and $f_1(t)=(t+1)/2$ is the
+symmetric logarithmic derivative (SLD) metric~\cite{Helstrom76,Holevo82}.
 Admissibility of $f_q$ for $0<q\le 1$ is established in~\cite[Proposition~2]{CDN22}.
 
 Our first theorem resolves the passage from local patches to global leaves and
@@ -230,6 +232,42 @@ a $+1$ shift when one eigenframe entry vanishes), and
 Proposition~\ref{prop:all-delays} realizes every escape length $m+2\ge 2$ at
 the fixed witness~\eqref{eq:witness-state}, defeating every uniform
 deterministic finite adaptive jet oracle.
+
+\paragraph{Classical context and related literature.}
+In classical information geometry, Chentsov's theorem~\cite{Chentsov82}
+identifies the Fisher--Rao metric as the unique Markov-invariant Riemannian
+metric on finite probability simplices, where the mixture and exponential
+connections form a dually flat structure whose autoparallel submanifolds are
+exponential families~\cite{AN00}. On quantum state manifolds, Morozova and
+Chentsov~\cite{MC91} initiated the noncommutative analogue, Petz~\cite{Petz96}
+classified all completely positive trace-preserving monotone metrics by
+symmetric operator monotone functions (see also~\cite{PS96,HP14}), and
+Lesniewski and Ruskai~\cite{LR99} linked these metrics to quantum
+$f$-divergences and relative entropy. Canonical members of the Petz family
+govern quantum estimation and divergence geometry: the SLD Fisher
+metric~\cite{Helstrom76,Holevo82} ($f_1$), the Wigner--Yanase--Dyson and
+$\alpha$-divergence metrics~\cite{Hasegawa93,PS96} (including $f_{1/2}$), and
+the BKM metric~\cite{Hasegawa97} ($f_0$), which is the unique monotone metric
+whose dual connection $\nabla^{(f_0)}$ is torsion-free and supports
+classical-style finite-dimensional and nonparametric quantum exponential
+families~\cite{GS00,Jencova06}.
+
+Outside $f_0$, the dual connection $\nabla^{(f)}$ has nonzero torsion, so
+$\nabla^{(f)}$-autoparallelity becomes a Frobenius integrability and Sussmann
+orbit-foliation problem for the distribution $F_P$~\cite{Sussmann73}. Recent
+work has approached this problem from two directions: Ciaglia and
+Di~Nocera~\cite{CDN21,CDN22} and Ciaglia, Di~Cosmo, Di~Nocera, and
+Vitale~\cite{CDCDNV23} introduced the power family~\eqref{eq:power-family} and
+characterized it on qubits via transitive Lie group actions and $G$-dual
+teleparallel connections, while Nagaoka and
+Fujiwara~\cite{NF26} analyzed $\nabla^{(f)}$-autoparallelity in quantum
+estimation theory, establishing the SLD every-state criterion and motivating
+the general classification problem recorded in~\cite{SM25}.
+Theorems~\ref{thm:global-det-retraction}--\ref{thm:all-state-qutrit} connect
+these lines by removing global-chart hypotheses via the determinant retraction
+$c$, extending the group-action characterization from qubits to arbitrary
+$n\ge 2$ and to a single commuting qutrit leaf, and classifying fixed
+commuting qutrit scores state by state.
 
 Section~\ref{sec:higher-n} extends the commuting-score analysis to arbitrary
 dimension $n$: we construct global matching-graph leaves with explicit convex
@@ -377,7 +415,7 @@ $k(r)=f(e^{-r})/(1-e^{-r})$ is positive and strictly decreasing on $(0,\infty)$.
 
 \begin{proof}
 \uses{eq:k-h-def}
-By L\"owner's representation for nonnegative operator monotone functions on
+By L\"owner's representation~\cite{Lowner34,HP14} for nonnegative operator monotone functions on
 $(0,\infty)$ together with $t f(1/t)=f(t)$, there exist $\alpha\ge 0$ and a
 finite positive Borel measure $\mu$ on $(0,\infty)$ (not both zero) such that
 $f(t)=\alpha(1+t)+\int_{(0,\infty)}\frac{t(1+s)}{t+s}\,d\mu(s)$.
@@ -805,7 +843,7 @@ cancellation in the positive $e^{bu}$ term) forces all $G_j(b)$ coefficients
 to vanish. Let $w$ be the nonzero continuous $L^2([-1/2,1/2])$ residual of
 $G_{m+1}(b)$ orthogonal to $1$ and $G_j(a),G_j(b)$ ($0\le j\le m$). For small
 $\varepsilon\neq 0$, $1+\varepsilon w>0$ yields a probability mixture of
-symmetrized powers $(t^{1/2+u}+t^{1/2-u})/2$, admissible by L\"owner--Heinz.
+symmetrized powers $(t^{1/2+u}+t^{1/2-u})/2$, admissible by L\"owner--Heinz~\cite{Lowner34,HP14}.
 Then $k_\varepsilon-k_0$ vanishes to order at least $m+1$ at $\pm a$ and exact
 order $m+1$ at $\pm b$, so $h_\varepsilon$ vanishes to order at least $m$ at
 $a$ and exact order $m$ at $b$. In particular, $w\perp G_0(a),G_0(b)$ forces
