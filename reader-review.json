@@ -1897,6 +1897,16 @@
    "run": "ad762c88f48590c3a",
    "text": "359db4e99781a7b0f396dbe8e85f2d0a1db8a3bbce28b4483fc6757c5f0f2b6a",
    "words": "1ed29f42efff264fe542e434469a0ec284a933f1d5e0a71f0e1a6d195f0e73de"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:125 b is evaluated at log-eigenvalue differences",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M1 at 86c800f7aedae32ac439e2b8c0ff74794c02067f",
+   "run": "a9a4b7f236c82f489",
+   "text": "359db4e99781a7b0f396dbe8e85f2d0a1db8a3bbce28b4483fc6757c5f0f2b6a",
+   "words": "fa0e1f1fcff6e34a8b31a95796b77112dc61f164b2fdcecf58811958b3179cc9"
   }
  ],
  "paper-start t": [
@@ -27989,6 +27999,16 @@
    "run": "ad762c88f48590c3a",
    "text": "14320ec1e1ba152310046bd0d434e14d6b2851ccac1f432d078b8288b7f647b7",
    "words": "e0c11dbdffb31f6449fe96f4f47129e6978fda943b8f674378303a3e7f9b431b"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:470 rQ has eigenvalues r and zero",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M2 at 86c800f7aedae32ac439e2b8c0ff74794c02067f",
+   "run": "a9a4b7f236c82f489",
+   "text": "14320ec1e1ba152310046bd0d434e14d6b2851ccac1f432d078b8288b7f647b7",
+   "words": "1560186964fae4c5b5c312213433081e6c6e3fa784f8dd417168da7ec80fa573"
   }
  ],
  "sec:two-gap R": [
