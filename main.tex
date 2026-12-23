@@ -33,43 +33,31 @@ pdfkeywords={quantum information geometry, monotone metrics, quantum exponential
 \begin{document}
 \maketitle
 \begin{abstract}
-On the manifold of faithful $n\times n$ density matrices, a normalized symmetric
-Petz monotone metric $g_f$ and the mixture connection induce a dual connection
-whose parallel vector fields are the metric gradients $F_A$ of linear
-expectation values. We classify when the distribution $F_P$ of a fixed subspace
-$P$ of Hermitian scores modulo scalars integrates to a local or global
-autoparallel submanifold, that is, a quantum exponential family. For $n=2$,
-every score subspace integrates at every state for every Petz metric; for
-$n\ge 3$, universal every-state integrability splits into an exact trichotomy:
-every subspace for the Bogoliubov--Kubo--Mori (BKM) metric $f_0$, precisely the
-commuting subspaces and the full space for the power family $f_q$
-($0<q\le 1$), and only trivial, one-dimensional, and full subspaces for every
-other Petz metric. We prove that this boundary is detected by a single local
-commuting qutrit leaf at one explicit state and is simultaneously equivalent to
-finite-dimensional Lie closure of all expectation gradients in any dimension
-$n\ge 2$. For every Petz metric and every score space, an ambient inward radial
-flow strictly increasing $\log\det(\rho)$ defines an analytic retraction $c$
-onto the zero-expectation slice; any local integral patch extends uniquely to
-its entire $c$-fiber, which is an embedded, relatively closed maximal leaf with
-global expectation coordinates and a unique determinant maximizer at $c(\rho)$.
-For fixed commuting qutrit scores outside $\{f_q:0\le q\le 1\}$, a leaf exists
-at a state if and only if its coherence graph is disconnected, while on regular
-irreducible frames the first Lie-bracket escape length realizes every integer
-at least two at one fixed witness, defeating every uniform deterministic finite
-adaptive jet oracle. For the power family $f_q$ ($0<q\le 1$), we classify all
-leaves of arbitrary dimension via a Lie-triple-system and Sylvester criterion
-whose determinant-maximizing centres form a $q$-independent spectrahedron, and
-prove that every power-metric leaf covers the full interior of the quantum
-convex support with an explicit score-magnitude bound. We also establish
-matching-graph global leaves, an unconditional higher-dimensional regular
-obstruction for all $n\ge 3$, an exact qutrit holonomy and 3D block-slice
-controllability dichotomy (with metric tomography inversion), generic
-two-observable global controllability on $\mathcal{S}_n$ ($n\ge 3$) for all
-positive power metrics with a singular $\Omega(q^{-2/3})$ ($\Omega(q^{-2})$ on
-compact subsets) control-cost transition at BKM, universal metric-independent
-exponential families through $I/n$, two-exponent rigidity across power metrics,
-and a Kubo--Ando logarithmic-moment formula and pointwise inclusion ordering
-for accessible expectation boundaries.
+On the manifold $\mathcal{S}_n$ of faithful $n\times n$ density matrices
+equipped with a normalized symmetric Petz monotone metric $g_f$ and the
+mixture-dual connection, we classify when the expectation-gradient distribution
+$F_P$ of a fixed Hermitian score subspace $P$ integrates to an autoparallel
+quantum exponential family. We prove that while every score subspace integrates
+everywhere for $n=2$, universal every-state integrability for $n\ge 3$ splits
+into an exact trichotomy: all subspaces for Bogoliubov--Kubo--Mori ($f_0$),
+commuting and full subspaces for the power family $f_q$ ($0<q\le 1$), and only
+trivial, one-dimensional, and full subspaces otherwise. A moving-frame two-gap
+Lie bracket shows that one explicit commuting qutrit leaf detects this boundary
+and is equivalent to finite-dimensional Lie closure of all expectation
+gradients in every dimension $n\ge 2$. For every Petz metric and score space,
+an ambient inward radial flow strictly increasing $\log\det(\rho)$ retracts
+$\mathcal{S}_n$ onto the zero-expectation slice, upgrading any local integral
+patch to a unique maximal embedded fiber with global expectation coordinates
+and a unique determinant maximizer. Within the power family, we classify all
+arbitrary-dimensional leaves via a Lie-triple-system and Sylvester criterion
+with $q$-independent spectrahedral centres and prove full interior coverage of
+the quantum convex support. Outside $\{f_q:0\le q\le 1\}$, commuting qutrit
+scores integrate precisely on disconnected coherence graphs, yet escape lengths
+realize every integer at least two at one witness, defeating uniform finite
+adaptive jet oracles. Nonintegrability also generates controllability: two
+generic scores control all of $\mathcal{S}_n$ ($n\ge 3$) for every $0<q\le 1$
+with an $\Omega(q^{-2/3})$ control-cost divergence at BKM, and exact qutrit
+holonomy recovers any Petz metric uniquely.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -1429,9 +1417,9 @@ $\mathcal{C}_P=\{u(\rho):\rho\succeq 0,\ \operatorname{Tr}\rho=1\}\subset\mathbb
 (studied systematically in~\cite{Weis11}). At $q=1$ (SLD) on integrable orbits,
 convex-interior surjectivity connects to real reductive gradient-map
 convexity~\cite{BR17,Biliotti19}. The next theorem resolves expectation
-coverage for all $0<q\le 1$ by an elementary Loewner and Brouwer argument that
-requires neither integrability nor gradient-map structure and supplies an
-explicit score-magnitude bound.
+coverage for all $0<q\le 1$ by an elementary operator-monotonicity and Brouwer
+argument that requires neither integrability nor gradient-map structure and
+supplies a $q$-independent score-magnitude bound.
 
 \begin{theorem}[Full convex expectation coverage for power metrics]\label{thm:power-coverage}
 \uses{eq:power-exp-map,thm:global-det-retraction,thm:power-classification}\ReaderCites{Weis11,BR17,Biliotti19}
@@ -1441,18 +1429,22 @@ and any faithful state $b\in\mathcal{S}_n$ with spectral condition number
 $\kappa(b)=\lambda_{\max}(b)/\lambda_{\min}(b)$. Define $\rho_A$
 by~\eqref{eq:power-exp-map}.
 \begin{enumerate}
-\item For every $A\in P$ with $\lambda=\lambda_{\max}(A)$,
+\item For every $A\in P$, the effective Hermitian generator
+      $M=\frac{1}{q}\log(e^{qA/2}b^q e^{qA/2})$ satisfies
       \begin{equation}\label{eq:power-loewner}
-       \rho_A \preceq \kappa(b)\,e^{q(A-\lambda I)}
-       \qquad\text{and}\qquad
+      \begin{aligned}
+       A+(\log b_{\min})\,I &\preceq M \preceq A+(\log b_{\max})\,I,\\
        \lambda_{\max}(A)-\operatorname{Tr}(A\rho_A)
-       \le \frac{(n-1)\kappa(b)}{eq}.
+       &\le \log n + \log\kappa(b).
+      \end{aligned}
       \end{equation}
 \item Without assuming integrability of $F_P$, the image
       $\{u(\rho_A):A\in P\}$ equals $\operatorname{int}\mathcal{C}_P$.
       Explicitly, if the Euclidean ball $\overline{B}(u_*,\delta)$ lies in
       $\mathcal{C}_P$, there exists $v\in\mathbb{R}^d$ with Euclidean norm
-      $\|v\|\le\frac{(n-1)\kappa(b)}{eq\delta}$ and $u(\rho_{A(v)})=u_*$.
+      $\|v\|\le\frac{\log n+\log\kappa(b)}{\delta}$ and $u(\rho_{A(v)})=u_*$,
+      uniformly over all $q\in(0,1]$ (and persisting in the BKM limit
+      $q\downarrow 0$).
 \item Consequently, whenever $F_P$ admits a maximal integral leaf $L$ through
       $b$ under $f_q$ ($0<q\le 1$), $u(L)=\operatorname{int}\mathcal{C}_P$.
 \end{enumerate}
@@ -1460,25 +1452,25 @@ by~\eqref{eq:power-exp-map}.
 
 \begin{proof}
 \uses{eq:power-exp-map,eq:power-loewner}
-Set $H=\lambda I-A\succeq 0$ and $M=e^{-qH/2}b^q e^{-qH/2}>0$, so
-$\rho_A=M^{1/q}/\operatorname{Tr}(M^{1/q})$. Because $b\preceq b_{\max}I$ and
-$0\prec e^{-qH/2}\preceq I$, congruence gives
-$0\prec M\preceq b_{\max}^q e^{-qH}\preceq b_{\max}^q I$. Although
-$X\mapsto X^{1/q}$ is not operator monotone for $0<q<1$, $M$ commutes with
-itself and every eigenvalue $\mu\in(0,b_{\max}^q]$ of $M$ satisfies
-$\mu^{1/q}=\mu^{\frac{1}{q}-1}\mu\le b_{\max}^{1-q}\mu$, yielding the Loewner
-bound
+Because $b_{\min}^q I\preceq b^q\preceq b_{\max}^q I$ and $e^{qA/2}\succ 0$,
+congruence gives
+$b_{\min}^q e^{qA}\preceq e^{qA/2}b^q e^{qA/2}\preceq b_{\max}^q e^{qA}$.
+Since $x\mapsto\log x$ is operator monotone on $(0,\infty)$ and $q>0$, applying
+$\frac{1}{q}\log$ yields the Loewner sandwich in~\eqref{eq:power-loewner}.
+By~\eqref{eq:power-exp-map}, $\rho_A=e^M/\operatorname{Tr}(e^M)$, so
+$\log\rho_A=M-\log\operatorname{Tr}(e^M)\,I$. Taking the trace against $\rho_A$
+gives the Gibbs identity
 \[
- M^{1/q} \preceq b_{\max}^{1-q} M \preceq b_{\max}\,e^{-qH}.
+ \log\operatorname{Tr}(e^M)
+ = \operatorname{Tr}(M\rho_A) - \operatorname{Tr}(\rho_A\log\rho_A).
 \]
-For a unit eigenvector $w$ of $A$ with eigenvalue $\lambda$,
-$e^{-qH/2}w=w$, so $\lambda_{\max}(M)\ge w^*Mw=w^*b^q w\ge b_{\min}^q$, hence
-$\operatorname{Tr}(M^{1/q})\ge\lambda_{\max}(M)^{1/q}\ge b_{\min}$. Dividing
-proves the first inequality in~\eqref{eq:power-loewner}. Pairing with
-$H\succeq 0$ gives
-$\lambda-\operatorname{Tr}(A\rho_A)=\operatorname{Tr}(H\rho_A)\le\kappa(b)\operatorname{Tr}(He^{-qH})$.
-Since $H$ has at least one zero eigenvalue and $xe^{-qx}\le 1/(eq)$ for
-$x\ge 0$, the second inequality in~\eqref{eq:power-loewner} follows.
+The lower Loewner bound gives
+$\log\operatorname{Tr}(e^M)\ge\lambda_{\max}(M)\ge\lambda_{\max}(A)+\log b_{\min}$,
+while the upper Loewner bound and the von Neumann entropy bound
+$-\operatorname{Tr}(\rho_A\log\rho_A)\le\log n$ give
+$\operatorname{Tr}(M\rho_A)-\operatorname{Tr}(\rho_A\log\rho_A)\le\operatorname{Tr}(A\rho_A)+\log b_{\max}+\log n$.
+Combining the two inequalities yields
+$\lambda_{\max}(A)-\operatorname{Tr}(A\rho_A)\le\log n+\log\kappa(b)$.
 
 If $\overline{B}(u_*,\delta)\subset\mathcal{C}_P$, then for every
 $v\in\mathbb{R}^d$,
@@ -1486,17 +1478,26 @@ $\lambda_{\max}(A(v))=\max_{\sigma\succeq 0,\operatorname{Tr}\sigma=1}\langle v,
 so~\eqref{eq:power-loewner} gives
 \[
  \langle v,\,u(\rho_{A(v)})-u_*\rangle
- \ge \delta\|v\| - \frac{(n-1)\kappa(b)}{eq}.
+ \ge \delta\|v\| - \bigl(\log n + \log\kappa(b)\bigr).
 \]
-For any $R>\frac{(n-1)\kappa(b)}{eq\delta}$, the inner product is strictly
+For any $R>\frac{\log n+\log\kappa(b)}{\delta}$, the inner product is strictly
 positive on $\partial B_R$. By Brouwer's fixed-point theorem (applied to
 $v\mapsto -R F(v)/\|F(v)\|$ if $F(v)=u(\rho_{A(v)})-u_*$ had no zero in
 $\overline{B}_R$), there exists $v\in B_R$ with $u(\rho_{A(v)})=u_*$; letting
-$R\downarrow\frac{(n-1)\kappa(b)}{eq\delta}$ by compactness gives the closed
-bound. Finally, for every $A\in P$, $t\mapsto\rho_{tA}$ is the integral curve
-of $F_A$ through $b$ and stays in any maximal integral leaf $L$ through $b$,
-so $\operatorname{int}\mathcal{C}_P=\{u(\rho_A):A\in P\}\subseteq u(L)\subseteq u(\mathcal{S}_n)\subseteq\operatorname{int}\mathcal{C}_P$.
+$R\downarrow\frac{\log n+\log\kappa(b)}{\delta}$ by compactness gives the
+closed bound, which passes to $q\downarrow 0$ by Lie--Trotter convergence of
+$\rho_{A(v)}$ to the BKM exponential family through $b$. Finally, for every
+$A\in P$, $t\mapsto\rho_{tA}$ is the integral curve of $F_A$ through $b$ and
+stays in any maximal integral leaf $L$ through $b$, so
+$\operatorname{int}\mathcal{C}_P=\{u(\rho_A):A\in P\}\subseteq u(L)\subseteq u(\mathcal{S}_n)\subseteq\operatorname{int}\mathcal{C}_P$.
 \end{proof}
+
+In contrast to the singular control-cost transition of
+Proposition~\ref{prop:control-cost-transition}, where steering outside the BKM
+exponential family requires control cost at least $\Omega(q^{-2/3})$ as
+$q\downarrow 0$, Theorem~\ref{thm:power-coverage} shows that matching any
+interior feasible expectation vector requires a score magnitude bounded
+uniformly across $q\in(0,1]$.
 
 \begin{proposition}[Two-exponent rigidity across power metrics]\label{prop:two-exponents}
 \ReaderPlate{7}

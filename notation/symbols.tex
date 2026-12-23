@@ -7,10 +7,6 @@
   {Petz monotone metric}{Riemannian metric}
   {Normalized symmetric monotone metric on faithful density matrices determined by the operator monotone function $f$.}
   {}{paper-start}
-\ReaderSymbol{paper-start}{F_A}
-  {Expectation gradient field}{Vector field on $\mathcal{S}_n$}
-  {The $g_f$-gradient of the linear expectation functional $\rho\mapsto\operatorname{Tr}(\rho A)$, given by $J_\rho A - \operatorname{Tr}(\rho A)\rho$.}
-  {}{paper-start}
 \ReaderSymbol{paper-start}{P}
   {Score subspace}{Real vector space}
   {Real subspace of traceless Hermitian $n\times n$ matrices representing Hermitian scores modulo scalars.}
@@ -22,10 +18,6 @@
 \ReaderSymbol{paper-start}{\rho}
   {Quantum state}{Faithful density matrix}
   {Positive definite Hermitian $n\times n$ matrix of trace one.}
-  {}{paper-start}
-\ReaderSymbol{paper-start}{c}
-  {Determinant retraction}{Real-analytic map $\mathcal{S}_n\to\mathcal{B}$}
-  {Inward radial retraction sending each state to the unique zero-expectation determinant maximizer on its fiber.}
   {}{paper-start}
 \ReaderSymbol{paper-start}{f_0}
   {BKM operator monotone function}{Function $(0,\infty)\to(0,\infty)$}
@@ -39,23 +31,21 @@
   {Power exponent}{Real parameter in $[0,1]$}
   {Parameter indexing the power monotone metrics $f_q$, with $q=0$ giving BKM, $q=1/2$ Wigner--Yanase, and $q=1$ SLD.}
   {}{paper-start}
-\ReaderSymbol{paper-start}{I}
-  {Identity matrix}{Matrix in $\mathrm{Herm}(n)$}
-  {The $n\times n$ identity matrix; $I/n$ is the maximally mixed state.}
+\ReaderSymbol{paper-start}{\mathcal{S}_n}
+  {Faithful state manifold}{Real-analytic manifold}
+  {Manifold of positive definite Hermitian $n\times n$ matrices with trace one.}
   {}{paper-start}
 
 % sec:intro
 \ReaderUse{sec:intro}{paper-start}{n}
 \ReaderUse{sec:intro}{paper-start}{g_f}
-\ReaderUse{sec:intro}{paper-start}{F_A}
 \ReaderUse{sec:intro}{paper-start}{P}
 \ReaderUse{sec:intro}{paper-start}{F_P}
 \ReaderUse{sec:intro}{paper-start}{\rho}
-\ReaderUse{sec:intro}{paper-start}{c}
 \ReaderUse{sec:intro}{paper-start}{f_0}
 \ReaderUse{sec:intro}{paper-start}{f_q}
 \ReaderUse{sec:intro}{paper-start}{q}
-\ReaderUse{sec:intro}{paper-start}{I}
+\ReaderUse{sec:intro}{paper-start}{\mathcal{S}_n}
 \ReaderSymbol{sec:intro}{E_{11}}
   {First diagonal projector}{Matrix unit}
   {Diagonal matrix unit with $1$ in entry $(1,1)$ (taken modulo scalars as a score).}
@@ -68,9 +58,17 @@
   {Operator monotone function}{Function $(0,\infty)\to(0,\infty)$}
   {Normalized symmetric operator monotone function satisfying $f(1)=1$ and $t f(1/t)=f(t)$.}
   {}{sec:intro}
-\ReaderSymbol{sec:intro}{\mathcal{S}_n}
-  {Faithful state manifold}{Real-analytic manifold}
-  {Manifold of positive definite Hermitian $n\times n$ matrices with trace one.}
+\ReaderSymbol{sec:intro}{F_A}
+  {Expectation gradient field}{Vector field on $\mathcal{S}_n$}
+  {The $g_f$-gradient of the linear expectation functional $\rho\mapsto\operatorname{Tr}(\rho A)$, given by $J_\rho A - \operatorname{Tr}(\rho A)\rho$.}
+  {}{sec:intro}
+\ReaderSymbol{sec:intro}{c}
+  {Determinant retraction}{Real-analytic map $\mathcal{S}_n\to\mathcal{B}$}
+  {Inward radial retraction sending each state to the unique zero-expectation determinant maximizer on its fiber.}
+  {}{sec:intro}
+\ReaderSymbol{sec:intro}{I}
+  {Identity matrix}{Matrix in $\mathrm{Herm}(n)$}
+  {The $n\times n$ identity matrix; $I/n$ is the maximally mixed state.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{t}
   {Spectral ratio}{Positive real number}
@@ -250,14 +248,14 @@
 \ReaderUse{sec:global}{paper-start}{P}
 \ReaderUse{sec:global}{paper-start}{F_P}
 \ReaderUse{sec:global}{paper-start}{\rho}
-\ReaderUse{sec:global}{paper-start}{c}
-\ReaderUse{sec:global}{sec:intro}{\mathcal{S}_n}
+\ReaderUse{sec:global}{sec:intro}{c}
+\ReaderUse{sec:global}{paper-start}{\mathcal{S}_n}
 \ReaderUse{sec:global}{sec:intro}{J_\rho}
 \ReaderUse{sec:global}{sec:intro}{A}
 \ReaderUse{sec:global}{sec:intro}{A_1}
 \ReaderUse{sec:global}{sec:intro}{A_i}
 \ReaderUse{sec:global}{sec:intro}{A_d}
-\ReaderUse{sec:global}{paper-start}{I}
+\ReaderUse{sec:global}{sec:intro}{I}
 \ReaderUse{sec:global}{sec:intro}{i}
 \ReaderUse{sec:global}{sec:intro}{j}
 \ReaderUse{sec:global}{sec:intro}{d}
@@ -353,7 +351,7 @@
   {Example Riemannian metric}{Analytic metric on $\mathbb{R}^4$}
   {Positive definite metric $|du|^2+|dc_0|^2$ in Example~\ref{ex:affine-separation}.}
   {}{sec:global}
-\ReaderUse{sec:global}{paper-start}{F_A}
+\ReaderUse{sec:global}{sec:intro}{F_A}
 \ReaderSymbol{sec:global}{u}
   {Expectation map or affine coordinate}{Map $\mathcal{S}_n\to\mathbb{R}^d$ or vector in $\mathbb{R}^2$}
   {Expectation map $u(\rho)=(\operatorname{Tr}(\rho A_i))_{i=1}^d$ (with differential $du_\rho$), or affine coordinate $u=(u_1,u_2)$ on $\mathbb{R}^4$ in Example~\ref{ex:affine-separation}.}
@@ -402,11 +400,11 @@
 \ReaderUse{sec:two-gap}{paper-start}{q}
 \ReaderUse{sec:two-gap}{paper-start}{P}
 \ReaderUse{sec:two-gap}{paper-start}{F_P}
-\ReaderUse{sec:two-gap}{paper-start}{F_A}
+\ReaderUse{sec:two-gap}{sec:intro}{F_A}
 \ReaderUse{sec:two-gap}{paper-start}{\rho}
 \ReaderUse{sec:two-gap}{sec:intro}{E_{11}}
 \ReaderUse{sec:two-gap}{sec:intro}{E_{22}}
-\ReaderUse{sec:two-gap}{sec:intro}{\mathcal{S}_n}
+\ReaderUse{sec:two-gap}{paper-start}{\mathcal{S}_n}
 \ReaderUse{sec:two-gap}{sec:intro}{J_\rho}
 \ReaderUse{sec:two-gap}{sec:intro}{A}
 \ReaderUse{sec:two-gap}{sec:intro}{F_B}
@@ -414,7 +412,7 @@
   {Composed radial function}{Real-valued function on $\mathbb{R}$}
   {Scalar function $G(t)=g(2\sqrt{1+t^2})$ arising in the noncommuting qubit example.}
   {}{sec:two-gap}
-\ReaderUse{sec:two-gap}{paper-start}{I}
+\ReaderUse{sec:two-gap}{sec:intro}{I}
 \ReaderUse{sec:two-gap}{paper-start}{f_0}
 \ReaderUse{sec:two-gap}{sec:intro}{i}
 \ReaderUse{sec:two-gap}{sec:intro}{\lambda_i}
@@ -649,11 +647,11 @@
 \ReaderUse{sec:qutrit}{paper-start}{q}
 \ReaderUse{sec:qutrit}{paper-start}{P}
 \ReaderUse{sec:qutrit}{paper-start}{F_P}
-\ReaderUse{sec:qutrit}{paper-start}{F_A}
+\ReaderUse{sec:qutrit}{sec:intro}{F_A}
 \ReaderUse{sec:qutrit}{paper-start}{\rho}
 \ReaderUse{sec:qutrit}{sec:intro}{E_{11}}
 \ReaderUse{sec:qutrit}{sec:intro}{E_{22}}
-\ReaderUse{sec:qutrit}{paper-start}{I}
+\ReaderUse{sec:qutrit}{sec:intro}{I}
 \ReaderSymbol{sec:qutrit}{G}
   {Metric Gram matrix}{Positive definite $d\times d$ matrix}
   {Jacobian $du\,F$ with entries $g_f(F_{A_i},F_{A_j})$.}
@@ -924,13 +922,13 @@
 \ReaderUse{sec:higher-n}{paper-start}{g_f}
 \ReaderUse{sec:higher-n}{paper-start}{f_q}
 \ReaderUse{sec:higher-n}{paper-start}{F_P}
-\ReaderUse{sec:higher-n}{paper-start}{F_A}
+\ReaderUse{sec:higher-n}{sec:intro}{F_A}
 \ReaderUse{sec:higher-n}{paper-start}{\rho}
 \ReaderUse{sec:higher-n}{sec:intro}{\Gamma}
 \ReaderUse{sec:higher-n}{sec:intro}{A}
 \ReaderUse{sec:higher-n}{sec:two-gap}{B}
 \ReaderUse{sec:higher-n}{sec:intro}{F_B}
-\ReaderUse{sec:higher-n}{paper-start}{I}
+\ReaderUse{sec:higher-n}{sec:intro}{I}
 \ReaderUse{sec:higher-n}{sec:intro}{i}
 \ReaderUse{sec:higher-n}{sec:intro}{j}
 \ReaderUse{sec:higher-n}{sec:intro}{E_{aa}}
@@ -1231,13 +1229,13 @@
 \ReaderUse{sec:noncommuting}{paper-start}{q}
 \ReaderUse{sec:noncommuting}{paper-start}{P}
 \ReaderUse{sec:noncommuting}{paper-start}{F_P}
-\ReaderUse{sec:noncommuting}{paper-start}{F_A}
+\ReaderUse{sec:noncommuting}{sec:intro}{F_A}
 \ReaderUse{sec:noncommuting}{paper-start}{\rho}
 \ReaderUse{sec:noncommuting}{sec:intro}{E_{11}}
 \ReaderUse{sec:noncommuting}{sec:intro}{A}
 \ReaderUse{sec:noncommuting}{sec:intro}{F_B}
 \ReaderUse{sec:noncommuting}{sec:two-gap}{h}
-\ReaderUse{sec:noncommuting}{paper-start}{I}
+\ReaderUse{sec:noncommuting}{sec:intro}{I}
 \ReaderUse{sec:noncommuting}{paper-start}{f_0}
 \ReaderUse{sec:noncommuting}{sec:intro}{i}
 \ReaderUse{sec:noncommuting}{sec:intro}{j}
@@ -1294,8 +1292,8 @@
   {Function $b(r)=1/k(r)$ in Proposition~\ref{prop:bkm-noncommuting} and Corollary~\ref{cor:holonomy-tomography}, or faithful base state / determinant-maximizing centre $b\in\mathcal{S}_n$ in Theorems~\ref{thm:power-classification}--\ref{thm:power-coverage}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{H}
-  {Hermitian score, shifted matrix, or radial function}{Matrix or increasing function}
-  {Score $H\in P$ (Proposition~\ref{prop:bkm-noncommuting}), traceless Hermitian $H\in\mathrm{Herm}_0(n)$ (Theorem~\ref{thm:power-classification}), shifted positive semidefinite matrix $H=\lambda I-A\succeq 0$ (Theorem~\ref{thm:power-coverage}), or qubit radial coordinate $H(r)$ (Proposition~\ref{prop:qubit-boundary}).}
+  {Hermitian score or radial function}{Matrix or increasing function}
+  {Score $H\in P$ (Proposition~\ref{prop:bkm-noncommuting}), traceless Hermitian $H\in\mathrm{Herm}_0(n)$ (Theorem~\ref{thm:power-classification}), or qubit radial coordinate $H(r)$ (Proposition~\ref{prop:qubit-boundary}).}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{B}
   {Second score, active block, powered centre, or ball}{Matrix or Euclidean ball}
@@ -1474,8 +1472,8 @@
   {Ball $\{v\in\mathbb{R}^d:\|v\|<R\}$ used in the Brouwer fixed-point step of Theorem~\ref{thm:power-coverage}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{\mu}
-  {Eigenvalue or Kubo--Ando measure}{Positive real number or probability measure}
-  {Eigenvalue $\mu\in(0,b_{\max}^q]$ of $M$ (Theorem~\ref{thm:power-coverage}), or unique symmetric probability measure on $[0,1]$ representing $f(t)=\int_0^1 \frac{t}{s+(1-s)t}\,d\mu(s)$ (Corollary~\ref{cor:kubo-ando-boundary}).}
+  {Kubo--Ando measure}{Symmetric probability measure on $[0,1]$}
+  {Unique symmetric probability measure on $[0,1]$ representing $f(t)=\int_0^1 \frac{t}{s+(1-s)t}\,d\mu(s)$ in Corollary~\ref{cor:kubo-ando-boundary}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{H_f}
   {Metric-indexed radial coordinate}{Function $[0,\infty)\to[0,\infty)$}
@@ -1502,16 +1500,8 @@
   {Coordinate vector $v\in\mathbb{R}^d$ parametrizing $A(v)=\sum_{i=1}^d v_i A_i\in P$ in Theorem~\ref{thm:power-coverage}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{M}
-  {Congruence orbit or positive matrix}{Submanifold or positive definite matrix}
-  {Group orbit $M=G\cdot[S]$ (Theorem~\ref{thm:power-classification}), or positive matrix $M=e^{-qH/2}b^q e^{-qH/2}$ (Theorem~\ref{thm:power-coverage}).}
-  {}{sec:noncommuting}
-\ReaderSymbol{sec:noncommuting}{\lambda}
-  {Maximum score eigenvalue}{Real number}
-  {Largest eigenvalue $\lambda=\lambda_{\max}(A)$ of $A\in P$ in Theorem~\ref{thm:power-coverage}.}
-  {}{sec:noncommuting}
-\ReaderSymbol{sec:noncommuting}{w}
-  {Top eigenvector of score}{Unit vector in $\mathbb{C}^n$}
-  {Unit eigenvector of $A$ with eigenvalue $\lambda=\lambda_{\max}(A)$ in Theorem~\ref{thm:power-coverage}.}
+  {Congruence orbit or effective generator}{Submanifold or Hermitian matrix}
+  {Group orbit $M=G\cdot[S]$ (Theorem~\ref{thm:power-classification}), or effective Hermitian generator $M=\frac{1}{q}\log(e^{qA/2}b^q e^{qA/2})$ (Theorem~\ref{thm:power-coverage}).}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{R}
   {Radius bound}{Positive real number}
@@ -1601,7 +1591,7 @@
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{X}
   {Score field or Lie element}{Vector field or matrix}
-  {Expectation gradient $X=F_H$ (Proposition~\ref{prop:bkm-noncommuting}), Lie algebra element $X=H+D\in\mathfrak{g}$ or $X=B^{-1/2}e^{qA/2}B^{1/2}$ (Theorem~\ref{thm:power-classification}), or positive matrix argument $X$ (Theorem~\ref{thm:power-coverage}).}
+  {Expectation gradient $X=F_H$ (Proposition~\ref{prop:bkm-noncommuting}), or Lie algebra element $X=H+D\in\mathfrak{g}$ or $X=B^{-1/2}e^{qA/2}B^{1/2}$ (Theorem~\ref{thm:power-classification}).}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{Y}
   {Second noncommuting score field}{Vector field on $\mathcal{M}_3$}
