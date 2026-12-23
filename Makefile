@@ -28,7 +28,11 @@ visual:
 	if grep -m 10 -E 'Overfull|LaTeX Warning:|Package .* Warning:|Missing character:' "$$tmp/monotone_visual_proof.log"; then exit 1; fi; \
 	pdfinfo "$$tmp/monotone_visual_proof.pdf" | grep -E '^(Title|Author|Pages):'; \
 	mkdir -p "$$tmp/pages"; \
-	pdftoppm -png -r 180 "$$tmp/monotone_visual_proof.pdf" "$$tmp/pages/page"; \
+	pages=$$(pdfinfo "$$tmp/monotone_visual_proof.pdf" | sed -n 's/^Pages: *//p'); \
+	for page in $$(seq 1 "$$pages"); do \
+	  pdftoppm -png -r 180 -f "$$page" -l "$$page" -singlefile \
+	    "$$tmp/monotone_visual_proof.pdf" "$$tmp/pages/page-$$page"; \
+	done; \
 	if test "$(ACTION)" = update; then \
 	  cp "$$tmp/monotone_visual_proof.pdf" visual_proof/monotone_visual_proof.pdf; \
 	  mkdir -p visual_proof/pages; rm -f visual_proof/pages/page-*.png; \

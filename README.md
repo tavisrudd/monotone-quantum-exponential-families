@@ -12,24 +12,25 @@ On the manifold of faithful $n\times n$ density matrices, a normalized symmetric
 
 ## Visual companion
 
-When does a fixed space of Hermitian scores integrate to an autoparallel quantum exponential family, and why does one function of one variable decide it? The [visual guide (PDF)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf) walks through the proof of all main results in eight plates.
+When does a fixed space of Hermitian scores integrate to an autoparallel quantum exponential family, and why does one function of one variable decide it? The [visual guide (PDF)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf) walks through the proof of all main results in nine plates.
 
 [![Cover: The function h = (1 - b')/b^2 is constant for every power metric f_q and curves away for non-power metrics such as the harmonic mean.](visual_proof/pages/page-1.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf)
 
 <p>
 <a id="proof-thumbnails" name="proof-thumbnails"></a><a name="user-content-proof-thumbnails"></a>
-<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=2"><img src="visual_proof/pages/page-2.png" width="110" alt="Go to proof plate 1"></a>
-<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=3"><img src="visual_proof/pages/page-3.png" width="110" alt="Go to proof plate 2"></a>
-<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=4"><img src="visual_proof/pages/page-4.png" width="110" alt="Go to proof plate 3"></a>
-<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=5"><img src="visual_proof/pages/page-5.png" width="110" alt="Go to proof plate 4"></a>
-<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=6"><img src="visual_proof/pages/page-6.png" width="110" alt="Go to proof plate 5"></a>
-<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=7"><img src="visual_proof/pages/page-7.png" width="110" alt="Go to proof plate 6"></a>
-<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=8"><img src="visual_proof/pages/page-8.png" width="110" alt="Go to proof plate 7"></a>
-<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=9"><img src="visual_proof/pages/page-9.png" width="110" alt="Go to proof plate 8"></a>
+<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=2"><img src="visual_proof/pages/page-2.png" width="80" alt="Go to proof plate 1"></a>
+<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=3"><img src="visual_proof/pages/page-3.png" width="80" alt="Go to proof plate 2"></a>
+<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=4"><img src="visual_proof/pages/page-4.png" width="80" alt="Go to proof plate 3"></a>
+<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=5"><img src="visual_proof/pages/page-5.png" width="80" alt="Go to proof plate 4"></a>
+<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=6"><img src="visual_proof/pages/page-6.png" width="80" alt="Go to proof plate 5"></a>
+<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=7"><img src="visual_proof/pages/page-7.png" width="80" alt="Go to proof plate 6"></a>
+<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=8"><img src="visual_proof/pages/page-8.png" width="80" alt="Go to proof plate 7"></a>
+<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=9"><img src="visual_proof/pages/page-9.png" width="80" alt="Go to proof plate 8"></a>
+<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=10"><img src="visual_proof/pages/page-10.png" width="80" alt="Go to proof plate 9"></a>
 </p>
 
 <details>
-<summary><strong>Show or hide all 8 plates</strong></summary>
+<summary><strong>Show or hide all 9 plates</strong></summary>
 
 <a id="proof-plate-1" name="proof-plate-1"></a><a name="user-content-proof-plate-1"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
@@ -61,7 +62,11 @@ When does a fixed space of Hermitian scores integrate to an autoparallel quantum
 
 <a id="proof-plate-8" name="proof-plate-8"></a><a name="user-content-proof-plate-8"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 8. Off-center qubit leaves miss an outer annulus whenever H(infinity) is finite, and strict monotonicity of tanh(q_1 x/2)/tanh(q_2 x/2) forces two passing power exponents to pass on all positive exponents up to 1.](visual_proof/pages/page-9.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=9)
+[![Plate 8. For b(r) = sinh(theta r)/theta the bracket weight splits into one term for each gap, so the bracket score is a sum of two commutators; for diagonal scores it has zero diagonal, on a leaf it is diagonal, and so it vanishes.](visual_proof/pages/page-9.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=9)
+
+<a id="proof-plate-9" name="proof-plate-9"></a><a name="user-content-proof-plate-9"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
+[![Plate 9. Off-center qubit leaves miss an outer annulus whenever H(infinity) is finite, and strict monotonicity of tanh(q_1 x/2)/tanh(q_2 x/2) forces two passing power exponents to pass on all positive exponents up to 1.](visual_proof/pages/page-10.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=10)
 
 </details>
 

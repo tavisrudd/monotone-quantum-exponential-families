@@ -38,7 +38,7 @@
  {\sizeat{12}{14}#4\par}\vspace{11pt}\hr\vspace{13pt}}
 \newcommand{\takeaway}[1]{\par\vfill\hr\vspace{10pt}
  {\centering\sizeat{13}{16}\bfseries #1\par}
- \vspace{15pt}\repo\hfill\mono{\pageno/8}}
+ \vspace{15pt}\repo\hfill\mono{\pageno/9}}
 \newenvironment{panel}{\begin{minipage}[t]{.483\linewidth}\sizeat{10.5}{12.6}\raggedright}{\end{minipage}}
 \newenvironment{fig}{\par\vspace{8pt}\centering\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,line cap=round,line join=round,every node/.style={font=\sizeat{10.5}{12.6}}]
  \path[use as bounding box] (0,0) rectangle (12,5.4);}
@@ -90,7 +90,7 @@
 \end{minipage}
 \vfill
 \hr\vspace{10pt}
-\repo\hfill\mono{A visual guide in eight plates}
+\repo\hfill\mono{A visual guide in nine plates}
 
 % ==================== PLATE 1 ====================
 \plate{1}{THE RETRACTION}{An inward radial flow turns any local leaf into a global fiber}
@@ -351,7 +351,7 @@ Decompose $\rho=\bigoplus_c p_c\,\sigma_c$ across the connected components of $\
  \node[below,gold] at (6.9,-1.3) {\sizeat{9}{11}classical scalars};
 \end{scope}
 \end{fig}
-\captionline{Theorem 6.1: A matching graph on $n=6$ vertices. Because every qubit score space integrates (Plate 8) and weights $p_c$ evolve classically, the full $(n-1)$-dimensional leaf exists for every symmetric Petz metric.}
+\captionline{Theorem 6.1: A matching graph on $n=6$ vertices. Because every qubit score space integrates (Plate 9) and weights $p_c$ evolve classically, the full $(n-1)$-dimensional leaf exists for every symmetric Petz metric.}
 \medskip
 On each qubit edge $e$, the transverse linearized coordinate $d_e=(H(r_e)\hat{v}_e)_\perp$ is invariant along the leaf, fixing a clean radial factor $\eta_e=\sqrt{1-|d_e|^2/H(\infty)^2}\in(0,1]$.
 \end{panel}\hfill
@@ -501,7 +501,75 @@ Conversely, if $P$ is a Lie triple system, then $\operatorname{ad}_L^2$ preserve
 \takeaway{Theorem 7.2: For $f(0^+)>0$, a score space integrates at some faithful state if and only if it is a Lie triple system.}
 
 % ==================== PLATE 8 ====================
-\plate{8}{BOUNDARIES AND RIGIDITY}{Two boundary cases: qubit leaves and pairs of power metrics}
+\plate{8}{SEPARATED WEIGHTS}{When the weight splits, the bracket score vanishes on every leaf}
+{Take $b(r)=\sinh(\theta r)/\theta$ with $0<\theta\le1$: the harmonic mean at $\theta=1$, the geometric mean at $\theta=1/2$, tending to BKM as $\theta\to0$. Now $f(t)/t$ has finite integral at $0$, so the alignment argument of Plate 7 does not apply.}
+\begin{panel}
+\sub{One term of the weight for each gap}{local argument}
+Put $w(r)=\tanh(\theta r/2)$. For this $b$, the comparison of Plate 2 becomes
+\[
+ \gamma(x,y)=\frac{b(x)+b(y)-b(x+y)}{b(x)\,b(y)}=-\theta\,\bigl({\color{red}w(x)}+{\color{gold}w(y)}\bigr).
+\]
+\begin{fig}
+% The same product A_il B_lj twice; the weight sits on one step at a time
+\foreach \dx in {0,6.3}{
+ \draw[secondary,thin] (\dx+1.0,1.3)--(\dx+1.0,4.9);
+ \foreach \y/\lbl in {4.7/{$s_i$},3.1/{$s_l$},1.5/{$s_j$}}{
+  \fill[blue] (\dx+1.0,\y) circle(2.7pt) node[left=6pt,ink] {\lbl};}}
+\draw[highlight,<->,line width=1.3pt] (1.45,3.2)--(1.45,4.6) node[midway,right=4pt,red] {$x$: \ $w(x)\,A_{il}$};
+\draw[secondary,<->,line width=.8pt] (1.45,1.6)--(1.45,3.0) node[midway,right=4pt,secondary] {$y$: \ $B_{lj}$};
+\draw[secondary,<->,line width=.8pt] (7.75,3.2)--(7.75,4.6) node[midway,right=4pt,secondary] {$x$: \ $A_{il}$};
+\draw[other,<->,line width=1.3pt] (7.75,1.6)--(7.75,3.0) node[midway,right=4pt,gold] {$y$: \ $w(y)\,B_{lj}$};
+\node at (5.2,3.1) {\sizeat{16}{18}$+$};
+\node[red] at (2.3,0.65) {sum over $l$: $(\mathcal{T}A\,B)_{ij}$};
+\node[gold] at (8.6,0.65) {sum over $l$: $(A\,\mathcal{T}B)_{ij}$};
+\end{fig}
+\captionline{Here $x=s_i-s_l$ and $y=s_l-s_j$. Each term depends on one step, so one score absorbs it: $(\mathcal{T}A)_{il}=w(s_i-s_l)A_{il}$, with $\mathcal{T}=\tanh(\theta\operatorname{ad}_L/2)$.}
+\medskip
+The products $B_{il}A_{lj}$ split the same way. Together,
+\[
+ \beta=-\theta\bigl([\mathcal{T}A,B]+[A,\mathcal{T}B]\bigr).
+\]
+By Remark 6.8, only these metrics and BKM have weights that separate.
+\end{panel}\hfill
+\begin{panel}
+\sub{A zero diagonal meets a diagonal matrix}{local argument}
+Let $A=\operatorname{diag}(a)$ and $B$ be diagonal. For any $X$, $[A,X]_{pq}=(a_p-a_q)X_{pq}$, which is $0$ when $p=q$. Both commutators in $\beta$ have this form.
+\begin{fig}
+\foreach \ox in {0.45,4.65,8.85}{
+ \foreach \i in {0,1,2}\foreach \j in {0,1,2}\draw[secondary,thin] (\ox+0.9*\j,1.35+0.9*\i) rectangle +(0.9,0.9);}
+% zero diagonal
+\foreach \c in {0,1,2}{
+ \fill[red!14] (0.45+0.9*\c,3.15-0.9*\c) rectangle +(0.9,0.9);
+ \draw[secondary,thin] (0.45+0.9*\c,3.15-0.9*\c) rectangle +(0.9,0.9);
+ \node[red] at (0.9+0.9*\c,3.6-0.9*\c) {$0$};
+ \node[blue] at (5.1+0.9*\c,3.6-0.9*\c) {$\ast$};
+ \node[red] at (9.3+0.9*\c,3.6-0.9*\c) {$0$};}
+\foreach \r/\c in {0/1,0/2,1/0,1/2,2/0,2/1}{
+ \node[blue] at (0.9+0.9*\c,3.6-0.9*\r) {$\ast$};
+ \fill[red!14] (4.65+0.9*\c,3.15-0.9*\r) rectangle +(0.9,0.9);
+ \draw[secondary,thin] (4.65+0.9*\c,3.15-0.9*\r) rectangle +(0.9,0.9);
+ \node[red] at (5.1+0.9*\c,3.6-0.9*\r) {$0$};
+ \node[red] at (9.3+0.9*\c,3.6-0.9*\r) {$0$};}
+\node at (1.8,4.6) {$\beta$ from commutators};
+\node at (6.0,4.6) {$\beta\in P$ on a leaf};
+\node[red] at (10.2,4.6) {$\beta=0$};
+\node at (3.9,2.7) {and};
+\draw[->,secondary,line width=1.1pt] (7.65,2.7)--(8.55,2.7);
+\node[secondary] at (1.8,0.85) {\sizeat{9.5}{11.5}zero diagonal};
+\node[secondary] at (6.0,0.85) {\sizeat{9.5}{11.5}diagonal};
+\node[secondary] at (10.2,0.85) {\sizeat{9.5}{11.5}no entry survives};
+\end{fig}
+\captionline{Entry patterns in the score basis, drawn for $n=3$. An asterisk is an entry the condition leaves free. The same two patterns exclude each other's entries for every $n$.}
+\medskip
+Let $P$ be all diagonal scores and suppose a leaf has connected $\Gamma(\rho)$ on $n\ge3$ vertices. On an open dense set $\beta=0$ forces the columns of $M$, $M_{ai}=|U_{ai}|^2$, to be equal (proof of Theorem 6.7), so $M_{ai}=1/n$ and $\rho$ has diagonal $I/n$. By Plate 1 the diagonal of $\rho$ gives coordinates on the leaf, so this can happen at one point only: a contradiction.
+
+\medskip
+A general state splits into its components. Those with one or two vertices integrate by Plate 5, which gives the converse in every dimension.
+\end{panel}
+\takeaway{Theorem 6.7: For these metrics, diagonal scores integrate exactly when every component of $\Gamma(\rho)$ has at most two vertices.}
+
+% ==================== PLATE 9 ====================
+\plate{9}{BOUNDARIES AND RIGIDITY}{Two boundary cases: qubit leaves and pairs of power metrics}
 {On qubits, the integral of $f(t)/t$ near zero decides whether off-center leaves fill the Bloch ball; for noncommuting planes, two passing power exponents force all of $(0,1]$.}
 \begin{panel}
 \sub{A qubit leaf can miss an outer annulus}{exact example}
