@@ -9,7 +9,7 @@
   },
   "curvature": {
     "figure": "fig:curvature-family",
-    "caption": "Exact bracket curvature h(r) = k'(r) + k(r)^2 on r in [0, 4]. The shaded band [0, 1/4] is foliated by flat lines h_q = q^2/4 of the BKM and power family; every other symmetric Petz metric curves away, illustrated by the harmonic mean."
+    "caption": "The function h = (1 - b')/b^2 on [0, 4], where b(r) = (e^r - 1)/f(e^r). It is constant, h = q^2/4, for every metric of the power family; every other symmetric Petz metric has a nonconstant h, illustrated by the harmonic mean."
   },
   "regions": {
     "figure": "fig:expectation-regions",

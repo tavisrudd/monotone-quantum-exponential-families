@@ -1,5 +1,5 @@
 {
-  "context": "In classical statistics, Chentsov's theorem fixes a single Fisher metric and every linear family of scores integrates to an exponential family. For quantum density matrices, the Fisher metric splits into an infinite family of [Petz monotone metrics](term:petz-metric), and the dual connection acquires torsion. [Nagaoka's problem](source:fdig) asks which pairs of a faithful state and a score subspace still integrate to an autoparallel quantum exponential family (extending the symmetric logarithmic derivative case of [Nagaoka and Fujiwara](source:nf26)). On qubits, every score space works for every metric. On three or more levels, universal every-state integrability splits into an exact trichotomy—all subspaces for Bogoliubov–Kubo–Mori, commuting and full subspaces for the [power family](source:cdn22), and only trivial, one-dimensional, and full subspaces otherwise—detected by a single commuting qutrit leaf at one explicit state.",
+  "context": "In classical statistics, Chentsov's theorem fixes a single Fisher metric and every linear family of scores integrates to an exponential family. For quantum density matrices, the Fisher metric splits into an infinite family of [Petz monotone metrics](term:petz-metric), and the dual connection acquires torsion. [Nagaoka's problem](source:fdig) asks which pairs of a faithful state and a score subspace still integrate to an autoparallel quantum exponential family (extending the symmetric logarithmic derivative case of [Nagaoka and Fujiwara](source:nf26)). On qubits, every score space works for every metric. On three or more levels the answer depends on the metric, the scores and the state. [One commuting qutrit family at one explicit state](result:thm:single-witness) already decides whether the metric lies in the [power family](source:cdn22), which includes Bogoliubov–Kubo–Mori.",
   "figure": {
     "title": "One missing coherence changes everything",
     "text": "For commuting diagonal scores on three levels outside the power family, an isolated level decouples a two-by-two block and integrates for every metric. Add one more off-diagonal coherence to connect the graph and no local leaf survives—see [the all-state classification](result:thm:all-state-qutrit) and [the exact expectation regions](result:thm:matching-leaves)."
@@ -7,26 +7,31 @@
   "guides": [
     {
       "pdf": "visual_proof/monotone_visual_proof.pdf",
-      "text": "Visual guide in seven plates"
+      "text": "Visual guide in eight plates"
     }
   ],
   "results": [
     [
       "thm:single-witness",
-      "Universal every-state integrability splits into an exact trichotomy for n >= 3, detected by one commuting qutrit leaf and equivalent to finite Lie closure in every dimension."
+      "For n >= 3, every score space integrates at every state for BKM, exactly the commuting ones and the full space for the other power metrics, and only lines and the full space otherwise. One commuting qutrit plane at one state decides which case holds."
+    ],
+    [
+      "thm:lie-triple",
+      "If f(0+) > 0, a score space integrates at some faithful state exactly when it is a Lie triple system."
+    ],
+    [
+      "thm:matching-converse",
+      "Outside the power family, if the integral of f(t)/t at zero diverges, diagonal scores integrate exactly at states whose coherence graph has components of at most two vertices."
     ],
     [
       "thm:global-det-retraction",
       "Any local patch extends uniquely to a global embedded fiber with expectation coordinates and a unique determinant center."
-    ],
-    [
-      "thm:power-coverage",
-      "Every power-metric exponential family (classified by Lie-triple-system closure and q-independent centres) covers the full interior of the quantum convex support."
     ]
   ],
   "matters": [
-    "Existing global coordinate descriptions for quantum exponential families assume global charts from the outset. [The determinant retraction](result:thm:global-det-retraction) removes that assumption for every symmetric Petz metric and every score subspace, turning one local patch into an embedded, relatively closed maximal leaf, while [a four-dimensional affine counterexample](result:ex:affine-separation) shows that inward compactness cannot be dropped.",
-    "Outside the BKM and power family, [every connected three-level coherence graph](result:thm:all-state-qutrit) rules out a commuting leaf, yet [the first escaping Lie bracket](result:thm:exact-length) can be delayed to [any integer length at one fixed witness](result:prop:all-delays), defeating every deterministic finite adaptive jet oracle. On a noncommuting qutrit plane, [exact rectangular holonomy](result:cor:holonomy-tomography) turns nonintegrability into global three-dimensional controllability and recovers the metric uniquely, while [the Kubo–Ando boundary formula](result:cor:kubo-ando-boundary) orders accessible expectation regions pointwise across all Petz metrics."
+    "In log coordinates every score field is g(ad_L)A, and [every bracket](result:lem:two-gap-bracket) is the field of one further score. Its weights measure how far one function of the eigenvalue gap is from being additive. That single comparison explains why qubits always integrate and why three levels separate the metrics.",
+    "Existing global descriptions of quantum exponential families assume global charts from the outset. [The determinant retraction](result:thm:global-det-retraction) removes that assumption for every symmetric Petz metric and every score space. [Following one score to infinity](result:lem:alignment) then turns a single leaf into an algebraic condition on the scores.",
+    "Outside the power family, [the first bracket that detects nonintegrability](result:thm:exact-length) can have [any length at least two at one fixed state](result:prop:all-delays). On a noncommuting qutrit plane, [exact holonomy](result:cor:holonomy-tomography) recovers the metric, and [the Kubo–Ando formula](result:cor:kubo-ando-boundary) orders the reachable expectation regions."
   ],
   "related": [
     {
@@ -69,7 +74,7 @@
       },
       "section": {
         "title": "Why three levels separate the family",
-        "text": "On a two-level system there is only one eigenvalue gap, so every score subspace integrates for every Petz metric. Once a system has three levels, two independent gaps interact in [the moving-frame Lie bracket](result:lem:two-gap-bracket), exposing the derivative of the bracket curvature and separating BKM, the power family, and all other monotone metrics."
+        "text": "On a two-level system there is only one eigenvalue gap, so every score space integrates for every Petz metric. With three levels, two independent gaps meet in [the bracket score](result:lem:two-gap-bracket), which compares a function of the metric at two gaps with its value at their sum. This separates BKM, the other power metrics, and all remaining monotone metrics."
       }
     }
   }

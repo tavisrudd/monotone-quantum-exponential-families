@@ -12,9 +12,9 @@ On the manifold of faithful $n\times n$ density matrices, a normalized symmetric
 
 ## Visual companion
 
-When does a fixed subspace of Hermitian scores integrate to an autoparallel quantum exponential family under a symmetric Petz monotone metric, and why does a single commuting qutrit leaf decide the entire metric? The [visual guide (PDF)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf) walks through the proof of all main results in seven plates.
+When does a fixed space of Hermitian scores integrate to an autoparallel quantum exponential family, and why does one function of one variable decide it? The [visual guide (PDF)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf) walks through the proof of all main results in eight plates.
 
-[![Cover: Exact bracket curvature h(r) = k'(r) + k(r)^2 is flat for every power metric f_q and curves away for non-power metrics such as the harmonic mean.](visual_proof/pages/page-1.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf)
+[![Cover: The function h = (1 - b')/b^2 is constant for every power metric f_q and curves away for non-power metrics such as the harmonic mean.](visual_proof/pages/page-1.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf)
 
 <p>
 <a id="proof-thumbnails" name="proof-thumbnails"></a><a name="user-content-proof-thumbnails"></a>
@@ -25,10 +25,11 @@ When does a fixed subspace of Hermitian scores integrate to an autoparallel quan
 <a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=6"><img src="visual_proof/pages/page-6.png" width="110" alt="Go to proof plate 5"></a>
 <a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=7"><img src="visual_proof/pages/page-7.png" width="110" alt="Go to proof plate 6"></a>
 <a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=8"><img src="visual_proof/pages/page-8.png" width="110" alt="Go to proof plate 7"></a>
+<a href="https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=9"><img src="visual_proof/pages/page-9.png" width="110" alt="Go to proof plate 8"></a>
 </p>
 
 <details>
-<summary><strong>Show or hide all 7 plates</strong></summary>
+<summary><strong>Show or hide all 8 plates</strong></summary>
 
 <a id="proof-plate-1" name="proof-plate-1"></a><a name="user-content-proof-plate-1"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
@@ -36,7 +37,7 @@ When does a fixed subspace of Hermitian scores integrate to an autoparallel quan
 
 <a id="proof-plate-2" name="proof-plate-2"></a><a name="user-content-proof-plate-2"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 2. The moving-frame Lie bracket exposes the two-gap kernel C(x,y) and bracket curvature h(r), whose flatness isolates the BKM and power family f_q.](visual_proof/pages/page-3.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=3)
+[![Plate 2. The bracket of two score fields weights each intermediate level by how far b(r) = (e^r-1)/f(e^r) is from additive; the BKM line and the tanh curves of the power metrics pass, the harmonic mean sinh r does not.](visual_proof/pages/page-3.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=3)
 
 <a id="proof-plate-3" name="proof-plate-3"></a><a name="user-content-proof-plate-3"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
@@ -44,7 +45,7 @@ When does a fixed subspace of Hermitian scores integrate to an autoparallel quan
 
 <a id="proof-plate-4" name="proof-plate-4"></a><a name="user-content-proof-plate-4"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 4. Perturbing BKM flattens h_epsilon to arbitrary order m+1 at b = 2 log 2, pushing the first escaping Lie bracket at rho_* to length m+2, while a unique zero eigenframe entry adds a +1 shift.](visual_proof/pages/page-5.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=5)
+[![Plate 4. Perturbing BKM makes h_epsilon vanish to exact order m at the gap 2 log 2, pushing the first escaping Lie bracket at rho_* to length m+2, while a unique zero eigenframe entry adds a +1 shift.](visual_proof/pages/page-5.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=5)
 
 <a id="proof-plate-5" name="proof-plate-5"></a><a name="user-content-proof-plate-5"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
@@ -56,13 +57,15 @@ When does a fixed subspace of Hermitian scores integrate to an autoparallel quan
 
 <a id="proof-plate-7" name="proof-plate-7"></a><a name="user-content-proof-plate-7"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
-[![Plate 7. Off-center qubit leaves miss an outer annulus whenever H(infinity) is finite, and strict monotonicity of tanh(q_1 x/2)/tanh(q_2 x/2) forces two passing power exponents to pass on all positive exponents up to 1.](visual_proof/pages/page-8.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=8)
+[![Plate 7. Along the flow of one score the sums of leading log eigenvalues are convex, so the eigenframe aligns with the score; the limiting bracket forces a score space with a leaf to be a Lie triple system when f(0+) > 0.](visual_proof/pages/page-8.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=8)
+
+<a id="proof-plate-8" name="proof-plate-8"></a><a name="user-content-proof-plate-8"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
+[![Plate 8. Off-center qubit leaves miss an outer annulus whenever H(infinity) is finite, and strict monotonicity of tanh(q_1 x/2)/tanh(q_2 x/2) forces two passing power exponents to pass on all positive exponents up to 1.](visual_proof/pages/page-9.png)](https://tavisrudd.github.io/monotone-quantum-exponential-families/visual_proof/monotone_visual_proof.pdf#page=9)
 
 </details>
 
-We prove that while every score subspace integrates everywhere for $n=2$, universal every-state integrability for $n\ge 3$ splits into an exact trichotomy: all subspaces for Bogoliubov–Kubo–Mori ($f_0$), commuting and full subspaces for the power family $f_q$ ($0<q\le 1$), and only trivial, one-dimensional, and full subspaces otherwise. A moving-frame two-gap Lie bracket shows that one explicit commuting qutrit leaf detects this boundary and is equivalent to finite-dimensional Lie closure of all expectation gradients in every dimension $n\ge 2$. For every Petz metric and score space, an ambient inward radial flow strictly increasing $\log\det(\rho)$ retracts $\mathcal{S}_n$ onto the zero-expectation slice, upgrading any local integral patch to a unique maximal embedded fiber with global expectation coordinates and a unique determinant maximizer.
-
-Within the power family, we classify all arbitrary-dimensional leaves via a Lie-triple-system and Sylvester criterion with $q$-independent spectrahedral centres and prove full interior coverage of the quantum convex support. Outside $\{f_q:0\le q\le 1\}$, commuting qutrit scores integrate precisely on disconnected coherence graphs, yet escape lengths realize every integer at least two at one witness, defeating uniform finite adaptive jet oracles. Nonintegrability also generates controllability: two generic scores control all of $\mathcal{S}_n$ ($n\ge 3$) for every $0<q\le 1$ with an $\Omega(q^{-2/3})$ control-cost divergence at BKM, and exact qutrit holonomy recovers any Petz metric uniquely.
+Nagaoka's problem asks which spaces $P$ of Hermitian scores generate an autoparallel quantum exponential family through a given faithful state, for a Petz monotone metric $g_f$. We find the obstruction in closed form and use it to solve the problem for broad classes of metrics and scores. In logarithmic coordinates, the Lie bracket of any two expectation gradients measures how far one function, $b(r)=(e^r-1)/f(e^r)$, is from being additive. For two-level systems the defect is harmless, and every score space integrates at every state. In dimension three, one commuting plane of scores at one explicit state already decides whether $f$ belongs to the power family $f_q$, $0\le q\le 1$, which contains the Bogoliubov–Kubo–Mori, Wigner–Yanase and SLD metrics. For this family we determine all pairs of state and score space that integrate. For every metric with $f(0^+)>0$, a single family through a single state forces $P$ to be a Lie triple system. Conversely, every Lie triple system generates the family $\{e^A/\mathrm{Tr}\,e^A:A\in P\}$ for all Petz metrics at once. Outside the power family, the space of all diagonal scores integrates exactly at the states whose coherence graph has components of at most two vertices. This holds for every such metric in dimension three, and in every dimension when $\int_0^1 f(t)\,dt/t$ diverges. For every metric and score space, a local family extends to a unique maximal one with global expectation coordinates. Failure to integrate can be arbitrarily hard to detect, since at one fixed state the first bracket that reveals it can have any prescribed length at least two, depending on the metric. It is also a resource: for $0<q\le 1$ and $n\ge 3$, the gradient flows of two generic observables connect any two faithful states.
 
 ## Building the paper
 

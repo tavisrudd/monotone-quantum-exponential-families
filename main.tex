@@ -33,31 +33,30 @@ pdfkeywords={quantum information geometry, monotone metrics, quantum exponential
 \begin{document}
 \maketitle
 \begin{abstract}
-On the manifold $\mathcal{S}_n$ of faithful $n\times n$ density matrices
-equipped with a normalized symmetric Petz monotone metric $g_f$ and the
-mixture-dual connection, we classify when the expectation-gradient distribution
-$F_P$ of a fixed Hermitian score subspace $P$ integrates to an autoparallel
-quantum exponential family. We prove that while every score subspace integrates
-everywhere for $n=2$, universal every-state integrability for $n\ge 3$ splits
-into an exact trichotomy: all subspaces for Bogoliubov--Kubo--Mori ($f_0$),
-commuting and full subspaces for the power family $f_q$ ($0<q\le 1$), and only
-trivial, one-dimensional, and full subspaces otherwise. A moving-frame two-gap
-Lie bracket shows that one explicit commuting qutrit leaf detects this boundary
-and is equivalent to finite-dimensional Lie closure of all expectation
-gradients in every dimension $n\ge 2$. For every Petz metric and score space,
-an ambient inward radial flow strictly increasing $\log\det(\rho)$ retracts
-$\mathcal{S}_n$ onto the zero-expectation slice, upgrading any local integral
-patch to a unique maximal embedded fiber with global expectation coordinates
-and a unique determinant maximizer. Within the power family, we classify all
-arbitrary-dimensional leaves via a Lie-triple-system and Sylvester criterion
-with $q$-independent spectrahedral centres and prove full interior coverage of
-the quantum convex support. Outside $\{f_q:0\le q\le 1\}$, commuting qutrit
-scores integrate precisely on disconnected coherence graphs, yet escape lengths
-realize every integer at least two at one witness, defeating uniform finite
-adaptive jet oracles. Nonintegrability also generates controllability: two
-generic scores control all of $\mathcal{S}_n$ ($n\ge 3$) for every $0<q\le 1$
-with an $\Omega(q^{-2/3})$ control-cost divergence at BKM, and exact qutrit
-holonomy recovers any Petz metric uniquely.
+Nagaoka's problem asks which spaces $P$ of Hermitian scores generate an
+autoparallel quantum exponential family through a given faithful state, for a
+Petz monotone metric $g_f$. We find the obstruction in closed form and use it
+to solve the problem for broad classes of metrics and scores. In logarithmic
+coordinates, the Lie bracket of any two expectation gradients measures how far
+one function, $b(r)=(e^r-1)/f(e^r)$, is from being additive. For two-level
+systems the defect is harmless, and every score space integrates at every
+state. In dimension three, one commuting plane of scores at one explicit state
+already decides whether $f$ belongs to the power family $f_q$, $0\le q\le 1$,
+which contains the Bogoliubov--Kubo--Mori, Wigner--Yanase and SLD metrics. For
+this family we determine all pairs of state and score space that integrate.
+For every metric with $f(0^+)>0$, a single family through a single state
+forces $P$ to be a Lie triple system. Conversely, every Lie triple system
+generates the family $\{e^A/\operatorname{Tr}\,e^A:A\in P\}$ for all Petz
+metrics at once. Outside the power family, the space of all diagonal scores
+integrates exactly at the states whose coherence graph has components of at
+most two vertices. This holds for every such metric in dimension three, and in
+every dimension when $\int_0^1 f(t)\,dt/t$ diverges. For every metric and
+score space, a local family extends to a unique maximal one with global
+expectation coordinates. Failure to integrate can be arbitrarily hard to
+detect, since at one fixed state the first bracket that reveals it can have
+any prescribed length at least two, depending on the metric. It is also a
+resource: for $0<q\le 1$ and $n\ge 3$, the gradient flows of two generic
+observables connect any two faithful states.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -89,7 +88,8 @@ Because $du_A$ is $\nabla^{(m)}$-parallel, the vector fields $F_A$ are
 $\nabla^{(f)}$-parallel and depend only on $A$ modulo real multiples of the
 identity $I$. Thus $\nabla^{(f)}$ is flat, while its torsion is
 $T^{(f)}(F_A,F_B)=-[F_A,F_B]$ (using the convention $[X,Y]=DY\,X-DX\,Y$).
-Fix a real subspace $P$ of traceless Hermitian matrices (representing Hermitian
+Let $\mathrm{Herm}_0(n)$ be the space of traceless matrices in the space
+$\mathrm{Herm}(n)$ of Hermitian ones. Fix a real subspace $P\subset\mathrm{Herm}_0(n)$ (representing Hermitian
 scores modulo scalars) and let $F_P(\rho)=\{F_A(\rho):A\in P\}$.
 Because $F_A$ is $\nabla^{(f)}$-parallel, a connected submanifold of $\mathcal{S}_n$ is
 $\nabla^{(f)}$-autoparallel if and only if it is an integral manifold of $F_P$
@@ -98,8 +98,8 @@ Nagaoka's problem~\cite[Section~6, item~2]{SM25} asks which pairs $(\rho,P)$
 admit such a local autoparallel submanifold---a quantum exponential family for
 $g_f$---and what global structure those families possess.
 
-\paragraph{Main results.}
-For $0<q\le 1$, define the symmetric operator monotone power family
+\paragraph{The power family.}
+For $0<q\le 1$, define the symmetric operator monotone functions
 \begin{equation}\label{eq:power-family}
  f_q(t) = \frac{q(t-1)(t^q+1)}{2(t^q-1)},
  \qquad
@@ -110,9 +110,71 @@ Bogoliubov--Kubo--Mori (BKM) metric~\cite{Petz96,Hasegawa97}, $f_{1/2}$ is the
 Wigner--Yanase metric~\cite{Hasegawa93,PS96}, and $f_1(t)=(t+1)/2$ is the
 symmetric logarithmic derivative (SLD) metric~\cite{Helstrom76,Holevo82}.
 Admissibility of $f_q$ for $0<q\le 1$ is established in~\cite[Proposition~2]{CDN22}.
+We call $\{f_q:0\le q\le1\}$ the \emph{power family}, with BKM as its endpoint $q=0$.
 
-Our first theorem resolves the passage from local patches to global leaves and
-expectation coordinates for every symmetric Petz metric and every score space.
+\paragraph{The mechanism.}
+Let $L$ be the traceless part of $\log\rho$, with eigenvalues $s_1,\ldots,s_n$, and put
+$b(r)=(e^r-1)/f(e^r)$. In the coordinate $L$ the flow of $F_A$ is
+\begin{equation}\label{eq:intro-flow}
+ \dot L=g(\operatorname{ad}_L)A,\qquad g(r)=\frac{r}{b(r)},
+\end{equation}
+so the metric only stretches the part of $A$ that does not commute with the state. The
+bracket $[F_A,F_B]$ is again the field of a score, whose $(i,j)$ entry is a sum over
+intermediate levels $l$ of $A_{il}B_{lj}-B_{il}A_{lj}$ with weight
+\[
+ \frac{b(x)+b(y)-b(x+y)}{b(x)\,b(y)},\qquad x=s_i-s_l,\quad y=s_l-s_j
+\]
+(Lemma~\ref{lem:two-gap-bracket}). A family exists where this bracket score stays in $P$.
+For BKM $b(r)=r$ is additive and all brackets vanish. For $f_q$ with $q>0$,
+$b(r)=\frac2q\tanh\frac{qr}2$ obeys an addition law, and commuting scores still have
+vanishing brackets. For any other metric the weights depend on both gaps, and a third
+level makes the difference visible.
+
+\paragraph{Which metrics.}
+Our first theorem shows that one commuting qutrit family at one explicit state detects
+the family~\eqref{eq:power-family}, and classifies finite-dimensional Lie closure and
+every-state integrability.
+Let $\mathbf{1}=(1,1,1)^T\in\mathbb{R}^3$, let $E_{ij}$ denote the
+matrix units, and write $E_{aa}$ also for its class modulo $\mathbb{R}I$.
+
+\begin{theorem}[Single commuting witness and every-state classification]\label{thm:single-witness}
+\ReaderPlate{2}
+\ReaderInteractive{curvature}
+\uses{eq:power-family}\ReaderCites{CDN22}
+Let $f$ be a normalized symmetric operator monotone function. The following
+four conditions are equivalent:
+\begin{enumerate}
+\item $f=f_q$ for some $0\le q\le 1$;
+\item for some (equivalently, every) $n\ge 2$, the real Lie algebra generated
+      by all expectation gradients $\{F_A : A\in\mathrm{Herm}_0(n)\}$ is
+      finite dimensional;
+\item in dimension $n=3$, the commuting score plane $P=\mathrm{span}\{E_{11},E_{22}\}$
+      admits a local integral surface through the single state
+      \begin{equation}\label{eq:witness-state}
+       \rho_* = \frac{1}{7} U\,\mathrm{diag}(4,2,1)\,U^*,
+       \qquad
+       U = I - \frac{2}{3}\mathbf{1}\mathbf{1}^T;
+      \end{equation}
+\item in some dimension $n\ge 3$, a proper score subspace $P$ of dimension
+      at least two admits a local integral manifold through every state of
+      $\mathcal{S}_n$.
+\end{enumerate}
+Moreover, for every $n\ge 3$, the score subspaces $P$ admitting a local
+integral manifold at every state of $\mathcal{S}_n$ (equivalently, on a
+nonempty open subset of $\mathcal{S}_n$) are precisely: every $P$ when $f=f_0$;
+every commuting $P$ and the full space when $f=f_q$ with $0<q\le 1$; and only
+those with $\dim P\le 1$ and the full space for all other $f$. For $n=2$, every $P$
+integrates at every state for every $f$.
+\end{theorem}
+
+Remark~\ref{rem:prior-corollaries} relates this theorem to the SLD every-state
+criterion~\cite[Theorem~8.6]{NF26} and to the qubit group-action
+classification~\cite{CDN21,CDCDNV23}. Remark~\ref{rem:real-slice} extends the real-matrix
+example of~\cite[Propositions~8.11--8.12]{NF26} to all $0<q\le1$.
+
+\paragraph{From local to global.}
+The second theorem holds for every symmetric Petz metric and every score space. It passes
+from local patches to global leaves and expectation coordinates.
 Fix a basis $A_1,\ldots,A_d$ of $P$, write $u(\rho)=(\operatorname{Tr}(\rho A_i))_{i=1}^d\in\mathbb{R}^d$,
 and let $\mathcal{B}=u^{-1}(0)\subset\mathcal{S}_n$.
 
@@ -140,61 +202,15 @@ unique determinant maximum at $c(\rho)$.
 Local expectation coordinates for general metrics are already noted
 in~\cite[Remark~3.9]{NF26} under standing global-chart conventions
 (\cite[Remark~1.4]{NF26}), and abstract radial inversion criteria appear
-in~\cite{GZ94,delHoyo}. Theorem~\ref{thm:global-det-retraction} drops prior
-chart conventions by combining the quantum determinant identity
+in~\cite{GZ94,delHoyo}. Theorem~\ref{thm:global-det-retraction} needs no
+global-chart hypothesis. It combines the quantum determinant identity
 $d\log\det(\rho)[X_v]=-n\,u^T G^{-1}v$ with inward compactness in
 $\mathcal{S}_n$. Example~\ref{ex:affine-separation} shows that local rank and
 global involutivity alone cannot force global injectivity even on a convex
 affine domain.
 
-Our second theorem shows that a single commuting qutrit leaf at one explicit
-state detects the entire family~\eqref{eq:power-family} and simultaneously
-classifies finite-dimensional Lie closure and every-state integrability.
-Let $\mathbf{1}=(1,1,1)^T\in\mathbb{R}^3$, let $E_{aa}$ denote the $a$-th
-diagonal matrix unit, and write $E_{11},E_{22}$ for their traceless projections
-in $P$.
-
-\begin{theorem}[Single commuting witness and every-state classification]\label{thm:single-witness}
-\ReaderPlate{2}
-\ReaderInteractive{curvature}
-\uses{eq:power-family}\ReaderCites{CDN22}
-Let $f$ be a normalized symmetric operator monotone function. The following
-four conditions are equivalent:
-\begin{enumerate}
-\item $f=f_q$ for some $0\le q\le 1$;
-\item in any one specified dimension $n\ge 2$, the real Lie algebra generated
-      by all expectation gradients $\{F_A : A\in\mathrm{Herm}_0(n)\}$ is
-      finite dimensional;
-\item in dimension $n=3$, the commuting score plane $P=\mathrm{span}\{E_{11},E_{22}\}$
-      admits a local integral surface through the single state
-      \begin{equation}\label{eq:witness-state}
-       \rho_* = \frac{1}{7} U\,\mathrm{diag}(4,2,1)\,U^*,
-       \qquad
-       U = I - \frac{2}{3}\mathbf{1}\mathbf{1}^T;
-      \end{equation}
-\item in some dimension $n\ge 3$, a proper score subspace $P$ of dimension
-      at least two admits a local integral manifold through every state of
-      $\mathcal{S}_n$.
-\end{enumerate}
-Moreover, for every $n\ge 3$, the score subspaces $P$ admitting a local
-integral manifold at every state of $\mathcal{S}_n$ (equivalently, on a
-nonempty open subset of $\mathcal{S}_n$) are precisely: every $P$ when $f=f_0$;
-every commuting $P$ and the full space when $f=f_q$ with $0<q\le 1$; and only
-$\dim P\le 1$ and the full space for all other $f$. For $n=2$, every $P$
-integrates at every state for every $f$.
-\end{theorem}
-
-Theorem~\ref{thm:single-witness} recovers as direct corollaries the SLD
-every-state equivalence~\cite[Theorem~8.6]{NF26} and the qubit transitive
-group-action classification~\cite{CDN21,CDCDNV23} (via $(1)\Leftrightarrow(2)$,
-upgraded from $n=2$ and full unitary-plus-gradient actions to arbitrary
-$n\ge 2$ and a single commuting qutrit leaf). Remark~\ref{rem:prior-corollaries}
-also includes a direct real-matrix extension of~\cite[Propositions~8.11--8.12]{NF26}
-to $0<q\le 1$ and a separate one-arc test recovering fixed-connection BKM
-uniqueness~\cite[Theorem~18]{GS00}.
-
-Our third main theorem solves the complementary state-by-state question for
-fixed commuting qutrit scores. For any $\rho\in\mathcal{S}_n$, define its
+\paragraph{Which states: diagonal scores.}
+For metrics outside the power family the answer depends on the state. For any $\rho\in\mathcal{S}_n$, define its
 \emph{coherence graph} $\Gamma(\rho)$ on $\{1,\ldots,n\}$ by placing an edge
 between distinct $a,b$ whenever $\rho_{ab}\neq 0$.
 
@@ -213,23 +229,28 @@ surface through $\rho$ if and only if at least one of the following holds:
 \end{enumerate}
 \end{theorem}
 \ReaderInteractive{coherence}
-
 \input{coherence-graphs}
 
-The proof of Theorem~\ref{thm:all-state-qutrit} (illustrated in
-Figure~\ref{fig:coherence-graphs}) combines both mechanisms of
-this paper: Theorem~\ref{thm:global-det-retraction} moves any putative
-non-block leaf to its determinant center $c(\rho)$, where a Morse-circle
-argument and third-order spectral derivatives at a Fourier center force the
-leaf to hit a regular point, and the two-gap bracket calculation then forces
-$f=f_q$. Outside the power and BKM family, every connected coherence graph on
-three vertices rules out a leaf. Yet the obstruction cannot be detected at any
-uniformly bounded derivative order: Theorem~\ref{thm:exact-length} gives the
-exact first Lie-bracket escape length on regular irreducible frames (including
-a $+1$ shift when one eigenframe entry vanishes), and
-Proposition~\ref{prop:all-delays} realizes every escape length $m+2\ge 2$ at
-the fixed witness~\eqref{eq:witness-state}, defeating every uniform
-deterministic finite adaptive jet oracle.
+The bracket score settles leaves that contain a state with sufficiently general eigenframe.
+The remaining difficulty is a leaf that avoids such states. Theorem~\ref{thm:global-det-retraction}
+moves it to its determinant center $c(\rho)$, where a third-order computation gives a
+contradiction (Figure~\ref{fig:coherence-graphs}).
+
+In dimension $n\ge4$ the same dichotomy holds for a large class of metrics. If
+$\int_0^1f(t)\,dt/t=\infty$, in particular if $f(0^+)>0$, then outside the power family
+$F_P$ integrates at $\rho$ exactly when every component of $\Gamma(\rho)$ has at most two
+vertices (Theorem~\ref{thm:matching-converse}). For every metric, such states carry global
+leaves with explicit convex expectation regions (Theorem~\ref{thm:matching-leaves}). The
+nonexistence can be hard to see locally: at one fixed state, the first iterated bracket that
+detects it can have any length at least two (Proposition~\ref{prop:all-delays}).
+
+\paragraph{Which scores: noncommuting spaces.}
+A subspace $P$ is a \emph{Lie triple system} if $[[P,P],P]\subseteq P$. For such $P$ the
+family $\{e^A/\operatorname{Tr}e^A:A\in P\}$ is a leaf for every Petz metric
+(Corollary~\ref{cor:universal-leaves}). Conversely, if $f(0^+)>0$ and $F_P$ has a leaf
+through even one faithful state, then $P$ is a Lie triple system
+(Theorem~\ref{thm:lie-triple}). For the power family Theorem~\ref{thm:power-classification}
+determines all pairs $(\rho,P)$ that integrate.
 
 \paragraph{Classical context and related literature.}
 In classical information geometry, Chentsov's theorem~\cite{Chentsov82}
@@ -261,36 +282,275 @@ teleparallel connections, while Nagaoka and
 Fujiwara~\cite{NF26} analyzed $\nabla^{(f)}$-autoparallelity in quantum
 estimation theory, establishing the SLD every-state criterion and motivating
 the general classification problem recorded in~\cite{SM25}.
-Theorems~\ref{thm:global-det-retraction}--\ref{thm:all-state-qutrit} connect
-these lines by removing global-chart hypotheses via the determinant retraction
-$c$, extending the group-action characterization from qubits to arbitrary
-$n\ge 2$ and to a single commuting qutrit leaf, and classifying fixed
-commuting qutrit scores state by state.
+The present results remove global-chart
+hypotheses through the retraction $c$, extend the group-action characterization from
+qubits to every $n$ and to a single commuting qutrit leaf, and reduce the pointwise
+question to the coherence graph of the state or the algebra of the scores.
 
-Section~\ref{sec:higher-n} extends the commuting-score analysis to arbitrary
-dimension $n$: we construct global matching-graph leaves with explicit convex
-expectation regions (Theorem~\ref{thm:matching-leaves}), prove that simple
-spectrum is open and dense on every diagonal-score leaf for all $n\ge 2$
-(Lemma~\ref{lem:simple-spectrum}) and that simple-spectrum zero-free
-eigenframes are open and dense on every connected-coherence leaf
-(Lemma~\ref{lem:zero-free-dense}), and deduce an unconditional regular
-connected-coherence obstruction for all $n\ge 3$
-(Theorem~\ref{thm:higher-n-regular}). When $\int_0^1 f(t)\,dt/t$ diverges, in
-particular when $f(0^+)>0$, this closes the classification in every dimension:
-outside the power family, diagonal scores integrate exactly at the states whose
-coherence graph is a matching (Theorem~\ref{thm:matching-converse}). Section~\ref{sec:noncommuting} develops
-the noncommuting and power-metric theory: a single noncommuting qutrit plane
-isolating BKM together with its exact rectangular holonomy, 3D block-slice
-controllability dichotomy, and metric tomography inversion; generic
-two-observable global controllability on $\mathcal{S}_n$ ($n\ge 3$) across the
-power family with its singular $\Omega(q^{-2/3})$ ($\Omega(q^{-2})$ on compact
-subsets) control-cost transition at BKM; an arbitrary-dimensional finite
-classification of power-metric leaves, $q$-independent determinant-maximizing
-centres, and universal metric-independent leaves through $I/n$; full convex
-expectation coverage with an explicit score-magnitude bound; two-exponent
-rigidity across power metrics; and the exact qubit expectation boundary
-together with its Kubo--Ando logarithmic-moment formula and pointwise metric
-ordering. Section~\ref{sec:conclusion} states three remaining open problems.
+\paragraph{Organization.}
+Section~\ref{sec:two-gap} develops the log coordinates and the bracket score, with the
+qubit as model case. Section~\ref{sec:global} proves the retraction theorem and
+Section~\ref{sec:witness} the classification of metrics. Sections~\ref{sec:qutrit}
+and~\ref{sec:higher-n} treat diagonal scores, and Section~\ref{sec:noncommuting} treats
+noncommuting ones and the power family. Section~\ref{sec:further} collects refinements that
+the main theorems do not use: exact detection lengths, holonomy, controllability and
+control cost, expectation coverage, exponent rigidity and a Kubo--Ando boundary formula.
+
+\section{Log coordinates and the bracket score}\label{sec:two-gap}
+\ReaderFocus{lem:two-gap-bracket}
+The map
+\begin{equation}\label{eq:log-chart}
+ \rho\longmapsto L=\log\rho-\tfrac1n\operatorname{Tr}(\log\rho)\,I
+\end{equation}
+is a real-analytic diffeomorphism from $\mathcal{S}_n$ onto the vector space
+$\mathrm{Herm}_0(n)$, with inverse $L\mapsto e^L/\operatorname{Tr}e^L$. Write
+$s_1,\ldots,s_n$ for the eigenvalues of $L$. Differences $s_i-s_j$ are the log
+gaps of $\rho$. In this chart the metric enters through one scalar function,
+\begin{equation}\label{eq:k-h-def}
+ b(r)=\frac{e^r-1}{f(e^r)},
+ \qquad k=\frac1b,
+ \qquad g(r)=\frac{r}{b(r)}=r\,k(r),
+ \qquad h=\frac{1-b'}{b^2}=k'+k^2 .
+\end{equation}
+Symmetry $tf(1/t)=f(t)$ makes $b$ odd, and $f(1)=1$, $f'(1)=\frac12$ give
+$b(r)=r+O(r^3)$. Hence $g$ and $h$ are even and real analytic on $\mathbb{R}$,
+with $g>0$ and $g(0)=1$. For BKM $b(r)=r$, for $f_q$ with $0<q\le1$
+$b(r)=\frac2q\tanh\frac{qr}2$, and for the harmonic mean $b(r)=\sinh r$.
+
+\begin{lemma}[Strict monotonicity of $k$]\label{lem:k-decreasing}
+\ReaderCites{HP14}
+For every normalized symmetric operator monotone function $f$, the function
+$k(r)=f(e^{-r})/(1-e^{-r})$ is positive and strictly decreasing on $(0,\infty)$.
+\end{lemma}
+
+\begin{proof}
+\uses{eq:k-h-def}
+The two expressions for $k$ agree by symmetry of $f$. For $t=e^r>1$,
+\[
+ k(r)=\frac{f(t)-f(1)}{t-1}+\frac{1}{t-1}.
+\]
+A positive operator monotone function on $(0,\infty)$ is
+concave~\cite{HP14}, so the chord slope is nonincreasing in $t$, while $1/(t-1)$
+is strictly decreasing. Positivity is clear from $f>0$.
+\end{proof}
+
+For $L\in\mathrm{Herm}_0(n)$ the operator $g(\operatorname{ad}_L)$ multiplies the
+$(i,j)$ entry in an eigenbasis of $L$ by $g(s_i-s_j)$. It is positive and
+self-adjoint for the trace form, and it fixes every matrix commuting with $L$.
+
+\begin{lemma}[Score fields in log coordinates]\label{lem:log-velocity}
+\uses{eq:score-field,eq:log-chart,eq:k-h-def}
+For $A\in\mathrm{Herm}_0(n)$, the field $F_A$ becomes in the
+chart~\eqref{eq:log-chart}
+\begin{equation}\label{eq:log-velocity}
+ V_A(L)=g(\operatorname{ad}_L)A .
+\end{equation}
+Thus $F_P$ becomes $g(\operatorname{ad}_L)P$. In a moving eigenframe $U$ of $L$ with simple spectrum,
+writing $A_{ij}$ for the entries of $U^*AU$, the flow of $F_A$ is
+\begin{equation}\label{eq:frame-velocity}
+ s_i'=A_{ii},
+ \qquad
+ U'=U\Omega^A,
+ \qquad
+ \Omega^A_{ij}=-k(s_i-s_j)A_{ij}\quad(i\ne j),\quad \Omega^A_{ii}=0 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\uses{eq:score-field}
+In an eigenbasis of $\rho$ the $(i,j)$ entry of $F_A$ is
+$\lambda_jf(\lambda_i/\lambda_j)A_{ij}$ for $i\neq j$, and the diagonal entry is
+$\lambda_i(A_{ii}-\operatorname{Tr}(\rho A))$. The derivative of $\log$ multiplies
+the $(i,j)$ entry by $(s_i-s_j)/(\lambda_i-\lambda_j)$, and by $1/\lambda_i$ on the
+diagonal. With $r=s_i-s_j$ the product is $rf(e^r)/(e^r-1)=g(r)$ off the diagonal
+and $A_{ii}-\operatorname{Tr}(\rho A)$ on it. The traceless projection removes
+the scalar $\operatorname{Tr}(\rho A)I$. Repeated eigenvalues follow by
+continuity. Finally $U^*L'U=\operatorname{diag}(s')+[\Omega^A,\operatorname{diag}(s)]$,
+which gives~\eqref{eq:frame-velocity}.
+\end{proof}
+
+So the metric only rescales the part of a score that does not commute with the
+state, by a factor depending on the gap. Three consequences hold for every $f$.
+
+\begin{proposition}[Potential, radial identity and block reduction]\label{prop:block-reduction}
+\uses{lem:log-velocity}
+\begin{enumerate}
+\item $V_A\bigl(\log\operatorname{Tr}e^L\bigr)=\operatorname{Tr}(\rho A)$.
+      Equivalently,
+      \begin{equation}\label{eq:log-det-identity}
+       d\log\det(\rho)[F_A(\rho)]=-n\operatorname{Tr}(\rho A)
+       \qquad(A\in\mathrm{Herm}_0(n)).
+      \end{equation}
+\item Along $V_A$, $\frac{d}{dt}\operatorname{Tr}\Psi(L)=\operatorname{Tr}(\Psi'(L)A)$
+      for every $C^1$ function $\Psi$. In particular
+      $\frac{d}{dt}\frac12\|L\|_F^2=\operatorname{Tr}(LA)$.
+\item Let $L=\bigoplus_cL_c$ and let every score in $P$ be block diagonal for
+      the same decomposition, with $n_c$ the size of block $c$. Write
+      $L_c=\tau_cI+Z_c$ and $A_c=a_cI+A_c^0$ with $Z_c$, $A_c^0$ traceless. Then
+      \[
+       \tau_c'=a_c,\qquad Z_c'=g(\operatorname{ad}_{Z_c})A_c^0,
+      \]
+      and $Z_c$ is the log coordinate of the normalized block $\sigma_c$ of $\rho$.
+      A leaf of $F_P$ through $\rho$ stays block diagonal. On it the map
+      $\rho\mapsto\sigma_c$ has constant rank $\dim P_c$, where $P_c=\{A_c^0:A\in P\}$,
+      and its image is locally a leaf of $F_{P_c}$. If $P$ contains
+      all block scalars and is the direct sum of these, modulo $\mathbb{R}I$, with
+      the spaces $P_c$, then $F_P$ has a leaf through $\rho$ if and only if each
+      $F_{P_c}$ has a leaf through $\sigma_c$. The leaf is then the product of the
+      open simplex of block masses with the leaves of the blocks.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\uses{lem:log-velocity}
+Since $g(\operatorname{ad}_L)$ is self-adjoint and fixes functions of $L$,
+$\operatorname{Tr}(\Psi'(L)\,g(\operatorname{ad}_L)A)=\operatorname{Tr}(\Psi'(L)A)$,
+which is (2). Taking $\Psi=\exp$ gives (1), because
+$\log\det\rho=-n\log\operatorname{Tr}e^L$. For (3), use an eigenbasis of $L$ adapted
+to the blocks. The formula for $Z_c'$ is Lemma~\ref{lem:log-velocity} on block $c$,
+and $F_{P_c}$ has constant rank $\dim P_c$. In the direct-sum case the
+fields $\tau_c'=a_c$ are constant and independent of the block fields. For fixed
+$Z_c$, the $\tau_c$ modulo a common shift determine the block masses, and all masses occur.
+\end{proof}
+
+\begin{lemma}[Bracket score]\label{lem:two-gap-bracket}
+\uses{lem:log-velocity,eq:k-h-def}
+For all $L\in\mathrm{Herm}_0(n)$ and $A,B\in\mathrm{Herm}_0(n)$,
+\begin{equation}\label{eq:bracket-score}
+ [V_A,V_B](L)=g(\operatorname{ad}_L)\,\beta,
+ \qquad
+ \beta_{ij}=\sum_{l=1}^n\gamma(s_i-s_l,\,s_l-s_j)\,(A_{il}B_{lj}-B_{il}A_{lj}),
+\end{equation}
+in any eigenbasis of $L$. Here $\gamma$ is the real-analytic symmetric function on
+$\mathbb{R}^2$ given for $xy\ne0$ by
+\begin{equation}\label{eq:gamma-kernel}
+ \gamma(x,y)=\frac{b(x)+b(y)-b(x+y)}{b(x)\,b(y)} .
+\end{equation}
+It satisfies $\gamma(x,-x)=0$, $\gamma(r,0)=\chi(r):=(1-b'(r))/b(r)=b(r)h(r)$, and
+for $r\ne0$
+\begin{equation}\label{eq:gamma-expansion}
+ \gamma(r-y,y)=\chi(r)-\tfrac12b(r)h'(r)\,y+O(y^2)\qquad(y\to0).
+\end{equation}
+In particular $\beta$ has zero diagonal, and $F_P$ is involutive on an open set if
+and only if $\beta(A,B;L)\in P$ there for all $A,B\in P$.
+\end{lemma}
+
+We call $\beta=\beta(A,B;L)$ the \emph{bracket score} of $A$ and $B$ at $L$. It is
+the score whose field is the bracket at that point, and it measures how far $b$ is
+from being additive.
+
+\begin{proof}
+\uses{lem:log-velocity,eq:k-h-def}
+For $X\in\mathrm{Herm}_0(n)$ and a monomial $r^m$ in place of $g$, the $(i,j)$ entry
+of $D_X[\operatorname{ad}_L^m]B=\sum_{p+p'=m-1}\operatorname{ad}_L^p[X,\operatorname{ad}_L^{p'}B]$
+is
+\[
+ \sum_l\bigl(\delta(s_i-s_j,s_l-s_j)X_{il}B_{lj}-\delta(s_i-s_j,s_i-s_l)B_{il}X_{lj}\bigr),
+\]
+where $\delta$ is the divided difference of $r^m$. Polynomials are $C^1$-dense on
+a compact interval containing all $s_i-s_j$, so the formula holds for $g$ with its divided difference. Insert
+$X=V_A(L)$ and antisymmetrize, using $[V_A,V_B]=DV_B(V_A)-DV_A(V_B)$. With
+$x=s_i-s_l$ and $y=s_l-s_j$, the coefficient of $A_{il}B_{lj}-B_{il}A_{lj}$ is
+\[
+ \frac{g(x+y)-g(y)}{x}\,g(x)+\frac{g(x+y)-g(x)}{y}\,g(y),
+\]
+which is real analytic on $\mathbb{R}^2$. Substituting $g(r)=r/b(r)$, it equals
+$g(x+y)\gamma(x,y)$. As $g>0$, $\gamma$ is analytic. Oddness of $b$ gives
+$\gamma(x,-x)=0$. The expansion~\eqref{eq:gamma-expansion} follows from
+\[
+ b(r-y)+b(y)-b(r)=(1-b'(r))y+\tfrac12b''(r)y^2+O(y^3)
+\]
+and $b^3h'=-bb''-2b'(1-b')$. The last sentence holds because
+$g(\operatorname{ad}_L)$ is invertible.
+\end{proof}
+
+\begin{corollary}[Two eigenvalues and commuting scores]\label{cor:bracket-cases}
+\uses{lem:two-gap-bracket}
+\begin{enumerate}
+\item If $L=rQ$ modulo $\mathbb{R}I$ with $Q$ an orthogonal projector, then
+      $\beta=\chi(r)\,[Q,[A,B]]$.
+\item If $[A,B]=0$, then
+      \begin{equation}\label{eq:commuting-bracket}
+       \beta_{ij}=\sum_{l\ne i,j}\bigl(\gamma(s_i-s_l,s_l-s_j)-\chi(s_i-s_j)\bigr)
+       (A_{il}B_{lj}-B_{il}A_{lj}).
+      \end{equation}
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{lem:two-gap-bracket}
+In (1), across the two eigenspaces every index $l$ shares its eigenvalue with $i$ or
+$j$, so $\gamma=\chi(\pm r)$ with $\chi$ odd, and within one eigenspace
+$\gamma(0,0)=\gamma(x,-x)=0$. In (2) the terms $l=i,j$ carry $\chi(s_i-s_j)$, and the
+unweighted minors sum to $[A,B]_{ij}=0$.
+\end{proof}
+
+\begin{lemma}[Addition law]\label{lem:addition-law}
+\uses{lem:two-gap-bracket,eq:power-family,eq:k-h-def}\ReaderCites{CDN22}
+The following are equivalent: $(i)$ $\gamma(x,y)=\chi(x+y)$ on a nonempty open
+subset of $\mathbb{R}^2$; $(ii)$ $h$ is constant; $(iii)$ $f=f_q$ for some
+$0\le q\le1$. In that case $h\equiv q^2/4$, and for all $A,B$
+\begin{equation}\label{eq:power-bracket}
+ \beta=\tfrac q2\tanh\bigl(\tfrac q2\operatorname{ad}_L\bigr)[A,B],
+ \qquad
+ [F_A,F_B](\rho)=-\tfrac{q^2}{4}\,[[A,B],\rho].
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:two-gap-bracket,eq:gamma-expansion,eq:k-h-def}
+If $(i)$ holds, analyticity extends it to $\mathbb{R}^2$,
+and~\eqref{eq:gamma-expansion} gives $h'\equiv0$. If $h$ is constant, then
+$b'=1-hb^2$ and $b(0)=0$. For $h<0$ the solution blows up at finite $r$, but $b$ is
+finite on $\mathbb{R}$. For $h=0$ we get $b=r$, which is $f_0$. For $h>0$ put
+$q=2\sqrt h$. Then $b(r)=\frac2q\tanh\frac{qr}2$, which is $f_q$. For $q>1$ the right
+derivative of $f_q$ at $0$ is $-q/2<0$, against monotonicity, and for $0<q\le1$ the
+function $f_q$ is admissible~\cite[Proposition~2]{CDN22}. Conversely, the addition
+law of $\tanh$ gives $b(x)+b(y)-b(x+y)=\frac{q^2}4\,b(x)b(y)b(x+y)$, that is
+$\gamma(x,y)=\frac{q^2}4b(x+y)=\chi(x+y)$. Then all weights in~\eqref{eq:bracket-score}
+depend only on $s_i-s_j$, which gives the first formula in~\eqref{eq:power-bracket}.
+Reversing the chart multiplies the $(i,j)$ entry of $g(\operatorname{ad}_L)\beta$ by
+$(\lambda_i-\lambda_j)/(s_i-s_j)$ and gives the second.
+\end{proof}
+
+On two levels the defect of $b$ is harmless. There
+$\beta=\chi(r)[Q,[A,B]]$ is a double cross product of Bloch vectors, so it stays in the
+span of $A$ and $B$. On three levels it can leave $P$. We start with the qubit.
+
+\begin{proposition}[Qubit leaves and expectation boundary]\label{prop:qubit-boundary}
+\uses{lem:log-velocity,lem:k-decreasing}
+On $\mathcal{S}_2$, write $L=\frac{1}{2}x\cdot\sigma$ with $x\in\mathbb{R}^3$,
+$r=|x|$ and $\hat{n}=x/r$. Let $H$ be the solution of $H'/H=k$ with $H(r)\sim r$ at
+$0$, that is
+\begin{equation}\label{eq:H-radial}
+ H(r) = r\exp\int_0^r \frac{s k(s)-1}{s}\,ds .
+\end{equation}
+Then $y=H(r)\hat{n}=(H(r)/r)x$ (analytic across $x=0$ since $H(r)/r$ is even
+and real analytic on $\mathbb{R}$) is an analytic diffeomorphism from
+$\mathcal{S}_2$ onto the open ball of radius $H(\infty)\in(0,\infty]$. For any score subspace
+$P$ (a line or plane in $\mathbb{R}^3$), the maximal integral leaves of $F_P$
+are the parallel sections $y_\perp=d$, and the Pauli expectation image of the
+leaf $y_\perp=d$ is the open ball of radius $\sqrt{1-|d|^2/H(\infty)^2}$
+(radius $1$ if $H(\infty)=\infty$). Every leaf fills the full expectation
+interior if and only if $\int_0^{1/2}\frac{f(t)}{t}\,dt=\infty$.
+\end{proposition}
+
+\begin{proof}
+\uses{eq:H-radial,lem:log-velocity,lem:k-decreasing}
+For a score $\frac{1}{2}a\cdot\sigma$, Lemma~\ref{lem:log-velocity} reads
+$x'=g(r)a+(1-g(r))(\hat{n}\cdot a)\hat{n}$, that is, the
+component of $a$ transverse to $x$ is stretched by $g(r)$. Because $H'(r)=H(r)g(r)/r$, differentiating $y=H(r)\hat{n}$ gives $y'=H'(r)a$, so
+parallel sections $y_\perp=d$ are precisely the integral leaves of $F_P$.
+The Bloch expectation projection onto $P$ has norm
+$\tanh(r/2)\sqrt{1-|d|^2/H(r)^2}$, which increases strictly from $0$ to
+$\sqrt{1-|d|^2/H(\infty)^2}$ as $r$ increases from $H^{-1}(|d|)$ to $\infty$,
+realizing the origin at $r=H^{-1}(|d|)$ and all directions in $P$ for every
+$r>H^{-1}(|d|)$ (Figure~\ref{fig:expectation-regions}). Finally,
+$g(s)/s=f(e^{-s})/(1-e^{-s})$, so $\int_1^\infty g(s)\,ds/s$ diverges if and
+only if $\int_0^{1/2} f(t)\,dt/t=\infty$. (For the harmonic mean
+$f(t)=2t/(1+t)$, $H(r)=2\tanh(r/2)$ has $H(\infty)=2$, so off-center leaves
+miss an annulus; for BKM and all $f_q$, $H(\infty)=\infty$.)
+\end{proof}
 
 \section{Ambient determinant retraction and global leaves}\label{sec:global}
 \ReaderFocus{thm:global-det-retraction}
@@ -315,16 +575,7 @@ which satisfies $du_\rho X_v(\rho)=v$ identically. Let $\Phi^s_v$ denote the
 local flow of $X_v$ at time $s$.
 
 \begin{proof}[Proof of Theorem~\ref{thm:global-det-retraction}]
-In any eigenbasis of $\rho$, the diagonal entries of $\rho^{-1} J_\rho A(v)$
-equal $f(1) A(v)_{ii}=A(v)_{ii}$, so
-$\operatorname{Tr}(\rho^{-1} J_\rho A(v))=\operatorname{Tr}(A(v))=0$.
-Hence
-\begin{equation}\label{eq:log-det-identity}
- d\log\det(\rho)[F_\rho w]
- = \operatorname{Tr}\bigl(\rho^{-1}(J_\rho A(w) - (u^T w)\rho)\bigr)
- = -n\, u(\rho)^T w,
-\end{equation}
-and substituting $w=G(\rho)^{-1}v$ gives
+Substituting $A=A(G(\rho)^{-1}v)$ in~\eqref{eq:log-det-identity} gives
 $d\log\det(\rho)[X_v(\rho)]=-n\,u(\rho)^T G(\rho)^{-1}v$.
 
 Given any $p\in\mathcal{S}_n$, put $w=u(p)$ and consider the inward trajectory
@@ -341,50 +592,43 @@ $E_s(p)$ stays in a compact subset of $\mathcal{S}_n$ and exists for all
 $s\in[0,1]$. Define the retraction $c:\mathcal{S}_n\to\mathcal{B}$ by
 $c(p)=E_1(p)$.
 
-Conversely, from any $b\in\mathcal{B}$ and $w\in\mathbb{R}^d$, let
-$\Psi(b,w)=\Phi^1_w(b)$ whenever the flow of $X_w$ exists through time $1$.
+Conversely, from any $\omega\in\mathcal{B}$ and $w\in\mathbb{R}^d$, let
+$\Psi(\omega,w)=\Phi^1_w(\omega)$ whenever the flow of $X_w$ exists through time $1$.
 By real-analytic dependence of ODE flows on initial conditions and parameters,
 the domain $\mathcal{U}$ of $\Psi$ is an open neighborhood of
 $\mathcal{B}\times\{0\}$ in $\mathcal{B}\times\mathbb{R}^d$, and time scaling
-$\Phi^1_{tw}(b)=\Phi^t_w(b)$ ($0\le t\le 1$) shows that each slice
-$\mathcal{U}_b=\{w:(b,w)\in\mathcal{U}\}$ is star-shaped about $0$.
+$\Phi^1_{tw}(\omega)=\Phi^t_w(\omega)$ ($0\le t\le 1$) shows that each slice
+$\mathcal{U}_\omega=\{w:(\omega,w)\in\mathcal{U}\}$ is star-shaped about $0$.
 Reversing time on the flow of $X_{-w}$ shows that $(c,u)$ and $\Psi$ are
 mutually inverse real-analytic diffeomorphisms between $\mathcal{S}_n$ and
 $\mathcal{U}$.
 
-Now suppose $F_P$ admits a local integral manifold $N$ through $p$, and let
-$h\in F_P(p)=T_p N$. Set $H(s)=dE_s(p)h$ for $s\in[0,1]$. Differentiating
-$u(E_s(q))=(1-s)u(q)$ at $q=p$ gives $du(H(s))=(1-s)\,du(h)$.
-There exist $s_0>0$ and a neighborhood $N_1\subset N$ of $p$ such that for all
-$q\in N_1$ and $s\in[0,s_0]$, the frozen field $X_{-u(q)}$ is tangent to $N$
-and $E_s(q)\in N$. Consequently $H(s)\in T_{E_s(p)}N=F_P(E_s(p))$ for all
-$s\in[0,s_0]$. Since $du$ restricts to an isomorphism $F_P\to\mathbb{R}^d$ with
-inverse $v\mapsto X_v$, we obtain
-\[
- H(s) = X_{(1-s)du(h)}(E_s(p))
-\]
-for all sufficiently small $s\ge 0$. Both sides are real-analytic functions of
-$s$ on a neighborhood of $[0,1]$, so equality persists to $s=1$, yielding
-$dc(p)h=H(1)=X_0(c(p))=0$. (No integral patch is assumed along the rest of the
-trajectory; differentiating $E_s$ directly incorporates the variation of the
-velocity $-u(q)$.)
+Now fix $\sigma\in\mathcal{S}_n$. For $w\in\mathbb{R}^d$ let $\Theta_\sigma(w)=\Phi^1_{w-u(\sigma)}(\sigma)$
+whenever this flow exists through time $1$. Its domain $D_\sigma$ is open and
+star-shaped about $u(\sigma)$, $\Theta_\sigma$ is real analytic, and $u\circ\Theta_\sigma=\mathrm{id}$.
+By the preceding paragraphs $0\in D_\sigma$, $\Theta_\sigma(0)=c(\sigma)$, and
+$\Theta_{\omega}(D_{\omega})=c^{-1}(\omega)$ for $\omega\in\mathcal{B}$.
 
-Thus $dc$ vanishes on $F_P$ along every connected integral patch, so $c$ is
-constant on it, and its $u$-image is open in $\mathbb{R}^d$ by the inverse
-function theorem. On this open subset of $\mathcal{U}_b$ ($b=c(p)$), the
-partial derivatives $\partial_{w_i}\Psi(b,w)$ equal $X_{e_i}(\Psi(b,w))$.
-Both sides are real analytic in $w$ on the connected star-shaped domain
-$\mathcal{U}_b$, so equality holds throughout $\mathcal{U}_b$. Therefore the
-entire fiber $c^{-1}(b)=\Psi(b,\mathcal{U}_b)$ is an integral manifold of
-$F_P$. This proves $(1)\Rightarrow(3)$, and applying the same argument at
-$b=c(\rho)$ gives $(2)\Rightarrow(3)$, while $(3)\Rightarrow(1),(2)$ are
-immediate. Every connected integral manifold through $\rho$ has constant $c$
-and therefore lies in $c^{-1}(c(\rho))$, proving maximality. The global chart
-$(c,u)$ makes $c^{-1}(c(\rho))$ embedded, continuity of $c$ makes it relatively
-closed in $\mathcal{S}_n$, and~\eqref{eq:inward-det-increase} makes $c(\rho)$
-its unique determinant maximizer.
+\emph{Propagation.} Suppose $F_P$ has a local integral manifold $N$ through $\sigma$. Then
+$\Theta_\sigma(D_\sigma)$ is an embedded integral manifold of $F_P$ with global chart $u$, and it
+contains a neighborhood of $\sigma$ in $N$. Indeed each $X_v$ is tangent to $N$, so for $w$
+in a neighborhood $W$ of $u(\sigma)$ the curve $t\mapsto\Phi^t_{w-u(\sigma)}(\sigma)$, $0\le t\le1$,
+stays in $N$. As $u|_N$ is a local chart and $u\circ\Theta_\sigma=\mathrm{id}$, $\Theta_\sigma|_W$
+parametrizes an open piece of $N$. Hence $\partial_v\Theta_\sigma(w)\in F_P$, and since its
+$du$-image is $v$, it equals $X_v(\Theta_\sigma(w))$ on $W$. Both sides are real analytic in
+$w$ on the connected set $D_\sigma$, so they agree on all of $D_\sigma$. Thus $\Theta_\sigma$ is an
+immersion tangent to $F_P$ with continuous left inverse $u$.
+
+$(1)\Rightarrow(2)$ is propagation from $\sigma=\rho$, since $c(\rho)=\Theta_\rho(0)$.
+$(2)\Rightarrow(3)$ is propagation from $\sigma=c(\rho)$, and $(3)\Rightarrow(1)$ is
+immediate. For maximality let $N'$ be a connected integral manifold and $p\in N'$. By
+(3) and propagation from $p$, both $N'$ and $c^{-1}(c(p))$ contain $\Theta_p(W)$ for
+small $W$, so $c$ is locally constant on $N'$ and hence constant. The global chart
+$(c,u)$ makes $c^{-1}(c(\rho))$ embedded, continuity of $c$ makes it relatively closed in
+$\mathcal{S}_n$, and~\eqref{eq:inward-det-increase} makes $c(\rho)$ its unique
+determinant maximizer.
 \end{proof}
-\proves{thm:global-det-retraction}\uses{eq:score-field,eq:horizontal-lift}
+\proves{thm:global-det-retraction}\uses{prop:block-reduction,eq:horizontal-lift}
 
 \begin{example}[Local rank does not force global injectivity]\label{ex:affine-separation}
 On $\mathbb{R}^4$ with global affine mixture coordinates $(u_1,u_2,a,b)$, write
@@ -402,165 +646,73 @@ cannot replace the inward compactness of~\eqref{eq:inward-det-increase}
 \end{example}
 \input{retraction-vs-spiral}
 
-\section{Two-gap brackets, single witness, and finite Lie closure}\label{sec:two-gap}
+\section{Which metrics integrate: one commuting witness}\label{sec:witness}
 \ReaderFocus{thm:single-witness}
-Write $s_i=\log\lambda_i$ for the log eigenvalues of $\rho\in\mathcal{S}_n$.
-Associate to a normalized symmetric operator monotone function $f$ the odd
-function $k$ and even function $h$ defined by
-\begin{equation}\label{eq:k-h-def}
- k(r) = \frac{f(e^r)}{e^r-1},
+We prove Theorem~\ref{thm:single-witness}. Let $P$ first be the plane of real
+diagonal $3\times3$ scores modulo scalars. Call $\rho\in\mathcal{S}_3$
+\emph{regular} if it has simple spectrum and its eigenframe $U$ has invertible
+squared-modulus matrix $M_{ai}=|U_{ai}|^2$. Along the flow of a diagonal score
+$A=\operatorname{diag}(a)$, \eqref{eq:frame-velocity} gives $s'=M^Ta$.
+
+\begin{proposition}[Regular-point obstruction]\label{prop:regular-qutrit}
+\uses{eq:power-family}
+Let $P$ be the diagonal qutrit scores and let $\rho\in\mathcal{S}_3$ be regular with
+connected coherence graph. If $F_P$ has a local integral surface through $\rho$, then
+$f=f_q$ for some $0\le q\le1$.
+\end{proposition}
+
+\begin{proof}
+\uses{lem:two-gap-bracket,cor:bracket-cases,lem:addition-law,lem:log-velocity}
+Let $N$ be the surface and let $A=\operatorname{diag}(a)$, $B=\operatorname{diag}(b)$
+span $P$. On $N$ the bracket score $\beta=\beta(A,B;L)$ lies in $P$, so it is a
+diagonal matrix, and it has zero diagonal in the frame $U$ by
+Lemma~\ref{lem:two-gap-bracket}. That diagonal is $M^T$ applied to the vector of
+entries of $\beta$. As $M$ is invertible near $\rho$, $\beta=0$ on $N$ near $\rho$. For
+the same reason the two gaps are local coordinates on $N$.
+
+Some column $l$ of $U$ has no zero entry. Indeed a column with a single nonzero entry
+isolates a vertex of $\Gamma(\rho)$, while three columns with two nonzero entries each
+would either meet in one entry, against orthogonality, or have equal supports, against
+rank. Let $i,j$ be the other columns. The zero-sum vectors
+$v_{il}=(\overline{U_{ai}}U_{al})_a$ and $v_{lj}=(\overline{U_{al}}U_{aj})_a$ are
+linearly independent over $\mathbb{C}$: proportionality would force
+$|U_{ai}|=|U_{aj}|$ for all $a$ by normalization, against invertibility of $M$.
+By~\eqref{eq:commuting-bracket},
+\[
+ 0=\beta_{ij}=\bigl(\gamma(s_i-s_l,s_l-s_j)-\chi(s_i-s_j)\bigr)\,m_l,
  \qquad
- h(r) = k'(r) + k(r)^2.
-\end{equation}
-Symmetry $t f(1/t)=f(t)$ makes $k(-r)=-k(r)$, while $f(1)=1$ and $f'(1)=1/2$
-(obtained by differentiating $t f(1/t)=f(t)$ at $t=1$) give $k(r)=1/r+O(r)$ as
-$r\to 0$. Hence $h$ is even and real analytic on all of
-$\mathbb{R}$, including at $r=0$.
-
-\begin{lemma}[Strict monotonicity of $k$]\label{lem:k-decreasing}
-\ReaderCites{Lowner34,HP14}
-For every normalized symmetric operator monotone function $f$, the function
-$k(r)=f(e^{-r})/(1-e^{-r})$ is positive and strictly decreasing on $(0,\infty)$.
-\end{lemma}
-
-\begin{proof}
-\uses{eq:k-h-def}
-By L\"owner's representation~\cite{Lowner34,HP14} for nonnegative operator monotone functions on
-$(0,\infty)$ together with $t f(1/t)=f(t)$, there exist $\alpha\ge 0$ and a
-finite positive Borel measure $\mu$ on $(0,\infty)$ (not both zero) such that
-$f(t)=\alpha(1+t)+\int_{(0,\infty)}\frac{t(1+s)}{t+s}\,d\mu(s)$.
-For $t\in(0,1)$, both $\frac{d}{dt}\frac{1+t}{1-t}=\frac{2}{(1-t)^2}>0$ and
-$\frac{d}{dt}\frac{t}{(1-t)(t+s)}=\frac{t^2+s}{(1-t)^2(t+s)^2}>0$.
-Therefore $t\mapsto f(t)/(1-t)$ is positive and strictly increasing on $(0,1)$,
-and composing with $t=e^{-r}$ proves the lemma.
+ m_l=(a\cdot v_{il})(b\cdot v_{lj})-(b\cdot v_{il})(a\cdot v_{lj}),
+\]
+and $m_l\ne0$. Hence $\gamma(x,y)=\chi(x+y)$ on an open set, and
+Lemma~\ref{lem:addition-law} applies.
 \end{proof}
-
-We now compute the Lie bracket of two expectation gradients in a moving
-eigenframe. Define the two-gap kernel
-\begin{equation}\label{eq:C-kernel}
- C(x,y) = k(x)k(y) - k(x+y)\bigl(k(x)+k(y)\bigr).
-\end{equation}
-
-\begin{lemma}[Two-gap bracket formula]\label{lem:two-gap-bracket}
-\uses{eq:score-field,eq:k-h-def,eq:C-kernel}
-The function $C(x,y)$ extends to a real-analytic function on $\mathbb{R}^2$
-satisfying $C(0,r)=C(r,0)=-h(r)$ and, for every $r\neq 0$,
-\begin{equation}\label{eq:C-expansion}
- C(r-y,y) = -h(r) + \frac{y}{2}h'(r) + O(y^2)
- \qquad(y\to 0).
-\end{equation}
-At any simple-spectrum state $\rho=V\operatorname{diag}(\lambda)V^*$, write
-$A,B$ also for their moving-frame matrices $V^*AV,V^*BV$. The diagonal log
-velocity of $[F_A,F_B](\rho)$ vanishes identically, and in the eigenframe $V$
-we have $[F_A,F_B](\rho)=[T,\operatorname{diag}(\lambda)]$ where, for $i\neq j$,
-\begin{equation}\label{eq:T-ij}
- T_{ij} = \sum_{l=1}^n C(s_i-s_l, s_l-s_j)(A_{il}B_{lj}-B_{il}A_{lj}).
-\end{equation}
-At any state $\rho$ with exactly two distinct eigenvalues and log gap $r$,
-\begin{equation}\label{eq:two-eval-bracket}
- [F_A,F_B](\rho) = -h(r)\,[[A,B],\rho].
-\end{equation}
-\end{lemma}
-
-\begin{proof}
-For $r\neq 0$, writing
-$C(r-y,y)=\bigl(k(r-y)-k(r)\bigr)k(y)-k(r)k(r-y)$ and expanding
-$k(y)=1/y+O(y)$ and $k(r-y)=k(r)-y k'(r)+\frac{y^2}{2}k''(r)+O(y^3)$ yields
-$C(0,r)=-k'(r)-k(r)^2=-h(r)$ and~\eqref{eq:C-expansion}. The same holds for
-$C(r,0)$ by symmetry. As $x+y\to 0$ with $x\neq 0$, oddness of $k$ gives
-$k(x)+k(y)=(x+y)k'(x)+O((x+y)^2)$, so $C(x,y)\to -k(x)^2-k'(x)=-h(x)$.
-The globally real-analytic function $xy(x+y)C(x,y)$ vanishes on the three lines
-$x=0$, $y=0$, and $x+y=0$ by oddness and the residue $1$ of $k$; dividing out
-the three linear factors proves real analyticity of $C$ across all three lines
-and at $(0,0)$, hence on all of $\mathbb{R}^2$.
-
-At simple spectrum, lift a tangent velocity $F_A$ to the moving eigenframe by
-setting $\Omega^A=V^*V'$ with $\Omega^A_{ii}=0$ and
-$\Omega^A_{ij}=-k(s_i-s_j)A_{ij}$ for $i\neq j$, so that
-$s_i'=A_{ii}-\operatorname{Tr}(\rho A)$ and $B'=[B,\Omega^A]$ for any constant
-Hermitian $B$. In the bracket $[F_A,F_B]=DF_B(F_A)-DF_A(F_B)$, the diagonal
-entries of $[B,\Omega^A]$ are symmetric in $A,B$, and differentiating
-$\operatorname{Tr}(\rho B)$ along $F_A$ equals $g_f(F_A,F_B)$, which is also
-symmetric in $A,B$; hence the diagonal log velocity of $[F_A,F_B]$ vanishes.
-The off-diagonal angular velocity is
-$T=D\Omega^B(F_A)-D\Omega^A(F_B)+[\Omega^A,\Omega^B]$. For $l\notin\{i,j\}$,
-the commutator $[\Omega^A,\Omega^B]_{ij}$ supplies $k(s_i-s_l)k(s_l-s_j)$ and
-differentiating $A_{ij},B_{ij}$ supplies $-k(s_i-s_j)(k(s_i-s_l)+k(s_l-s_j))$,
-giving $C(s_i-s_l,s_l-s_j)$. For $l\in\{i,j\}$, differentiating $k(s_i-s_j)$
-gives $-k'(s_i-s_j)$ and the moving scores give $-k(s_i-s_j)^2$, yielding
-$-h(s_i-s_j)=C(0,s_i-s_j)=C(s_i-s_j,0)$. This proves~\eqref{eq:T-ij}.
-
-Finally, approximate a two-eigenvalue state $\rho$ with log gap $r$ by
-simple-spectrum states sharing the same eigenframe $V$. Every cross-block term $(i,j)$ has each intermediate
-index $l$ equal in eigenvalue to either $i$ or $j$, so $C=-h(r)$; within each
-repeated block, the factor $\lambda_j-\lambda_i$ kills the bounded angular
-coefficient $T_{ij}$. Continuity yields~\eqref{eq:two-eval-bracket}.
-\end{proof}
-\proves{lem:two-gap-bracket}\uses{eq:score-field,eq:k-h-def,eq:C-kernel}
 
 \begin{proof}[Proof of Theorem~\ref{thm:single-witness}]
-We first solve $h\equiv c$ for a constant $c\in\mathbb{R}$. Setting $b=1/k$
-gives $b'=1-cb^2$ with $b(0)=0$. If $c<0$, $b$ blows up at finite $r>0$,
-impossible because $k$ has no zeros on $(0,\infty)$. If $c=0$, $b(r)=r$ gives
-$f=f_0$. If $c>0$, putting $q=2\sqrt{c}>0$ gives
-$k(r)=\frac{q}{2}\coth(qr/2)$, hence $f=f_q$. For $q>1$, the right derivative
-of $f_q$ at $0$ is $-q/2<0$, violating operator monotonicity; for $0<q\le 1$,
-$f_q$ is admissible~\cite[Proposition~2]{CDN22}. Conversely, for $f_q$
-($0\le q\le 1$), the hyperbolic cotangent addition identity (or $1/r$ at $q=0$)
-gives $C(x,y)\equiv -q^2/4=-h$, so globally
-\begin{equation}\label{eq:power-bracket}
- [F_A,F_B](\rho) = -\frac{q^2}{4}\,[[A,B],\rho].
-\end{equation}
+\emph{$(1)\Rightarrow(3)$.} For $f=f_q$, commuting scores have zero bracket score
+by~\eqref{eq:power-bracket}, so $F_P$ integrates at every state for commuting $P$. For
+$q=0$ this holds for every $P$.
 
-\emph{Proof of $(1)\Rightarrow(3)$ and commuting every-state integrability.}
-By~\eqref{eq:power-bracket}, commuting scores yield commuting fields for all
-$f_q$ ($0\le q\le 1$), and all fields commute for $q=0$. Frobenius's theorem
-gives local leaves at every state, in particular at $\rho_*$.
+\emph{$(3)\Rightarrow(1)$.} At $\rho_*$ the matrix $M$ is
+$-\frac13I+\frac49\mathbf{1}\mathbf{1}^T$, which is invertible, and the off-diagonal
+entries of $7\rho_*$ are $-\frac89,-\frac29,\frac{10}9$. Thus $\rho_*$ is regular with
+connected coherence graph and Proposition~\ref{prop:regular-qutrit} applies.
 
-\emph{Proof of $(3)\Rightarrow(1)$.}
-Let $P=\mathrm{span}\{E_{11},E_{22}\}$ and suppose $F_P$ admits a local
-integral surface $N$ through $\rho_*$ in~\eqref{eq:witness-state}. At
-$\rho_*$, the squared-modulus matrix $M_{ai}=|U_{ai}|^2$ equals
-$-\frac{1}{3}I+\frac{4}{9}\mathbf{1}\mathbf{1}^T$, which acts as $-\frac{1}{3}$
-on traceless vectors and is therefore invertible. Thus near $\rho_*$ the two
-eigenvalue gaps $x=s_1-s_3$ and $y=s_3-s_2$ vary over a nonempty open set in
-$\mathbb{R}^2$, and any vector in $F_P$ with zero diagonal log velocity must
-vanish. By Lemma~\ref{lem:two-gap-bracket}, $[F_{E_{11}},F_{E_{22}}]$ has zero
-diagonal log velocity and is tangent to $N$, so $[F_{E_{11}},F_{E_{22}}]=0$ on
-a neighborhood of $\rho_*$ in $N$. In $T_{12}$, commutativity makes the sum of
-the three unweighted minors $A_{1l}B_{l2}-B_{1l}A_{l2}$ vanish, while at
-$\rho_*$ direct multiplication gives the $l=3$ minor equal to $-4/27\neq 0$.
-Hence on a nonempty open set of gap pairs $(x,y)$,
-\[
- C(x,y) + h(x+y) = 0.
-\]
-By analytic continuation on $\mathbb{R}^2$ and~\eqref{eq:C-expansion}, we get
-$h'(r)=0$ for all $r\neq 0$, so $h$ is constant and $f=f_q$ for some
-$0\le q\le 1$.
+\emph{Every-state table and $(1)\Leftrightarrow(4)$.} For $n=2$ every $P$ integrates
+at every state by Proposition~\ref{prop:qubit-boundary}. Fix $n\ge3$. The minors testing
+$\beta(A,B;L)\in P$ are real analytic, so integrability on a nonempty open set is
+equivalent to integrability at every state. The full space always integrates. Let $P$ be
+proper with $\dim P\ge2$, and suppose $F_P$ integrates at every state.
 
-\emph{Every-state table and $(1)\Leftrightarrow(4)$.}
-For $n=2$ and nonscalar $\rho$, the off-block bracket~\eqref{eq:two-eval-bracket}
-has inverse score proportional to $[[A,B],\rho]$, which lies in
-$\mathrm{span}\{A,B\}$ by the vector triple product on $\mathbb{R}^3$; at $I/2$
-the bracket vanishes by continuity, so Frobenius gives integrability for every
-$P$ and $f$. Now fix $n\ge 3$. Real analyticity of the minors testing
-$[F_A,F_B]\in F_P$ makes integrability on a nonempty open set equivalent to
-integrability at every state. If $P$ is proper, $\dim P\ge 2$, and $F_P$
-integrates at every state, there are two cases. If $P$ is commuting,
-diagonalize $P$; for two independent traceless scores $A,B\in P$, the coordinate
-pairs $(A_{aa},B_{aa})$ sum to $(0,0)$ and cannot be collinear, so some three
-rows have nonzero triangle area. Rotating those three rows by $U$
-in~\eqref{eq:witness-state} and assigning arbitrary distinct eigenvalues on
-this $3\times 3$ block makes any $C\in P$ with $s_1'=s_2'=s_3'=0$ scalar on
-those three rows (by invertibility of the $3\times 3$ block of $M$), hence
-$(F_C(\rho))_{12}=0$, forcing $T_{12}(\rho)=0$; because the $l=3$ minor
-$A_{13}B_{32}-B_{13}A_{32}$ is proportional to the nonzero triangle area times
-the $(E_{11},E_{22})$ minor $-4/27$, this forces $C(x,y)+h(x+y)=0$ on an open
-set of block gaps, so $f=f_q$ ($0\le q\le 1$). If $P$ is noncommuting and $f\neq f_0$, choose $r>0$
-with $h(r)\neq 0$ and evaluate~\eqref{eq:two-eval-bracket} at the
-two-eigenvalue state $\rho\propto\exp(r Q)$ for any rank-one orthogonal
-projector $Q$. Inverting $J_\rho$ divides the off-block commutator by the
-common cross-block mean, so tangency gives $[[A,B],Q]\in P$ for all $A,B\in P$.
+If $P$ is commuting, diagonalize it and take independent traceless $A,B\in P$. The points
+$(A_{aa},B_{aa})\in\mathbb{R}^2$ sum to $0$ and are not collinear, so some three rows give
+a nondegenerate triangle. On states that are a multiple of $\rho_*$ on these rows and
+diagonal elsewhere, Proposition~\ref{prop:block-reduction}(3) projects a leaf of $F_P$ to
+a leaf of the full diagonal qutrit plane through $\rho_*$. Hence $f=f_q$ by
+$(3)\Rightarrow(1)$.
+
+If $P$ is noncommuting and $f\ne f_0$, choose $r>0$ with $\chi(r)\ne0$. At
+$L=rQ$ modulo $\mathbb{R}I$ with $Q$ a rank-one projector,
+Corollary~\ref{cor:bracket-cases}(1) gives $[[A,B],Q]\in P$ for all $A,B\in P$.
 Since rank-one projectors span all Hermitian matrices, $[K,\mathrm{Herm}(n)]\subset P$
 for $K=\mathrm{span}[P,P]$. Because $P$ is noncommuting, $K$ contains a nonzero
 skew-Hermitian $D$; diagonalizing $D$ and picking unequal diagonal entries
@@ -569,20 +721,20 @@ whose commutator gives the imaginary diagonal difference in $K$. Iterating
 produces all off-diagonal Hermitian generators, and for $n\ge 3$ bracketing
 $E_{il}+E_{li}$ with $E_{lj}+E_{jl}$ yields $E_{ij}-E_{ji}\in K$, whose
 commutator with $E_{ij}+E_{ji}$ yields all diagonal differences in $P$. Thus
-$P=\mathrm{Herm}_0(n)$, contradicting properness. This establishes both the
-every-state table and $(1)\Leftrightarrow(4)$.
+$P=\mathrm{Herm}_0(n)$, contradicting properness. This establishes both the every-state table and $(1)\Leftrightarrow(4)$.
 
-\emph{Proof of $(1)\Leftrightarrow(2)$.}
+\emph{$(1)\Leftrightarrow(2)$.}
 For $f=f_q$ ($0<q\le 1$),~\eqref{eq:power-bracket} and unitary equivariance
 close the span of $\{F_A\}$ and the infinitesimal unitary rotations into a
-real Lie algebra of dimension $2(n^2-1)$; at $q=0$ the gradients span an
+real Lie algebra of dimension $2(n^2-1)$ (rotations vanish at $I/n$, where
+$F_A=A/n$, so the two spans meet only in $0$); at $q=0$ the gradients span an
 abelian algebra of dimension $n^2-1$. Conversely, fix $n\ge 2$ and restrict
-the three Pauli scores to a $2\times 2$ block, zero on spectators. Their fields
-preserve block-diagonal states with diagonal spectators, and trace-normalizing
-the active $2\times 2$ block intertwines them with the qubit score fields (by
-degree-$1$ homogeneity of $J_\rho$ and the quotient rule). Related fields have
+the three Pauli scores to a $2\times 2$ block, zero on spectators. By
+Proposition~\ref{prop:block-reduction}(3), normalizing the active block intertwines
+their fields on block-diagonal states with the qubit score fields. Related fields have
 related brackets, so finite-dimensional closure in dimension $n$ implies
-finite-dimensional closure for the three qubit Pauli gradients. By~\eqref{eq:two-eval-bracket}, writing
+finite-dimensional closure for the three qubit Pauli gradients. By
+Corollary~\ref{cor:bracket-cases}(1), writing
 $R_j(\rho)=-\frac{\mathrm{i}}{2}[\sigma_j,\rho]$ for the unit-speed
 right-handed rotation around Pauli axis $j$, we have
 $[F_{\sigma_x},F_{\sigma_y}]=4h(r)R_z$ and cyclically, where $r$ is the log
@@ -592,40 +744,25 @@ for all $m\ge 1$. If $h$ is nonconstant, these are linearly
 independent on any ray transverse to axis $j$, contradicting finite dimension.
 Hence $h$ is constant and $f=f_q$.
 \end{proof}
-\proves{thm:single-witness}\uses{eq:power-family,eq:witness-state,lem:two-gap-bracket}
+\proves{thm:single-witness}\uses{eq:power-family,eq:witness-state,prop:regular-qutrit,prop:block-reduction,cor:bracket-cases,lem:addition-law,prop:qubit-boundary,lem:two-gap-bracket}
 \input{curvature-family}
 
-\begin{remark}[Corollaries recovering prior theorems]\label{rem:prior-corollaries}
-\uses{thm:single-witness,eq:power-bracket,eq:k-h-def,lem:two-gap-bracket}\ReaderCites{NF26,GS00}
-Theorem~\ref{thm:single-witness} and~\eqref{eq:power-bracket} recover three
-classical results directly:
+\begin{remark}[Relation to earlier results]\label{rem:prior-corollaries}
+\uses{thm:single-witness,eq:power-bracket,lem:log-velocity}\ReaderCites{NF26,GS00,CDN21,CDCDNV23}
 \begin{enumerate}
 \item \emph{SLD every-state criterion}~\cite[Theorem~8.6]{NF26}: at $q=1$,
       tangency of~\eqref{eq:power-bracket} is precisely
-      $[[A,B],\rho]\in \rho\circ(P+\mathbb{R}I)$.
-\item \emph{Real-symmetric slice for $0<q\le 1$}: for $n\ge 3$ and $P$ the
-      traceless real symmetric matrices, $[P,P]=\mathfrak{so}(n)$ (via
-      $[E_{ii}-E_{jj},E_{ij}+E_{ji}]=2(E_{ij}-E_{ji})$) and $P$ is triple
-      closed. Passing to $S=\rho^q=Q+\mathrm{i}R$ ($Q>0$ real symmetric, $R$
-      real skew), pair-bracket tangency $[D,S]=\{H,S\}+\alpha S$ ($H\in P$)
-      forces $\alpha=0$ by pairing with $S^{-1}$, so for every
-      $D\in\mathfrak{so}(n)$ there exists traceless real symmetric $H$ with
-      $[D,S]=\{H,S\}$.
-      Setting $U=D-H$ gives $UQ+QU^T=0$ and $UR+RU^T=0$. The Lyapunov operator
-      $H\mapsto\{H,Q\}$ is invertible on real symmetric matrices, so
-      $D\mapsto W=Q^{-1/2}UQ^{1/2}$ is a linear isomorphism onto
-      $\mathfrak{so}(n)$, and $[W,Q^{-1/2}RQ^{-1/2}]=0$ for all
-      $W\in\mathfrak{so}(n)$ forces $R=0$ (for $n\ge 3$, commuting with
-      $(E_{ij}-E_{ji})^2=-(E_{ii}+E_{jj})$ forces diagonality and skew
-      symmetry forces zero). Thus $\rho$ is real, extending~\cite[Propositions~8.11--8.12]{NF26}
-      to all $0<q\le 1$, whereas every state passes at $q=0$.
-\item \emph{Fixed-connection BKM uniqueness}~\cite[Theorem~18]{GS00}: on a
-      $2\times 2$ block, set $Z=\sigma_z+t\sigma_x$ and require just an open
+      $[[A,B],\rho]\in \{\rho X+X\rho:X\in P+\mathbb{R}I\}$.
+\item \emph{Group actions}~\cite{CDN21,CDCDNV23}: suppose the gradient fields and the
+      infinitesimal unitary rotations generate an action of a finite-dimensional Lie
+      group. Then the gradients generate a finite-dimensional Lie algebra, so
+      $f=f_q$ by $(1)\Leftrightarrow(2)$. For $n=2$ this is the qubit classification,
+      and the argument holds for every $n\ge2$.
+\item \emph{Fixed-connection BKM uniqueness}~\cite[Theorem~18]{GS00} has a short proof
+      from Lemma~\ref{lem:log-velocity}, independent of the theorem. On a
+      $2\times 2$ block, set $Z=\sigma_z+t\sigma_x$ and require only an open
       arc of $\rho(t)\propto\exp(Z)$ to be an unparametrized $\nabla^{(f)}$-geodesic.
-      In traceless log coordinates, the moving-frame angular velocity
-      $\Omega^A_{ij}(s_j-s_i)=(s_i-s_j)k(s_i-s_j)A_{ij}$ gives
-      $dZ[F_A]=g(\mathrm{ad}_Z)A\pmod{\mathbb{R}I}$ where $g(r)=r k(r)>0$, so
-      the moving score is
+      By Lemma~\ref{lem:log-velocity} the moving score is
       $g(\mathrm{ad}_Z)^{-1}\sigma_x=\frac{1}{1+t^2}\bigl[t(1-G(t)^{-1})\sigma_z+(t^2+G(t)^{-1})\sigma_x\bigr]$
       with $G(t)=g(2\sqrt{1+t^2})$. Its line stays constant on the open arc iff
       $t(G(t)-1)=C(t^2 G(t)+1)$ for some constant $C\in\mathbb{R}$. Because $G$
@@ -635,122 +772,653 @@ classical results directly:
 \end{enumerate}
 \end{remark}
 
-\section{All-state commuting qutrit classification and sharp delays}\label{sec:qutrit}
+\section{All-state commuting qutrit classification}\label{sec:qutrit}
 \ReaderFocus{thm:all-state-qutrit}
-Throughout this section, $n=3$ and $P$ is the two-dimensional space of real
-diagonal $3\times 3$ scores modulo scalars. Call $\rho\in\mathcal{S}_3$
-\emph{regular} if it has simple spectrum and its eigenframe $U$ has invertible
-squared-modulus matrix $M_{ai}=|U_{ai}|^2$.
+Throughout this section, $n=3$ and $P$ is the plane of real diagonal scores modulo
+scalars. Regular states were defined in Section~\ref{sec:witness}. The difficulty is a
+leaf that avoids them. We rule this out by a third-order computation at its determinant
+maximizer.
 
 \begin{proof}[Proof of Theorem~\ref{thm:all-state-qutrit}]
 \emph{Sufficiency.} The power and BKM cases follow from
-Theorem~\ref{thm:single-witness}. For a block state with active $2\times 2$
-block $B$ and scalar spectator $z$, take the active identity and diagonal Pauli
-matrix as basis of $P$. In coordinates $\log(B/z)$, the first field adds the
-identity and the second acts purely on the traceless part via the even
-multiplier $g(\mathrm{ad}_Z)$ ($g(r)=r k(r)$), so the two fields commute and
-are independent on the block slice.
+Theorem~\ref{thm:single-witness}. If $\Gamma(\rho)$ is disconnected, its components have
+at most two vertices. Diagonal scores on such a component, modulo scalars, form a space of
+dimension at most one, which always integrates. Proposition~\ref{prop:block-reduction}(3)
+then gives a leaf through $\rho$.
 
-\emph{Step 1: Regular point implies $f=f_q$.}
-Suppose a local integral patch $N$ of $F_P$ contains a regular point $\rho$
-outside the three block slices. Some column $l$ of $U$ has no zero entries: a
-singleton support gives a block, while three two-element supports would either
-meet in one entry (impossible by orthogonality) or coincide (impossible by
-rank). Let $i,j$ be the other two columns. The complex zero-sum vectors
-$v_{il}=(\overline{U_{ai}}U_{al})_a$ and $v_{lj}=(\overline{U_{al}}U_{aj})_a$
-are linearly independent over $\mathbb{C}$: proportionality would force
-$|U_{ai}|=|U_{aj}|$ for all $a$ by normalization, contradicting invertibility
-of $M$. Hence the $l$-th intermediate minor for $E_{11},E_{22}$ in $T_{ij}$ is
-nonzero. As in Theorem~\ref{thm:single-witness}, invertibility of $M$ makes
-$[F_{E_{11}},F_{E_{22}}]=0$ near $\rho$ on $N$ and makes the two gaps
-$x=s_i-s_l$, $y=s_l-s_j$ vary over an open set. Commutativity and the nonzero
-minor force $C(x,y)=-h(x+y)$ on an open set, hence $h$ is constant by
-Lemma~\ref{lem:two-gap-bracket} and $f=f_q$ for some $0\le q\le 1$ by the
-proof of Theorem~\ref{thm:single-witness}.
+\emph{Step 1: Regular points.} If $\Gamma(\rho)$ is connected and a leaf through $\rho$
+contains a regular point with connected coherence graph, then $f=f_q$ by
+Proposition~\ref{prop:regular-qutrit}.
 
-\emph{Step 2: Every non-block leaf hits a regular point.}
-Suppose $F_P$ admits a local integral patch through a non-block state $\rho$,
-and suppose for contradiction that $L=c^{-1}(c(\rho))$ (obtained from
-Theorem~\ref{thm:global-det-retraction}) contains no regular point. Because
-each block slice is preserved forwards and backwards by all diagonal score
-flows and radial lifts, the entire fiber $L$ stays outside the three blocks.
-Let $c=c(\rho)$ be the unique determinant maximizer on $L$, so $\mathrm{diag}(c)=\frac{1}{3}I$.
-On $L$, set $d=-\log\det(\sigma)$, $Z=\log\sigma-\frac{1}{3}\operatorname{Tr}(\log\sigma)I$,
+\emph{Step 2: Every leaf with connected graph contains a regular point.}
+Suppose $F_P$ admits a local integral patch through a state $\rho$ with connected coherence graph,
+and suppose for contradiction that $\Lambda=c^{-1}(c(\rho))$ (obtained from
+Theorem~\ref{thm:global-det-retraction}) contains no regular point. Each
+block slice is closed and invariant under all diagonal score flows, whose compositions fill
+neighborhoods in $\Lambda$. So its intersection with $\Lambda$ is open and closed, and
+the entire fiber $\Lambda$ stays outside the three block slices.
+Let $\omega=c(\rho)$ be the unique determinant maximizer on $\Lambda$, so $\mathrm{diag}(\omega)=\frac{1}{3}I$.
+On $\Lambda$, set $\delta=-\log\det(\sigma)$, $Z=\log\sigma-\frac{1}{3}\operatorname{Tr}(\log\sigma)I$,
 and $I_j=\operatorname{Tr}(Z^j)$. In expectation coordinates $u$,
-$dd=3u^T G^{-1}du$, so $d$ has a nondegenerate minimum at $c$ with Hessian
-$3G(c)^{-1}$.
+$d\delta=3u^T G^{-1}du$, so $\delta$ has a nondegenerate minimum at $\omega$ with Hessian
+$3G(\omega)^{-1}$.
 
-Since $L$ has no regular point, the differentials on $L$ of smooth spectral
-invariants have joint rank at most $1$ everywhere. Indeed, at simple spectrum
-every smooth spectral invariant $\Phi(\lambda)$ with
-$h_i=\lambda_i\partial_{\lambda_i}\Phi(\lambda)$ satisfies
-$d\Phi_\sigma[F_A(\sigma)]=h^T(M^T a-(\lambda^T M^T a)\mathbf{1})=(h-(\mathbf{1}^T h)\lambda)^T M^T a$,
-which factors through $M^T|_{\mathbf{1}^\perp}$ of rank at most $1$ because
-$M$ is doubly stochastic and singular. At a double eigenvalue, every invariant
-of the form $\operatorname{Tr}(g(\sigma))$ (including $d$, $I_2$, and $I_3$)
-has differential
-$\operatorname{Tr}\bigl((\sigma g'(\sigma)-\operatorname{Tr}(\sigma g'(\sigma))\sigma)A\bigr)$,
-which lies in the one-dimensional span of $\operatorname{Tr}(P_2 A)$ where
-$P_2$ is the rank-two spectral projector; at $I/3$ all differentials vanish. By the Morse
-lemma, each small positive level set of $d-d(c)$ in $L$ is a connected circle
-on which $dd\neq 0$, so every other spectral invariant is constant on each
-circle. Hence all spectral invariants have zero differential at $c$, and along
-any smooth curve in $L$ through $c$ with nonzero velocity, the vectors of
+Since $\Lambda$ has no regular point, the differentials on $\Lambda$ of smooth spectral
+invariants have joint rank at most $1$ everywhere. Indeed, by
+Proposition~\ref{prop:block-reduction}(2), $\operatorname{Tr}\Psi(Z)$ has derivative
+$\operatorname{Tr}(\Psi'(Z)A)$ along $F_A$. So these differentials span the diagonals of the
+spectral projectors of $\sigma$ modulo $\mathbf{1}$. This space has dimension at most one
+when $M$ is singular or an eigenvalue is double, and is zero at $I/3$. By the Morse
+lemma, each small positive level set of $\delta-\delta(\omega)$ in $\Lambda$ is a connected circle
+on which $d\delta\neq 0$, so every other spectral invariant is constant on each
+circle. Hence all spectral invariants have zero differential at $\omega$, and along
+any smooth curve in $\Lambda$ through $\omega$ with nonzero velocity, the vectors of
 second and third derivatives of $(I_2,I_3)$ must be collinear (in Morse
 coordinates, rotationally invariant Taylor polynomials through degree $3$ are
-linear combinations of $1$ and $r^2$).
+linear combinations of $1$ and the squared Morse radius).
 
-For any traceless diagonal $A$, $d(\operatorname{Tr}\sigma^2)_c[F_A]=2\operatorname{Tr}(c^2 A)$
-because $\mathrm{diag}(c)$ is uniform; vanishing for all $A\in P$ makes
-$\mathrm{diag}(c^2)$ uniform as well. Subtracting row sums of squares shows
-that all three off-diagonal moduli $|c_{12}|,|c_{23}|,|c_{31}|$ are equal, and
-they are nonzero since $c$ is outside the blocks. Conjugating by diagonal
-phases makes the three cyclic entries equal, so $c$ is circulant and admits a
-Fourier eigenframe (even if $c$ has a double eigenvalue).
+In particular every spectral projector of $\omega$ has constant diagonal. If $\omega$ has simple
+spectrum, all entries of its eigenframe therefore have modulus $1/\sqrt3$. If $\omega$ has a
+double eigenvalue, then $\omega=\alpha I+\alpha'vv^*$ with $|v_a|^2=\frac13$, and we complete $v$ to an
+eigenframe whose entries all have modulus $1/\sqrt3$ (conjugate a Fourier frame by diagonal
+phases). Call such a frame \emph{flat}.
 
-\emph{Step 3: Noncollinearity at a Fourier center.}
-Follow the $F_{E_{11}}$ flow from a simple-spectrum Fourier-frame state with
-$s_1>s_2>s_3$, writing $\ell_i=s_i-\bar{s}$ and $p_i=|U_{1i}|^2$. The moving
-eigenframe equations give
+\emph{Step 3: Noncollinearity at a flat center.}
+Follow the $F_{E_{11}}$ flow from a simple-spectrum state with flat eigenframe and
+$s_1>s_2>s_3$, writing $p_i=|U_{1i}|^2$. Then~\eqref{eq:frame-velocity} gives
 \[
- \ell_i' = p_i - \frac{1}{3},
+ s_i' = p_i - \frac{1}{3},
  \qquad
  p_i' = 2p_i\sum_{j\neq i} k(s_i-s_j)p_j.
 \]
-Initially $p_i=1/3$ for all $i$. With $x=k(s_1-s_2)$, $y=k(s_2-s_3)$,
-$z=k(s_1-s_3)$, differentiation yields $\ell'=0$, $\ell''=\frac{2}{9}V$, and
-$\ell'''=\frac{4}{27}W$, where
+Initially $p_i=1/3$ for all $i$. Write $k_{ij}=k(s_i-s_j)$. Differentiation then yields $s'=0$, $s''=\frac{2}{9}V$, and
+$s'''=\frac{4}{27}W$, where
 \[
- V = (x+z,\, y-x,\, -y-z),
- \qquad
- W = (2xz+xy-yz,\, -2xy-xz-yz,\, 2yz-xz+xy).
+ \begin{aligned}
+ V &= (k_{12}+k_{13},\ k_{23}-k_{12},\ -k_{23}-k_{13}),\\
+ W_1 &= 2k_{12}k_{13}+k_{12}k_{23}-k_{23}k_{13},\\
+ W_3 &= 2k_{23}k_{13}-k_{12}k_{13}+k_{12}k_{23},\qquad W_2=-W_1-W_3.
+ \end{aligned}
 \]
-By Lemma~\ref{lem:k-decreasing}, $0<z<\min(x,y)$, whence $W_1,W_3>0$ and
-$V_1>0>V_3$. On the zero-sum plane in coordinates $(\ell_1,\ell_3)$, the map
-$\ell\mapsto(\sum\ell_i^2,\sum\ell_i^3)$ has Jacobian determinant of magnitude
-$6(s_1-s_2)(s_2-s_3)(s_1-s_3)$. Since $\ell'=0$, the absolute determinant of
+By Lemma~\ref{lem:k-decreasing}, $0<k_{13}<\min(k_{12},k_{23})$, whence $W_1,W_3>0$ and
+$V_1>0>V_3$. On the zero-sum plane in coordinates $(s_1,s_3)$, the map
+$s\mapsto(\sum s_i^2,\sum s_i^3)$ has Jacobian determinant of magnitude
+$6(s_1-s_2)(s_2-s_3)(s_1-s_3)$. Since $s'=0$, the absolute determinant of
 the second and third derivative vectors of $(I_2,I_3)$ along $F_{E_{11}}$ is
 \[
  \frac{16}{81}(s_1-s_2)(s_2-s_3)(s_1-s_3)(V_1 W_3 - V_3 W_1).
 \]
 Direct expansion gives
-$V_1 W_3 - V_3 W_1 = 6xyz + x^2(y-z) + y^2(x-z) + z^2(x+y) > 6xyz > 0$.
+\[
+ \begin{aligned}
+ V_1W_3-V_3W_1={}&6k_{12}k_{23}k_{13}+k_{12}^2(k_{23}-k_{13})\\
+ &+k_{23}^2(k_{12}-k_{13})+k_{13}^2(k_{12}+k_{23})>0 .
+ \end{aligned}
+\]
 Because $r k(r)\to 1$ as $r\to 0$, this determinant stays bounded away from
-zero as exactly one gap collapses. Note that $F_{E_{11}}(c)\neq 0$ (since
-$E_{11}\notin\mathbb{R}I$) and diagonal phase conjugation preserves
-$F_{E_{11}},I_2,I_3$. If $c$ has a double eigenvalue, approximate $c$ by
-simple-spectrum states in the same Fourier eigenframe; because $I_2,I_3$ and
+zero as exactly one gap collapses. Note that $F_{E_{11}}(\omega)\neq 0$ (since
+$E_{11}\notin\mathbb{R}I$). If $\omega$ has a double eigenvalue, approximate $\omega$ by
+simple-spectrum states in the same flat eigenframe; because $I_2,I_3$ and
 their successive $F_{E_{11}}$-derivatives are analytic in the state, the
-determinant remains nonzero at $c$. (The scalar state $I/3$ is in the blocks and excluded.) This
-contradicts collinearity and proves that $L$ contains a regular point.
+determinant remains nonzero at $\omega$. (The scalar state $I/3$ is in the blocks and excluded.) This
+contradicts collinearity and proves that $\Lambda$ contains a regular point.
 \end{proof}
-\proves{thm:all-state-qutrit}\uses{thm:global-det-retraction,thm:single-witness,lem:k-decreasing,lem:two-gap-bracket}
+\proves{thm:all-state-qutrit}\uses{thm:global-det-retraction,thm:single-witness,prop:regular-qutrit,prop:block-reduction,lem:log-velocity,lem:k-decreasing}
 
-We next determine the exact Lie-bracket length at which non-integrability first
-appears on a regular non-block qutrit state.
+\section{Higher-dimensional commuting scores}\label{sec:higher-n}
+\ReaderFocus{thm:higher-n-regular}
+Let $P$ now be the $(n-1)$-dimensional space of all real diagonal $n\times n$
+scores modulo scalars. For a faithful state $\rho\in\mathcal{S}_n$, the
+connected components of its coherence graph $\Gamma(\rho)$ decompose $\rho$
+into blocks $\rho=\bigoplus_c B_c$ with masses $p_c=\operatorname{Tr}(B_c)>0$
+and normalized blocks $\sigma_c=B_c/p_c$.
+
+\begin{theorem}[Matching-graph global leaves and three-vertex obstruction]\label{thm:matching-leaves}
+\ReaderPlate{5}
+\uses{thm:all-state-qutrit,thm:global-det-retraction,eq:H-radial}
+\begin{enumerate}
+\item If $f$ lies outside $\{f_q:0\le q\le 1\}$ and $\Gamma(\rho)$ has a
+      connected component of size $3$, possibly alongside other components,
+      then $F_P$ admits no local integral manifold through $\rho$.
+\item If every connected component of $\Gamma(\rho)$ has size at most $2$
+      (a matching plus isolated vertices), then for \emph{every} symmetric Petz
+      metric $f$, the maximal integral leaf of $F_P$ through $\rho$ is the
+      product of the open mass simplex with one qubit curve per edge.
+      Write each normalized edge block with Bloch vector
+      $\tanh(r/2)\,\hat{v}$ ($|\hat{v}|=1$), and set
+      $d=\bigl(H(r)\hat{v}\bigr)_\perp$ with $H$ as in~\eqref{eq:H-radial},
+      where $\perp$ denotes projection orthogonal to the diagonal Pauli axis.
+      Then the diagonal expectation image of the leaf is the open convex polytope of
+      positive diagonals summing to $1$ and satisfying
+      \begin{equation}\label{eq:matching-region}
+       |\rho_{ii}-\rho_{jj}| < (\rho_{ii}+\rho_{jj})\sqrt{1-|d|^2/H(\infty)^2}
+      \end{equation}
+      on each edge $ij$ (with radius $1$ when $H(\infty)=\infty$; see
+      Figure~\ref{fig:expectation-regions}). Its unique determinant maximizer
+      has $\rho_{aa}=1/n$ for all $a$.
+\end{enumerate}
+\end{theorem}
+\ReaderInteractive{regions}
+
+\input{expectation-regions}
+
+\begin{proof}
+Every diagonal score preserves the block slice of $\Gamma(\rho)$, and the hypotheses of
+Proposition~\ref{prop:block-reduction}(3) hold for all diagonal scores. A component of size
+$3$ therefore contradicts Theorem~\ref{thm:all-state-qutrit}.
+
+Conversely, when every component has size at most $2$, scores constant on each
+component ($A_c=a_c I$) fix every $\sigma_c$ and span the full tangent space of
+the open mass simplex, while the diagonal Pauli score on each edge drives its
+independent qubit curve $\eta_c$ (parametrized by $d=(H(r)\hat{v})_\perp$,
+see Proposition~\ref{prop:qubit-boundary}). Because $0<|d|<H(\infty)$
+keeps the off-diagonal nonzero and each $\eta_c$ is closed in $\mathcal{S}_2$,
+the product manifold is connected, embedded, integral, and relatively closed in
+$\mathcal{S}_n$, hence maximal. Along each edge, $(\rho_{ii}-\rho_{jj})/(\rho_{ii}+\rho_{jj})$
+sweeps the open interval $(-\sqrt{1-|d|^2/H(\infty)^2},+\sqrt{1-|d|^2/H(\infty)^2})$;
+multiplying by the free mass $p_e=\rho_{ii}+\rho_{jj}$ gives~\eqref{eq:matching-region},
+which is open and convex (an open triangle in $n=3$ for a single edge).
+Finally, $\det(\rho)=\bigl(\prod_c p_c^{n_c}\bigr)\prod_{n_c=2}\frac{1}{4}(1-\tanh^2(r_c/2))$
+is uniquely maximized at $p_c=n_c/n$ and minimum $r_c$ (zero diagonal Pauli
+component), giving $\rho_{aa}=1/n$ for all $a$.
+\end{proof}
+\proves{thm:matching-leaves}\uses{thm:all-state-qutrit,thm:global-det-retraction,prop:qubit-boundary,prop:block-reduction}
+
+We now probe connected components of size $n\ge 4$. Two general structural
+results hold in arbitrary dimension.
+
+\begin{lemma}[Open-dense simple spectrum]\label{lem:simple-spectrum}
+\uses{eq:score-field}
+For every $n\ge 2$ and every normalized symmetric Petz monotone metric $g_f$,
+let $P$ be the $(n-1)$-dimensional space of all real diagonal $n\times n$
+scores modulo scalars. Then the simple-spectrum locus is open and dense in any
+local integral manifold $\Lambda$ of $F_P$.
+\end{lemma}
+
+\begin{proof}
+\uses{eq:score-field}
+The simple-spectrum locus is open as the non-vanishing set of the
+characteristic-polynomial discriminant. For density, suppose the discriminant
+vanishes on a nonempty open subset $V\subset \Lambda$. Choose $\sigma_0\in V$ maximizing the number
+$\nu(\sigma)$ of distinct eigenvalues, so $\nu_0=\nu(\sigma_0)\le n-1$. Choosing
+pairwise disjoint open intervals around the $\nu_0$ distinct eigenvalues of
+$\sigma_0$, continuity of eigenvalues produces a nonempty open neighborhood
+$U\subset V$ of $\sigma_0$ on which each interval contains exactly one distinct
+eigenvalue $\lambda_s(\sigma)$ of constant multiplicity $m_s$. Since
+$\nu_0\le n-1$, some eigenvalue $\lambda=\lambda_r(\sigma_0)>0$ has multiplicity
+$d=m_r\ge 2$ with eigenspace $E$ and orthogonal projector $P_E$.
+
+For every $A\in P$, along the flow $\sigma(t)$ of $F_A$ from $\sigma_0$, the
+Riesz spectral projector $P_E(t)$ onto the $r$-th interval satisfies
+$\sigma(t)P_E(t)=\lambda_r(t)P_E(t)$ for small $t$. Differentiating at $t=0$
+and left-multiplying by $P_E$ gives $P_E F_A(\sigma_0)P_E=\lambda_r'(0)P_E$ for
+the same fixed $E$ and every $A\in P$. Since $J_{\sigma_0}A$ restricts on $E$
+to $\lambda f(1)P_E A P_E=\lambda P_E A P_E$ and $\lambda>0$, we obtain
+$P_E A P_E\in\mathbb{R}P_E$ for every $A\in P$. Taking $A=E_{aa}-I/n\in P$
+gives $P_E E_{aa} P_E\in\mathbb{R}P_E$; because
+$\operatorname{rank}(P_E E_{aa} P_E)\le 1<d$, this forces $P_E E_{aa} P_E=0$
+for all $a=1,\ldots,n$. Summing over $a$ yields $P_E=0$, a contradiction.
+\end{proof}
+
+Call $\sigma\in \Lambda$ \emph{regular} if it has simple spectrum and invertible
+squared-modulus matrix $M_{ai}=|U_{ai}|^2$, and let $\Lambda_{\mathrm{reg}}\subset \Lambda$
+denote the open set of regular points.
+
+\begin{lemma}[Open-dense zero-free eigenframes]\label{lem:zero-free-dense}
+\uses{lem:simple-spectrum,lem:k-decreasing}
+Fix $n\ge 2$ and any normalized symmetric Petz monotone metric $g_f$. Let $\Lambda$
+be a connected local integral manifold of $F_P$ through a faithful state $\rho$
+whose coherence graph $\Gamma(\rho)$ is connected. Then $\Gamma(\sigma)$ is
+connected for every $\sigma\in \Lambda$, and the set of points in $\Lambda$ with simple
+spectrum and a zero-free eigenframe ($M_{ai}>0$ for all $a,i$) is open and
+dense in $\Lambda$ (and hence also open and dense in $\Lambda_{\mathrm{reg}}$).
+\end{lemma}
+
+\begin{proof}
+For any nontrivial partition $S_1\sqcup S_2=\{1,\ldots,n\}$, the block-diagonal
+slice $\mathcal{B}(S_1,S_2)$ is closed in $\mathcal{S}_n$ and invariant under
+all $F_A$ ($A\in P$). Since local compositions of flows of a basis of $F_P$ span
+a neighborhood in $\Lambda$ around any point, $\Lambda\cap\mathcal{B}(S_1,S_2)$ is both
+open and closed in $\Lambda$. Connectedness of $\Lambda$ and of $\Gamma(\rho)$ therefore
+implies that $\Gamma(\sigma)$ is connected for every $\sigma\in \Lambda$.
+
+On the open dense simple-spectrum locus of $\Lambda$ (Lemma~\ref{lem:simple-spectrum}),
+ordering the eigenvalues $\lambda_1>\cdots>\lambda_n$ makes the entries
+$M_{ai}=|U_{ai}|^2$ globally well-defined and smooth, so $\{M_{ai}>0\text{ for all }a,i\}$
+is open by continuity. To prove density, let $N\subset \Lambda$ be any nonempty open
+subset on which $\sigma$ has simple spectrum. Shrinking $N$ sequentially over
+the $n^2$ pairs $(a,i)$ (replacing the current open set by its nonempty open
+subset $\{M_{ai}>0\}$ whenever $M_{ai}$ does not vanish identically) yields a
+nonempty open subset $N'\subset N$ on which every $M_{ai}$ is either
+identically zero or nowhere zero. Fix any column $i\in\{1,\ldots,n\}$ and
+partition $\{1,\ldots,n\}=Z_i\sqcup S_i$, where
+$Z_i=\{a:M_{ai}\equiv 0\text{ on }N'\}$ and
+$S_i=\{b:M_{bi}>0\text{ on }N'\}$. Since $\sum_a M_{ai}=1$, the set $S_i$ is
+nonempty.
+
+On $N'$, the rank-one spectral projector $P_i(\sigma)=u_i u_i^*$ is smooth.
+For every $a\in Z_i$, positive semidefiniteness of $P_i$ and
+$(P_i)_{aa}=M_{ai}\equiv 0$ imply $e_a^* P_i\equiv 0$ on $N'$. For any
+$b\in S_i$, set $A_b=E_{bb}-\frac{1}{n}I\in P$. Differentiating
+$e_a^* P_i e_b\equiv 0$ along the tangent vector field $F_{A_b}$ using
+$(P_i)'=[U\Omega^{A_b}U^*,P_i]$ and
+$\Omega^{A_b}_{ji}=-k(s_j-s_i)\overline{U_{bj}}U_{bi}$ ($j\neq i$)
+from~\eqref{eq:frame-velocity} gives
+\[
+ 0
+ = e_a^*(U\Omega^{A_b}U^*)P_i e_b
+ = \Bigl(\sum_{j\neq i} U_{aj}\Omega^{A_b}_{ji}\Bigr)\overline{U_{bi}}
+ = -M_{bi}\,W^{(i)}_{ab},
+\]
+where $W^{(i)}=\sum_{j\neq i} k(s_j-s_i)\,u_j u_j^*$ is Hermitian. Since
+$M_{bi}>0$ on $N'$, we obtain $W^{(i)}_{ab}=0$ for all $a\in Z_i$ and
+$b\in S_i$, so $W^{(i)}$ is block-diagonal on $Z_i\sqcup S_i$ throughout $N'$.
+
+Pick any $\sigma'\in N'$. By Lemma~\ref{lem:k-decreasing} and oddness
+$k(-r)=-k(r)$, the kernel $k:\mathbb{R}\setminus\{0\}\to\mathbb{R}\setminus\{0\}$
+is strictly injective. Since $\sigma'$ has simple spectrum, the $n$ eigenvalues
+$\{0\}\cup\{k(s_j-s_i):j\neq i\}$ of $W^{(i)}(\sigma')$ are pairwise distinct.
+Simple spectrum together with block-diagonality of $W^{(i)}(\sigma')$ on
+$Z_i\sqcup S_i$ forces every eigenvector $u_j$ ($j=1,\ldots,n$) to be supported
+inside $Z_i$ or inside $S_i$, making $\sigma'=\sum_j \lambda_j u_j u_j^*$
+block-diagonal on $Z_i\sqcup S_i$. Connectedness of $\Gamma(\sigma')$ and
+$S_i\neq\emptyset$ force $Z_i=\emptyset$. As $i$ was arbitrary, $M_{ai}>0$ for
+all $a,i$ on $N'$, proving density.
+\end{proof}
+\proves{lem:zero-free-dense}\uses{lem:simple-spectrum,lem:k-decreasing,eq:score-field,eq:k-h-def,lem:log-velocity}
+
+\begin{theorem}[Higher-dimensional regular obstruction]\label{thm:higher-n-regular}
+\ReaderPlate{6}
+\uses{lem:zero-free-dense,lem:two-gap-bracket,eq:power-family}
+Fix $n\ge 3$ and assume $f$ is outside $\{f_q:0\le q\le 1\}$. Let $\Lambda$ be a
+connected local integral manifold of $F_P$ through a faithful state $\rho$
+whose coherence graph $\Gamma(\rho)$ is connected. Then $\Lambda$ cannot contain any
+regular point.
+\end{theorem}
+
+\begin{proof}
+Suppose for contradiction that $\Lambda_{\mathrm{reg}}$ is nonempty. By
+Lemma~\ref{lem:zero-free-dense}, $\Gamma(\sigma)$ is connected for every
+$\sigma\in \Lambda$, and we may pick a regular point $\sigma\in \Lambda_{\mathrm{reg}}$
+whose eigenframe $U$ is zero-free ($M_{ai}>0$ for all $a,i$). Shrink to a
+connected open neighborhood $N\subset \Lambda_{\mathrm{reg}}$ of $\sigma$ on which
+$M_{ai}>0$ for all $a,i$. Because $M$ is doubly stochastic and invertible on
+$N$, the $n-1$ eigenvalue gaps give a local diffeomorphism from $N$ onto a
+connected open set $W\subset\mathbb{R}^{n-1}$. As in
+Proposition~\ref{prop:regular-qutrit}, $\beta(A,B;L)=0$ on $N$ for all $A,B\in P$. For $p\neq q$ and $l\notin\{p,q\}$, put
+$c^{(pq)}_l=\gamma(s_p-s_l,s_l-s_q)-\chi(s_p-s_q)$, which, as a function of the
+log gaps, is globally real analytic
+on $\mathbb{R}^{n-1}$ by Lemma~\ref{lem:two-gap-bracket}. With $x=s_p-s_q$ and
+$y_l=s_l-s_q$, both $c^{(pq)}_l$ and $c^{(pq)}_l-c^{(pq)}_m$ ($l\neq m$) have
+$y_l$-derivative $-\frac12b(x)h'(x)\not\equiv 0$ at $y_l=0$
+by~\eqref{eq:gamma-expansion}, so none vanishes identically
+on $W$. Hence we may choose $\sigma'\in N$ where for every $p\neq q$, the $n-2$
+real numbers $c^{(pq)}_l$ ($l\neq p,q$) are nonzero and pairwise distinct
+(vacuously distinct for $n=3$).
+
+At $\sigma'$, set $X^{(pq)}=\sum_{l\neq p,q} c^{(pq)}_l u_l u_l^*$ (Hermitian).
+Expanding $A=\operatorname{diag}(a)$ and
+$B=\operatorname{diag}(b)$ in $\beta_{pq}=0$ by~\eqref{eq:commuting-bracket} gives
+$a^TK^{(pq)}b=0$ for all
+traceless $a,b\in\mathbb{R}^n$, where
+\[
+ K^{(pq)}_{rs}
+ = \overline{U_{rp}}U_{sq}X^{(pq)}_{rs}
+ - \overline{U_{sp}}U_{rq}\overline{X^{(pq)}_{rs}}.
+\]
+Because $X^{(pq)}u_q=0$ and $u_p^* X^{(pq)}=0$, the complex skew-symmetric
+matrix $K^{(pq)}$ has all row and column sums zero; evaluating on
+$e_r-\frac{1}{n}\mathbf{1}$ and $e_s-\frac{1}{n}\mathbf{1}$ gives
+$K^{(pq)}_{rs}=0$ for all $r,s$. Taking moduli yields
+$|U_{rp}||U_{sq}||X^{(pq)}_{rs}|=|U_{sp}||U_{rq}||X^{(pq)}_{rs}|$.
+
+Fix any distinct columns $i,j$. Because $M_{ai},M_{aj}>0$ at $\sigma'$,
+partition $\{1,\ldots,n\}$ into equivalence classes $B_1,\ldots,B_\nu$ by the
+positive ratio $M_{ai}/M_{aj}\in(0,\infty)$. Cross-class entries of $X^{(ij)}$
+vanish, so $X^{(ij)}$ is block-diagonal on $B_1\sqcup\cdots\sqcup B_\nu$.
+Because its $n-2\ge 1$ nonzero eigenvalues $c^{(ij)}_l$ are simple, each
+eigenvector $u_l$ ($l\neq i,j$) is supported inside a single block $B_r$. If
+$\nu=1$, then columns $i$ and $j$ of $M$ are proportional and (summing to $1$)
+equal, contradicting $\det M\neq 0$. If $\nu\ge 2$, then every block $B_r$ is a
+proper subset of $\{1,\ldots,n\}$, so any eigenvector $u_l$ ($l\neq i,j$)
+vanishes on $\{1,\ldots,n\}\setminus B_r$, contradicting that $U$ is zero-free.
+\end{proof}
+\proves{thm:higher-n-regular}\uses{lem:zero-free-dense,lem:two-gap-bracket,eq:power-family,cor:bracket-cases,prop:regular-qutrit,lem:addition-law,lem:log-velocity}
+
+For a large class of metrics every leaf does contain a regular point. The
+reason is dynamical: following one expectation gradient forever aligns the
+eigenframe with the score basis, unless $k$ decays fast enough to stop the
+rotation first.
+
+\begin{lemma}[Alignment at infinity]\label{lem:alignment}
+\uses{lem:log-velocity,lem:k-decreasing,eq:H-radial}\ReaderCites{Brockett91}
+Suppose
+\begin{equation}\label{eq:divergent-integral}
+ \int_0^1\frac{f(t)}{t}\,dt=\infty,
+\end{equation}
+equivalently $H(\infty)=\infty$ in~\eqref{eq:H-radial}. Let $A\in\mathrm{Herm}_0(n)$.
+Along the flow of $F_A$ from any faithful state there are times $t_j\to\infty$ and
+eigenframes $U_j$ of the state at time $t_j$, with log eigenvalues $s_1\ge\cdots\ge s_n$,
+such that $U_j$ converges and $U_j^*AU_j\to\operatorname{diag}(a)$ for some
+$a\in\mathbb{R}^n$. Moreover $a_1\ge\cdots\ge a_n$, and $(s_i-s_l)/t_j\to a_i-a_l$.
+\end{lemma}
+
+\begin{proof}
+\uses{lem:log-velocity,lem:k-decreasing,prop:block-reduction}
+By Proposition~\ref{prop:block-reduction}(2), $\|L\|_F$ grows at most at rate
+$\|A\|_F$, so the flow exists for all time. It is
+real analytic in $t$, so the eigenvalues of $L$ have analytic branches, and two branches
+either coincide for all $t$ or meet at isolated times. When branches coincide, $A$
+compresses to a scalar on the corresponding eigenspace, because the eigenvalues of this
+compression are the derivatives of the branches. So we may choose the frame inside the eigenspace so
+that $\Omega^A=0$ there, and $A_{il}=0$ for $i\ne l$ in the block. Differentiating $U^*AU$ gives
+\begin{equation}\label{eq:log-eigenvalue-acceleration}
+ s_i''=2\sum_{l\ne i}k(s_i-s_l)|A_{il}|^2,
+\end{equation}
+where here and below the terms inside a block, for which $A_{il}=0$, are omitted.
+
+Let $\psi_m(t)$ be the sum of the $m$ largest $s_i(t)$. Between crossings, with
+eigenvalues in decreasing order, oddness of $k$ cancels the pairs inside the top $m$ and
+leaves
+\[
+ \psi_m''=2\sum_{i\le m<l}k(s_i-s_l)|A_{il}|^2\ge 0 .
+\]
+As a maximum of sums of analytic branches, $\psi_m$ can only increase its slope
+at a crossing. It is therefore convex, with $|\psi_m'|\le m\|A\|_F$. Its slopes converge,
+and summing over $m=1,\ldots,n-1$ yields
+\begin{equation}\label{eq:finite-rotation}
+ \int_0^\infty\sum_{i<l}k(s_i-s_l)\,|A_{il}|^2\,dt<\infty .
+\end{equation}
+Every gap is at most $R+2\|A\|_Ft$ for some constant $R>0$. Since $k$ is decreasing on
+$(0,\infty)$, each kernel value in~\eqref{eq:finite-rotation} is at least
+$k(R+2\|A\|_Ft)$. Writing the integration variable of~\eqref{eq:divergent-integral} as
+$e^{-r}$ shows that it is equivalent to $\int_1^\infty k(r)\,dr=\infty$. Hence
+$\sum_{i<l}|A_{il}|^2$ is not bounded away from zero, and by compactness of the unitary
+group we find $t_j$ and $U_j$ as claimed, away from crossings. Finally
+$\psi_m'(t_j)\to a_1+\cdots+a_m$, so $\psi_m(t)/t$ has the same limit. Taking differences
+in $m$, the $m$-th largest $s_i$ divided by $t$ tends to $a_m$.
+\end{proof}
+
+Equation~\eqref{eq:log-eigenvalue-acceleration} is the analogue for monotone metrics of the
+monotonicity behind Brockett's diagonalizing flows~\cite{Brockett91}.
+
+\begin{theorem}[Matching converse for divergent boundary integral]\label{thm:matching-converse}
+\uses{thm:higher-n-regular,thm:matching-leaves,eq:divergent-integral,eq:power-family}
+Let $n\ge 3$, let $f$ lie outside $\{f_q:0\le q\le 1\}$, and
+suppose~\eqref{eq:divergent-integral}, which holds in particular when $f(0^+)>0$. Then
+$F_P$ admits a local integral manifold through a faithful state $\rho$ if and only if
+every connected component of $\Gamma(\rho)$ has at most two vertices.
+\end{theorem}
+
+\begin{proof}
+Theorem~\ref{thm:matching-leaves} gives existence. For the converse,
+Proposition~\ref{prop:block-reduction}(3) reduces a component with at least three vertices
+to the case where $\Gamma(\rho)$ is connected. Suppose a leaf exists in this case, and let
+$\Lambda$ be the maximal one. It is relatively closed in $\mathcal{S}_n$ by
+Theorem~\ref{thm:global-det-retraction}, so it contains the full flow line of $F_A$ through
+each of its points. Let $A\in P$ be traceless with distinct diagonal entries, and let
+$a_1>\cdots>a_n$ be these entries in decreasing order. The limit frame
+of Lemma~\ref{lem:alignment} diagonalizes $A$, so it is a permutation matrix up to phases,
+and $M$ converges to a permutation matrix along $t_j$. For large $j$ the state at time
+$t_j$ has $\det M\ne0$, and simple spectrum because $(s_i-s_l)/t_j\to a_i-a_l\ne0$. It is a regular point of $\Lambda$,
+contradicting Theorem~\ref{thm:higher-n-regular}.
+\end{proof}
+\proves{thm:matching-converse}\uses{thm:higher-n-regular,thm:matching-leaves,thm:global-det-retraction,lem:alignment,prop:block-reduction}
+
+For example, the average of the SLD function $f_1$ and the harmonic mean
+$2t/(1+t)$ is operator monotone with $f(0^+)=\frac14$. It is outside the power family, whose only
+member with that value is $f_{1/2}=(1+\sqrt t)^2/4$, so
+Theorem~\ref{thm:matching-converse} applies to it in every dimension. The
+harmonic mean itself has a convergent integral. There the eigenframe can freeze
+before it aligns with the score basis, and the argument gives no regular point.
+
+\section{Noncommuting scores and Lie triple systems}\label{sec:noncommuting}
+\ReaderFocus{thm:lie-triple}
+For noncommuting scores the algebra of $P$ decides most of the question. A Lie triple
+system always generates one family shared by all Petz metrics. When $f(0^+)>0$, no other
+score space generates a family anywhere.
+
+\begin{corollary}[Universal metric-independent exponential families]\label{cor:universal-leaves}
+\uses{lem:log-velocity}
+Let $P\subset\mathrm{Herm}_0(n)$ be a Lie triple system ($[[P,P],P]\subseteq P$)
+and let $\omega\in\mathcal{S}_n$ commute with $P$, for example $\omega=I/n$. Then for
+\emph{every} normalized symmetric Petz metric $g_f$, the maximal integral leaf of
+$F_P$ through $\omega$ is
+\begin{equation}\label{eq:universal-leaf}
+ \left\{\frac{\omega\,e^A}{\operatorname{Tr}(\omega\,e^A)} : A\in P\right\}.
+\end{equation}
+At $\omega=I/n$ it is $\{e^A/\operatorname{Tr}(e^A):A\in P\}$.
+\end{corollary}
+
+\begin{proof}
+\uses{lem:log-velocity,thm:global-det-retraction}
+Let $L_\omega$ be the log coordinate of $\omega$ and let $L=L_\omega+A$ with $A\in P$.
+Since $L_\omega$ commutes with $P$ and hence with $[P,P]$, on $P$ we have
+$\operatorname{ad}_L^2=\operatorname{ad}_A^2$, which preserves $P$. The function $g$ is
+even, so $g(\operatorname{ad}_L)=p(\operatorname{ad}_L^2)$ for a real polynomial $p$
+interpolating it on the finite spectrum of $\operatorname{ad}_L$. On $P$ this equals
+$p(\operatorname{ad}_A^2)$, so $g(\operatorname{ad}_L)$ maps $P$ into $P$, and it is
+injective. By~\eqref{eq:log-velocity}, $F_P$ is therefore the tangent space of the affine
+slice $L_\omega+P$. This slice is connected, embedded and closed, so its
+image~\eqref{eq:universal-leaf} is the maximal leaf.
+\end{proof}
+
+For metrics with $f(0^+)>0$ these are the only score spaces that integrate
+anywhere. By Lemma~\ref{lem:alignment}, along a sequence of times the eigenframe aligns
+with that of a chosen score, and in this limit the bracket score reduces to an algebraic
+condition on $P$.
+
+\begin{theorem}[Lie triple classification of integrable score spaces]\label{thm:lie-triple}
+\ReaderPlate{7}
+\uses{cor:universal-leaves}
+Let $f$ be a normalized symmetric operator monotone function with $f(0^+)>0$, and
+let $P\subset\mathrm{Herm}_0(n)$ be any real subspace. The following are
+equivalent:
+\begin{enumerate}
+\item $F_P$ admits a local integral manifold through some faithful state;
+\item $F_P$ admits a local integral manifold through $I/n$;
+\item $P$ is a Lie triple system.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{cor:universal-leaves,thm:global-det-retraction,lem:two-gap-bracket,lem:alignment}
+Corollary~\ref{cor:universal-leaves} gives $(3)\Rightarrow(2)$, and
+$(2)\Rightarrow(1)$ is immediate. Assume $(1)$, let $N$ be the maximal leaf, and
+fix $A,B\in P$. We show that
+\begin{equation}\label{eq:abs-ad}
+ |\operatorname{ad}_A|\,B\in P ,
+\end{equation}
+where $|\operatorname{ad}_A|$ multiplies the $(i,l)$ entry by $|a_i-a_l|$ in an
+eigenbasis of $A$ with eigenvalues $a_i$.
+
+Start at any point of $N$ and follow $F_A$, which stays in $N$ by
+Theorem~\ref{thm:global-det-retraction}. Since $f(0^+)>0$, the integral
+in~\eqref{eq:divergent-integral} diverges. Take $t_j$, $U_j$ and $a$ from
+Lemma~\ref{lem:alignment}. At time $t_j$ the bracket score $\beta=\beta(A,B;L)$ lies in
+$P$, and in the frame $U_j$ it is given by~\eqref{eq:bracket-score}.
+
+\emph{The kernel at infinity.} Put $\tau=e^{-r}$. Then $b(r)=(1-\tau)/f(\tau)$, and
+$b'(r)=\tau/f(\tau)+\tau(1-\tau)f'(\tau)/f(\tau)^2$. Concavity of $f$ gives
+$0\le\tau f'(\tau)\le f(\tau)-f(0^+)$, so as $r\to\infty$
+\[
+ b(r)\to\frac1{f(0^+)},\qquad b'(r)\to0,\qquad \chi(r)=\frac{1-b'(r)}{b(r)}\to f(0^+).
+\]
+Thus $b$ and $b'$ are bounded, and $\gamma$ is bounded on $\mathbb{R}^2$: it is
+continuous near the origin, it is bounded where $|x|$ and $|y|$ are both bounded below, and
+for small $x$ with $|y|$ bounded below
+\[
+ \gamma(x,y)=\frac1{b(y)}\Bigl(1-\frac{b(x+y)-b(y)}{b(x)}\Bigr)
+\]
+is bounded because $b'$ is. The case $y\to0$ is symmetric.
+
+\emph{The limit.} In~\eqref{eq:bracket-score} all terms containing an off-diagonal entry of
+$A$ tend to zero. The two terms in which $A$ is diagonal remain and give
+\[
+ \beta_{il}=\chi(s_i-s_l)\,(a_i-a_l)\,B_{il}+o(1).
+\]
+If $a_i=a_l$ the limit is $0$. If $a_i\ne a_l$, then $s_i-s_l\to\pm\infty$ with the sign of
+$a_i-a_l$, and $\beta_{il}\to f(0^+)|a_i-a_l|B_{il}$. As $P$ is closed, \eqref{eq:abs-ad}
+follows.
+
+\emph{Algebra.} Applying~\eqref{eq:abs-ad} twice gives
+$\operatorname{ad}_A^2B\in P$ for all $A,B\in P$. For a third score $Z\in P$ put
+$X=[A,[Z,B]]$ and $X'=[Z,[A,B]]$. Polarization in $A$ gives $X+X'\in P$. With $B$
+and $Z$ exchanged it gives $[A,[B,Z]]+[B,[A,Z]]=X'-2X\in P$, by the Jacobi
+identity. Hence $3X\in P$, which is $(3)$.
+\end{proof}
+
+Some hypothesis on $f$ is needed: every $P$ integrates for BKM, where
+$f_0(0^+)=0$. For $n\ge3$ the span of $E_{11}$ and $E_{12}+E_{21}$ modulo scalars is
+not a Lie triple system. It therefore admits no leaf at any state for any metric
+with $f(0^+)>0$. The same holds for the span of two generic observables, because
+$\operatorname{ad}_A^2B\in\operatorname{span}\{A,B\}$ is a closed algebraic
+condition on independent pairs $(A,B)$ and fails for $A=E_{12}+E_{21}$, $B=E_{11}$
+modulo scalars. For the power metrics $0<q\le1$, condition~$(3)$ is the first half
+of the criterion in Theorem~\ref{thm:power-classification}.
+Theorem~\ref{thm:lie-triple} shows that it is necessary for every metric with
+$f(0^+)>0$.
+
+\begin{lemma}[Power lift]\label{lem:power-lift}
+\uses{eq:power-family,lem:log-velocity}
+Let $0<q\le1$ and let $\mathcal{P}_n$ be the cone of positive definite $n\times n$
+Hermitian matrices. Under $\rho\mapsto[S]=[\rho^q]\in\mathbb{P}(\mathcal{P}_n)$ the field
+$F_A$ of the metric $f_q$ becomes $\frac q2\xi_A$. Here $\xi_X(S)=XS+SX^*$ is the
+fundamental field of the congruence action $g\cdot[S]=[gSg^*]$ of $GL(n,\mathbb{C})$,
+with $[\xi_X,\xi_Y]=-\xi_{[X,Y]}$. The flow of $F_A$ is
+$[S]\mapsto[e^{qtA/2}Se^{qtA/2}]$.
+\end{lemma}
+
+\begin{proof}
+\uses{lem:log-velocity}
+In an eigenbasis of $S$ with eigenvalues $e^{qs_i}$, passing from $S$ to $\frac1q\log S$
+multiplies the $(i,j)$ entry of $\frac q2(AS+SA)$ by
+$(s_i-s_j)/(e^{qs_i}-e^{qs_j})$. The result is
+$\frac q2(s_i-s_j)\coth\frac{q(s_i-s_j)}2A_{ij}=g(s_i-s_j)A_{ij}$, in agreement with
+Lemma~\ref{lem:log-velocity}.
+\end{proof}
+
+For the power family we can say exactly which pairs $(\rho,P)$ integrate. For $P\subset\mathrm{Herm}_0(n)$,
+set $K=\mathrm{span}_{\mathbb{R}}[P,P]\subset\mathfrak{su}(n)$. The group-action
+and SLD every-state ingredients below build on~\cite{CDN21,CDN22,NF26} and
+classical reductive Lie-triple-system geometry.
+
+\begin{theorem}[Power-metric leaf classification]\label{thm:power-classification}
+\uses{eq:power-family,eq:power-bracket,thm:global-det-retraction}\ReaderCites{CDN22,NF26}
+Fix $0<q\le 1$, a real score subspace $P\subset\mathrm{Herm}_0(n)$ of arbitrary
+dimension $d\ge 1$, and $\rho\in\mathcal{S}_n$, and set $S=\rho^q>0$.
+\begin{enumerate}
+\item $F_P$ admits a local (equivalently global) integral manifold through
+      $\rho$ if and only if
+      \begin{equation}\label{eq:power-criterion}
+       [K,P]\subseteq P
+       \qquad\text{and}\qquad
+       H_D\in P\quad\text{for all }D\in K,
+      \end{equation}
+      where $H_D\in\mathrm{Herm}_0(n)$ is the unique solution of the Sylvester
+      equation $H_D S+S H_D=[D,S]$.
+\item The set of determinant-maximizing centers $\omega\in\mathcal{B}=u^{-1}(0)$ of
+      maximal $F_P$-leaves is empty if $[K,P]\not\subseteq P$. If
+      $[K,P]\subseteq P$ it equals the $q$-independent relatively open convex spectrahedron
+      \begin{equation}\label{eq:power-centers}
+       \mathcal{C}_{\mathrm{ctr}}(P)
+       = \{\omega\in\mathcal{S}_n : [K,\omega]=0,\ u(\omega)=0\}.
+      \end{equation}
+\item Assume $[K,P]\subseteq P$, and let $c_q$ be the retraction of
+      Theorem~\ref{thm:global-det-retraction} for $f_q$. For every $\omega\in\mathcal{C}_{\mathrm{ctr}}(P)$ and every $q\in(0,1]$, the
+      maximal integral leaf $\Lambda_q=c_q^{-1}(\omega)$ is globally diffeomorphic to $P$
+      via
+      \begin{equation}\label{eq:power-exp-map}
+       A \longmapsto \rho_A
+       = \frac{(e^{qA/2} \omega^q e^{qA/2})^{1/q}}
+              {\operatorname{Tr}\bigl((e^{qA/2} \omega^q e^{qA/2})^{1/q}\bigr)}.
+      \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{eq:power-criterion,eq:power-centers,eq:power-exp-map,thm:global-det-retraction,lem:power-lift}
+By Lemma~\ref{lem:power-lift} the lift $\rho\mapsto[S]=[\rho^q]$ sends $F_A$ to
+$\Xi_A=\frac q2\xi_A$. Hence $[\Xi_A,\Xi_B](S)=-\frac{q^2}{4}[[A,B],S]$ and
+$[[\Xi_A,\Xi_B],\Xi_C]=\frac{q^2}{4}\Xi_{[[A,B],C]}$. Write $\{X,Y\}=XY+YX$. For any $S>0$ and
+$H\in\mathrm{Herm}_0(n)$, $\{H,S\}=\alpha S$ forces
+$n\alpha=\operatorname{Tr}(S^{-1}\{H,S\})=2\operatorname{Tr}(H)=0$, so $H=0$;
+likewise $[D,S]=\{H,S\}+\alpha S$ forces $\alpha=0$ and $H=H_D$ (automatically
+traceless since $\operatorname{Tr}(S^{-1}[D,S])=0$).
+
+If $F_P$ integrates through $\rho$, tangency of $[[\Xi_A,\Xi_B],\Xi_C]$ and
+injectivity of $\Xi_\cdot([S])$ on $\mathrm{Herm}_0(n)$ force $[[A,B],C]\in P$,
+hence $[K,P]\subseteq P$, while tangency of $[\Xi_A,\Xi_B]$ forces $H_D\in P$ for
+all $D\in K$. Conversely, when~\eqref{eq:power-criterion} holds, the Jacobi
+identity gives $[K,K]\subseteq K$, so $\mathfrak{g}=P\oplus K\subset\mathfrak{sl}(n,\mathbb{C})$
+is a real Lie subalgebra. Let
+$G=\langle\exp(\mathfrak{g})\rangle$. For $X=H+D\in P\oplus K$,
+$\xi_X(S)\in\mathbb{R}S\iff\{H+H_D,S\}\in\mathbb{R}S\iff H=-H_D$, so
+$\mathfrak{g}_{[S]}=\{D-H_D:D\in K\}$ has dimension $\dim K$. The orbit
+$\mathcal{O}=G\cdot[S]$ therefore has dimension $\dim P$, and at every $[S']\in \mathcal{O}$ the
+$\dim P$-dimensional subspace $\Xi_P([S'])\subseteq T_{[S']}\mathcal{O}$ equals
+$T_{[S']}\mathcal{O}$, making $\mathcal{O}$ an integral manifold of $\Xi_P$ through $[S]$.
+
+For~\eqref{eq:power-centers}, let $\Lambda_q$ be a maximal leaf for $f_q$, $\omega$ its
+center and $B=\omega^q$. Since $\omega\in \Lambda_q$, $G\cdot[B]\subseteq \Lambda_q$, so for every $D\in K$ and
+$t\in\mathbb{R}$ the unitary conjugation $e^{tD}\omega e^{-tD}$ lies in $\Lambda_q$ and has
+the same determinant as $\omega$. Uniqueness of the determinant maximizer on $\Lambda_q$
+(Theorem~\ref{thm:global-det-retraction}) forces $e^{tD}\omega e^{-tD}=\omega$, hence
+$[K,\omega]=0$. Conversely, $[K,\omega]=0$ implies $[K,\omega^q]=0$ and $H_D=0\in P$ at $S=\omega^q$ for
+every $q\in(0,1]$. 
+
+For (3), put $B=\omega^q$. The curve $t\mapsto\rho_{tA}$ is the flow line of $F_A$ through $\omega$ by
+Lemma~\ref{lem:power-lift}, so~\eqref{eq:power-exp-map} maps $P$ into $\Lambda_q$. For
+positive definite $T$ the equation $XBX=T$ has the unique positive solution
+$X=B^{-1/2}(B^{1/2}TB^{1/2})^{1/2}B^{-1/2}$, which depends smoothly on $T$. With
+$T$ on the ray $[\rho_A^q]$ we get $X=e^{qA/2}$ up to a positive factor, and
+$\operatorname{Tr}A=0$ fixes that factor. So $A$ is recovered from $\rho_A$ by a smooth map,
+and~\eqref{eq:power-exp-map} is an injective immersion and a homeomorphism onto its image.
+As $\dim P=\dim\Lambda_q$, the image is open in $\Lambda_q$. It is also closed: if
+$\|A_m\|\to\infty$ in $P$, then $\operatorname{Tr}A_m=0$ drives
+$\lambda_{\min}/\lambda_{\max}$ of $\rho_{A_m}$ to $0$. Since $\Lambda_q$ is connected,
+the image is all of $\Lambda_q$.
+\end{proof}
+
+\begin{remark}[Real-symmetric scores]\label{rem:real-slice}
+\uses{thm:power-classification}\ReaderCites{NF26}
+Let $0<q\le1$. For $n\ge 3$ and $P$ the
+traceless real symmetric matrices, $[P,P]=\mathfrak{so}(n)$ (via
+$[E_{ii}-E_{jj},E_{ij}+E_{ji}]=2(E_{ij}-E_{ji})$) and $P$ is triple
+closed. Passing to $S=\rho^q=Q+\mathrm{i}R$ ($Q>0$ real symmetric, $R$
+real skew), the criterion~\eqref{eq:power-criterion} gives, for every
+$D\in\mathfrak{so}(n)$, a traceless real symmetric $H=H_D$ with
+$[D,S]=\{H,S\}$.
+Setting $U=D-H$ gives $UQ+QU^T=0$ and $UR+RU^T=0$. The Lyapunov operator
+$H\mapsto\{H,Q\}$ is invertible on real symmetric matrices, so
+$D\mapsto W=Q^{-1/2}UQ^{1/2}$ is a linear isomorphism onto
+$\mathfrak{so}(n)$, and $[W,Q^{-1/2}RQ^{-1/2}]=0$ for all
+$W\in\mathfrak{so}(n)$ forces $R=0$ (for $n\ge 3$, commuting with
+$(E_{ij}-E_{ji})^2=-(E_{ii}+E_{jj})$ forces diagonality and skew
+symmetry forces zero). Thus $\rho$ is real, extending~\cite[Propositions~8.11--8.12]{NF26}
+to all $0<q\le 1$, whereas every state passes at $q=0$.
+\end{remark}
+
+\section{Further results}\label{sec:further}
+The results of this section refine the classification. None is used in the proofs of the
+theorems above.
+
+\subsection{Detection lengths for qutrits}\label{sec:detection}
+At which order of iterated brackets does non-integrability first appear? Let $n=3$, let
+$P$ be the diagonal scores, and set
+\begin{equation}\label{eq:C-kernel}
+ C(x,y)=k(x)k(y)-k(x+y)\bigl(k(x)+k(y)\bigr)=-k(x+y)\,\gamma(x,y).
+\end{equation}
+In an eigenframe, $[F_A,F_B](\rho)=[T,\operatorname{diag}(\lambda)]$ with
+$T_{ij}=-k(s_i-s_j)\beta_{ij}$, that is
+\begin{equation}\label{eq:T-ij}
+ T_{ij}=\sum_{l=1}^nC(s_i-s_l,s_l-s_j)(A_{il}B_{lj}-B_{il}A_{lj}),
+ \qquad C(0,r)=C(r,0)=-h(r).
+\end{equation}
+We call a state with connected coherence graph \emph{non-block}.
 
 \begin{theorem}[Exact detection length on regular irreducible frames]\label{thm:exact-length}
-\uses{thm:all-state-qutrit,lem:two-gap-bracket,lem:k-decreasing}
+\uses{thm:all-state-qutrit,prop:regular-qutrit,lem:two-gap-bracket,lem:k-decreasing,lem:addition-law,eq:power-family,eq:C-kernel}
 Let $f$ be outside $\{f_q:0\le q\le 1\}$ (so $h$ is nonconstant) and let
 $\rho\in\mathcal{S}_3$ be a regular non-block state with eigenframe $U$ and
 positive log gaps $x=s_1-s_2$, $y=s_2-s_3$, $z=x+y$. At most one entry of $U$
@@ -758,15 +1426,16 @@ vanishes. Set $a=-C(x,y)$ at $\rho$. For each of the three unordered column
 pairs (counted separately even if $x=y$), let $\delta=1$ if the remaining
 column has a zero entry (the \emph{hidden} pair) and $\delta=0$ otherwise
 (the \emph{visible} pairs). Then the shortest Lie bracket of $F_{E_{11}},F_{E_{22}}$
-that is transverse to $F_P(\rho)$ has exact length
+that is transverse to $F_P(\rho)$ has length
 \begin{equation}\label{eq:exact-length}
- L(\rho,f) = 2 + \min\bigl\{\operatorname{ord}_t(h-a) + \delta : \text{all three pairs}\bigr\},
+ \operatorname{len}(\rho,f) = 2 + \min\bigl\{\operatorname{ord}_t(h-a) + \delta : \text{all three pairs}\bigr\},
 \end{equation}
-where order $0$ means $h(t)\neq a$.
+where $t\in\{x,y,z\}$ is the gap between the two columns of the pair, and order $0$ means
+$h(t)\neq a$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:all-state-qutrit,lem:two-gap-bracket,lem:k-decreasing}
+\uses{thm:all-state-qutrit,prop:regular-qutrit,lem:two-gap-bracket,lem:k-decreasing,lem:addition-law,lem:log-velocity,eq:C-kernel,eq:T-ij}
 If two entries of $U$ vanished in the same row or column, $\rho$ would lie in
 a block slice; if two zeros lay in distinct rows and columns, orthogonality of
 those two columns would force a third zero. Thus at most one entry of $U$
@@ -774,20 +1443,26 @@ vanishes.
 
 Put $S=C(x,y)$. By oddness of $k$, $S=C(z,-y)=C(-x,z)$, so the three
 off-diagonal entries of $T$ in~\eqref{eq:T-ij} equal the respective
-intermediate minors times $S+h(x)$, $S+h(y)$, and $S+h(z)$. Writing
-$A=k(x)$, $B=k(y)$, $D=k(z)$, direct differentiation gives
+intermediate minors times $S+h(x)$, $S+h(y)$, and $S+h(z)$. Direct
+differentiation gives
 \begin{equation}\label{eq:S-diff}
- \partial_x(S+a) = -(A+D)(S+a) + (B-D)(h(x)-a) - (A+B)(h(z)-a),
+ \begin{aligned}
+ \partial_x(S+a) ={}& -(k(x)+k(z))(S+a)\\ &+ (k(y)-k(z))(h(x)-a) - (k(x)+k(y))(h(z)-a),
+ \end{aligned}
 \end{equation}
-and symmetrically for $\partial_y(S+a)$ with $x,y$ and $A,B$ interchanged.
+and symmetrically for $\partial_y(S+a)$ with $x$ and $y$ interchanged.
+This has the following consequence. By the choice of $a$, $S+a$ vanishes at $\rho$. If each $h(t)-a$ vanishes to
+order at least $\mu$, then $S+a$ vanishes to order at least $\mu+1$. Otherwise its order would
+be some $o\le\mu$, some first derivative would have order $o-1$, and the right side has order
+at least $\min(o,\mu)=o$.
 
 \emph{Case 1: $U$ has no zero entries ($\delta=0$ for all pairs).}
 All three intermediate minors are nonzero by the linear-independence argument
-of Theorem~\ref{thm:all-state-qutrit}. Let $m=\min_{t\in\{x,y,z\}}\operatorname{ord}_t(h-a)$.
+of Proposition~\ref{prop:regular-qutrit}. Let $m=\min_{t\in\{x,y,z\}}\operatorname{ord}_t(h-a)$.
 If $m=0$, some pair has $h(t)\neq a=-S(\rho)$, so $[F_{E_{11}},F_{E_{22}}](\rho)$
 is nonzero and off-diagonal, hence transverse to $F_P(\rho)$ by invertibility
-of $M$. If $m\ge 1$, then $S(\rho)+a=0$ and~\eqref{eq:S-diff} forces
-$\operatorname{ord}(S+a)\ge m+1$ by induction on degree. Thus a pair realizing
+of $M$. If $m\ge 1$, then
+$\operatorname{ord}(S+a)\ge m+1$ by the consequence of~\eqref{eq:S-diff}. Thus a pair realizing
 $m$ has a nonzero degree-$m$ leading term purely from $h(t)-a$, while all
 lower jets of $[F_{E_{11}},F_{E_{22}}]$ vanish at $\rho$. By invertibility of
 $M$, choose $H\in P$ with $dt(F_H)\neq 0$; applying $\mathrm{ad}_{F_H}^m$ to
@@ -795,7 +1470,8 @@ $[F_{E_{11}},F_{E_{22}}]$ produces a nonzero off-diagonal vector transverse to
 $F_P(\rho)$ (distinct off-diagonal entries cannot cancel, and derivatives of
 the moving frame multiply vanishing lower jets). By the Jacobi identity, nested
 brackets span all words of length $\ge 2$, and each bracket lowers vanishing
-order by at most $1$, so all shorter words vanish at $\rho$.
+order by at most $1$, so all shorter words vanish at $\rho$, while
+expanding $H$ in $E_{11},E_{22}$ shows that some word of length $m+2$ is transverse.
 
 \emph{Case 2: Exactly one entry $U_{bl}=0$.}
 The visible columns $i,j$ are zero-free, so both visible intermediate minors
@@ -835,7 +1511,7 @@ and a visible pair of order $m$ escapes at length $m+2$.
 \uses{eq:witness-state,thm:exact-length}
 At the fixed commuting witness $\rho_*$ of~\eqref{eq:witness-state}, for every
 integer $m\ge 0$ there exists a normalized symmetric operator monotone function
-$f$ with exact first escape length $L(\rho_*,f)=m+2$. Moreover, no
+$f$ with exact first escape length $\operatorname{len}(\rho_*,f)=m+2$. Moreover, no
 deterministic finite adaptive oracle querying finitely many values and
 derivatives of $f$ at adaptively chosen positive arguments can decide
 integrability of $(\rho_*,P)$ uniformly over all normalized symmetric operator
@@ -867,7 +1543,7 @@ for $m\ge 1$, $h_\varepsilon$ has finite exact vanishing order $m$ at $b$ and
 is therefore nonconstant; for $m=0$, $h_\varepsilon(b)\neq 0$ while
 $C_\varepsilon(a,a)=0$, whereas every $f_q$ satisfies $C_q(a,a)=-h_q(b)$.
 Applying Theorem~\ref{thm:exact-length} with target value
-$-C_\varepsilon(a,a)=0$ gives exact length $L(\rho_*,f_\varepsilon)=m+2$.
+$-C_\varepsilon(a,a)=0$ gives exact length $\operatorname{len}(\rho_*,f_\varepsilon)=m+2$.
 
 For the finite-query limit, run any deterministic adaptive jet oracle on BKM
 $f_0(u)=\int_0^1 \frac{1}{2}(u^s+u^{1-s})\,ds$ and adjoin the second jet at
@@ -883,315 +1559,10 @@ $O(u^{-\delta})$ ($\delta>0$), excluding $f_0(u)/u\sim 1/\log u$. Thus $f$
 reproduces the entire transcript while failing the single-leaf test.
 \end{proof}
 
-\section{Higher-dimensional commuting scores}\label{sec:higher-n}
-\ReaderFocus{thm:higher-n-regular}
-Let $P$ now be the $(n-1)$-dimensional space of all real diagonal $n\times n$
-scores modulo scalars. For a faithful state $\rho\in\mathcal{S}_n$, the
-connected components of its coherence graph $\Gamma(\rho)$ decompose $\rho$
-into blocks $\rho=\bigoplus_c B_c$ with masses $p_c=\operatorname{Tr}(B_c)>0$
-and normalized blocks $\sigma_c=B_c/p_c$.
-
-\begin{theorem}[Matching-graph global leaves and three-vertex obstruction]\label{thm:matching-leaves}
-\ReaderPlate{5}
-\uses{thm:all-state-qutrit,thm:global-det-retraction,lem:k-decreasing}
-\begin{enumerate}
-\item If $f$ lies outside $\{f_q:0\le q\le 1\}$ and $\Gamma(\rho)$ has a
-      connected component of size $3$ (even when larger components also occur),
-      then $F_P$ admits no local integral manifold through $\rho$.
-\item If every connected component of $\Gamma(\rho)$ has size at most $2$
-      (a matching plus isolated vertices), then for \emph{every} symmetric Petz
-      metric $f$, the maximal integral leaf of $F_P$ through $\rho$ is the
-      product of the open mass simplex with one qubit curve per edge.
-      Writing each normalized edge block with Bloch vector
-      $\tanh(r/2)\,\hat{v}$ ($|\hat{v}|=1$) and setting
-      \begin{equation}\label{eq:H-radial}
-       H(r) = r\exp\int_0^r \frac{s k(s)-1}{s}\,ds,
-       \qquad
-       d = \bigl(H(r)\hat{v}\bigr)_\perp,
-      \end{equation}
-      where $\perp$ denotes projection orthogonal to the diagonal Pauli axis,
-      the diagonal expectation image of the leaf is the open convex polytope of
-      positive diagonals summing to $1$ and satisfying
-      \begin{equation}\label{eq:matching-region}
-       |\rho_{ii}-\rho_{jj}| < (\rho_{ii}+\rho_{jj})\sqrt{1-|d|^2/H(\infty)^2}
-      \end{equation}
-      on each edge $ij$ (with radius $1$ when $H(\infty)=\infty$; see
-      Figure~\ref{fig:expectation-regions}). Its unique determinant maximizer
-      has $\rho_{aa}=1/n$ for all $a$.
-\end{enumerate}
-\end{theorem}
-\ReaderInteractive{regions}
-
-\input{expectation-regions}
-
-\begin{proof}
-Every diagonal score $A=\bigoplus_c A_c$ preserves the block slice. By
-degree-$1$ homogeneity of $J$ and $\operatorname{Tr}(J_{B_c}A_c)=\operatorname{Tr}(B_c A_c)$,
-the quotient rule gives $p_c'=p_c(\operatorname{Tr}(\sigma_c A_c)-\sum_j p_j\operatorname{Tr}(\sigma_j A_j))$
-and $\sigma_c'=F_{A_c}(\sigma_c)$. Because diagonal scores restrict surjectively
-onto each block's diagonal score space and the block score frame is injective,
-the projection $\rho\mapsto\sigma_c$ has constant rank $n_c-1$ along any local
-leaf $L$, mapping a patch of $L$ onto an integral manifold of $F_{P_c}$ through
-$\sigma_c$. A component of size $3$ therefore contradicts
-Theorem~\ref{thm:all-state-qutrit}.
-
-Conversely, when every component has size at most $2$, scores constant on each
-component ($A_c=a_c I$) fix every $\sigma_c$ and span the full tangent space of
-the open mass simplex, while the diagonal Pauli score on each edge drives its
-independent qubit curve $\gamma_c$ (parametrized by $d=(H(r)\hat{v})_\perp$,
-see Proposition~\ref{prop:qubit-boundary} below). Because $0<|d|<H(\infty)$
-keeps the off-diagonal nonzero and each $\gamma_c$ is closed in $\mathcal{S}_2$,
-the product manifold is connected, embedded, integral, and relatively closed in
-$\mathcal{S}_n$, hence maximal. Along each edge, $(\rho_{ii}-\rho_{jj})/(\rho_{ii}+\rho_{jj})$
-sweeps the open interval $(-\sqrt{1-|d|^2/H(\infty)^2},+\sqrt{1-|d|^2/H(\infty)^2})$;
-multiplying by the free mass $p_e=\rho_{ii}+\rho_{jj}$ gives~\eqref{eq:matching-region},
-which is open and convex (an open triangle in $n=3$ for a single edge).
-Finally, $\det(\rho)=\bigl(\prod_c p_c^{n_c}\bigr)\prod_{n_c=2}\frac{1}{4}(1-\tanh^2(r_c/2))$
-is uniquely maximized at $p_c=n_c/n$ and minimum $r_c$ (zero diagonal Pauli
-component), giving $\rho_{aa}=1/n$ for all $a$.
-\end{proof}
-\proves{thm:matching-leaves}\uses{thm:all-state-qutrit,thm:global-det-retraction,prop:qubit-boundary}
-
-We now probe connected components of size $n\ge 4$. Two general structural
-results hold in arbitrary dimension.
-
-\begin{lemma}[Open-dense simple spectrum]\label{lem:simple-spectrum}
-\uses{eq:score-field}
-For every $n\ge 2$ and every normalized symmetric Petz monotone metric $g_f$,
-let $P$ be the $(n-1)$-dimensional space of all real diagonal $n\times n$
-scores modulo scalars. Then the simple-spectrum locus is open and dense in any
-local integral manifold $L$ of $F_P$.
-\end{lemma}
-
-\begin{proof}
-\uses{eq:score-field}
-The simple-spectrum locus is open as the non-vanishing set of the
-characteristic-polynomial discriminant. For density, suppose the discriminant
-vanishes on a nonempty open subset $V\subset L$. Choose $\sigma_0\in V$ maximizing the number
-$k(\sigma)$ of distinct eigenvalues, so $k_0=k(\sigma_0)\le n-1$. Choosing
-pairwise disjoint open intervals around the $k_0$ distinct eigenvalues of
-$\sigma_0$, continuity of eigenvalues produces a nonempty open neighborhood
-$U\subset V$ of $\sigma_0$ on which each interval contains exactly one distinct
-eigenvalue $\lambda_s(\sigma)$ of constant multiplicity $m_s$. Since
-$k_0\le n-1$, some eigenvalue $\lambda=\lambda_r(\sigma_0)>0$ has multiplicity
-$d=m_r\ge 2$ with eigenspace $E$ and orthogonal projector $P_E$.
-
-For every $A\in P$, along the flow $\sigma(t)$ of $F_A$ from $\sigma_0$, the
-Riesz spectral projector $P_E(t)$ onto the $r$-th interval satisfies
-$\sigma(t)P_E(t)=\lambda_r(t)P_E(t)$ for small $t$. Differentiating at $t=0$
-and left-multiplying by $P_E$ gives $P_E F_A(\sigma_0)P_E=\lambda_r'(0)P_E$ for
-the same fixed $E$ and every $A\in P$. Since $J_{\sigma_0}A$ restricts on $E$
-to $\lambda f(1)P_E A P_E=\lambda P_E A P_E$ and $\lambda>0$, we obtain
-$P_E A P_E\in\mathbb{R}P_E$ for every $A\in P$. Taking $A=E_{aa}-I/n\in P$
-gives $P_E E_{aa} P_E\in\mathbb{R}P_E$; because
-$\operatorname{rank}(P_E E_{aa} P_E)\le 1<d$, this forces $P_E E_{aa} P_E=0$
-for all $a=1,\ldots,n$. Summing over $a$ yields $P_E=0$, a contradiction.
-\end{proof}
-
-Call $\sigma\in L$ \emph{regular} if it has simple spectrum and invertible
-squared-modulus matrix $M_{ai}=|U_{ai}|^2$, and let $L_{\mathrm{reg}}\subset L$
-denote the open set of regular points.
-
-\begin{lemma}[Open-dense zero-free eigenframes]\label{lem:zero-free-dense}
-\uses{lem:simple-spectrum,lem:k-decreasing,lem:two-gap-bracket}
-Fix $n\ge 2$ and any normalized symmetric Petz monotone metric $g_f$. Let $L$
-be a connected local integral manifold of $F_P$ through a faithful state $\rho$
-whose coherence graph $\Gamma(\rho)$ is connected. Then $\Gamma(\sigma)$ is
-connected for every $\sigma\in L$, and the set of points in $L$ with simple
-spectrum and a zero-free eigenframe ($M_{ai}>0$ for all $a,i$) is open and
-dense in $L$ (and hence also open and dense in $L_{\mathrm{reg}}$).
-\end{lemma}
-
-\begin{proof}
-For any nontrivial partition $S_1\sqcup S_2=\{1,\ldots,n\}$, the block-diagonal
-slice $\mathcal{B}(S_1,S_2)$ is closed in $\mathcal{S}_n$ and invariant under
-all $F_A$ ($A\in P$). Since local compositions of flows of a basis of $F_P$ span
-a neighborhood in $L$ around any point, $L\cap\mathcal{B}(S_1,S_2)$ is both
-open and closed in $L$. Connectedness of $L$ and of $\Gamma(\rho)$ therefore
-implies that $\Gamma(\sigma)$ is connected for every $\sigma\in L$.
-
-On the open dense simple-spectrum locus of $L$ (Lemma~\ref{lem:simple-spectrum}),
-ordering the eigenvalues $\lambda_1>\cdots>\lambda_n$ makes the entries
-$M_{ai}=|U_{ai}|^2$ globally well-defined and smooth, so $\{M_{ai}>0\text{ for all }a,i\}$
-is open by continuity. To prove density, let $N\subset L$ be any nonempty open
-subset on which $\sigma$ has simple spectrum. Shrinking $N$ sequentially over
-the $n^2$ pairs $(a,i)$ (replacing the current open set by its nonempty open
-subset $\{M_{ai}>0\}$ whenever $M_{ai}$ does not vanish identically) yields a
-nonempty open subset $N'\subset N$ on which every $M_{ai}$ is either
-identically zero or nowhere zero. Fix any column $i\in\{1,\ldots,n\}$ and
-partition $\{1,\ldots,n\}=Z_i\sqcup S_i$, where
-$Z_i=\{a:M_{ai}\equiv 0\text{ on }N'\}$ and
-$S_i=\{b:M_{bi}>0\text{ on }N'\}$. Since $\sum_a M_{ai}=1$, the set $S_i$ is
-nonempty.
-
-On $N'$, the rank-one spectral projector $P_i(\sigma)=u_i u_i^*$ is smooth.
-For every $a\in Z_i$, positive semidefiniteness of $P_i$ and
-$(P_i)_{aa}=M_{ai}\equiv 0$ imply $e_a^* P_i\equiv 0$ on $N'$. For any
-$b\in S_i$, set $A_b=E_{bb}-\frac{1}{n}I\in P$. Differentiating
-$e_a^* P_i e_b\equiv 0$ along the tangent vector field $F_{A_b}$ using
-$(P_i)'=[U\Omega^{A_b}U^*,P_i]$ and
-$\Omega^{A_b}_{ji}=-k(s_j-s_i)\overline{U_{bj}}U_{bi}$ ($j\neq i$) from the
-proof of Lemma~\ref{lem:two-gap-bracket} gives
-\[
- 0
- = e_a^*(U\Omega^{A_b}U^*)P_i e_b
- = \Bigl(\sum_{j\neq i} U_{aj}\Omega^{A_b}_{ji}\Bigr)\overline{U_{bi}}
- = -M_{bi}\,W^{(i)}_{ab},
-\]
-where $W^{(i)}=\sum_{j\neq i} k(s_j-s_i)\,u_j u_j^*$ is Hermitian. Since
-$M_{bi}>0$ on $N'$, we obtain $W^{(i)}_{ab}=0$ for all $a\in Z_i$ and
-$b\in S_i$, so $W^{(i)}$ is block-diagonal on $Z_i\sqcup S_i$ throughout $N'$.
-
-Pick any $\sigma'\in N'$. By Lemma~\ref{lem:k-decreasing} and oddness
-$k(-r)=-k(r)$, the kernel $k:\mathbb{R}\setminus\{0\}\to\mathbb{R}\setminus\{0\}$
-is strictly injective. Since $\sigma'$ has simple spectrum, the $n$ eigenvalues
-$\{0\}\cup\{k(s_j-s_i):j\neq i\}$ of $W^{(i)}(\sigma')$ are pairwise distinct.
-Simple spectrum together with block-diagonality of $W^{(i)}(\sigma')$ on
-$Z_i\sqcup S_i$ forces every eigenvector $u_j$ ($j=1,\ldots,n$) to be supported
-inside $Z_i$ or inside $S_i$, making $\sigma'=\sum_j \lambda_j u_j u_j^*$
-block-diagonal on $Z_i\sqcup S_i$. Connectedness of $\Gamma(\sigma')$ and
-$S_i\neq\emptyset$ force $Z_i=\emptyset$. As $i$ was arbitrary, $M_{ai}>0$ for
-all $a,i$ on $N'$, proving density.
-\end{proof}
-\proves{lem:zero-free-dense}\uses{lem:simple-spectrum,lem:k-decreasing,eq:score-field,eq:k-h-def,lem:two-gap-bracket}
-
-\begin{theorem}[Unconditional higher-dimensional regular obstruction]\label{thm:higher-n-regular}
-\ReaderPlate{6}
-\uses{lem:zero-free-dense,lem:two-gap-bracket}
-Fix $n\ge 3$ and assume $f$ is outside $\{f_q:0\le q\le 1\}$. Let $L$ be a
-connected local integral manifold of $F_P$ through a faithful state $\rho$
-whose coherence graph $\Gamma(\rho)$ is connected. Then $L$ cannot contain any
-regular point.
-\end{theorem}
-
-\begin{proof}
-Suppose for contradiction that $L_{\mathrm{reg}}$ is nonempty. By
-Lemma~\ref{lem:zero-free-dense}, $\Gamma(\sigma)$ is connected for every
-$\sigma\in L$, and we may pick a regular point $\sigma\in L_{\mathrm{reg}}$
-whose eigenframe $U$ is zero-free ($M_{ai}>0$ for all $a,i$). Shrink to a
-connected open neighborhood $N\subset L_{\mathrm{reg}}$ of $\sigma$ on which
-$M_{ai}>0$ for all $a,i$. Because $M$ is doubly stochastic and invertible on
-$N$, the $n-1$ eigenvalue gaps give a local diffeomorphism from $N$ onto a
-connected open set $W\subset\mathbb{R}^{n-1}$, and $[F_A,F_B]=0$ identically
-on $N$ for all $A,B\in P$. For $p\neq q$ and $l\notin\{p,q\}$, put
-$c^{(pq)}_l(s)=C(s_p-s_l,s_l-s_q)+h(s_p-s_q)$, which is globally real analytic
-on $\mathbb{R}^{n-1}$ by Lemma~\ref{lem:two-gap-bracket}. With $r=s_p-s_q$ and
-$y_l=s_l-s_q$, both $c^{(pq)}_l$ and $c^{(pq)}_l-c^{(pq)}_m$ ($l\neq m$) have
-$y_l$-derivative $h'(r)/2\not\equiv 0$ at $y_l=0$, so none vanishes identically
-on $W$. Hence we may choose $\sigma'\in N$ where for every $p\neq q$, the $n-2$
-real numbers $c^{(pq)}_l$ ($l\neq p,q$) are nonzero and pairwise distinct
-(vacuously distinct for $n=3$).
-
-At $\sigma'$, set $X^{(pq)}=\sum_{l\neq p,q} c^{(pq)}_l u_l u_l^*$ (Hermitian).
-Since $[A,B]=0$ and $C(0,r)=C(r,0)=-h(r)$, expanding $A=\operatorname{diag}(a)$
-and $B=\operatorname{diag}(b)$ in $T_{pq}(A,B)=0$ gives
-$\sum_{\alpha,\beta} a_\alpha b_\beta K^{(pq)}_{\alpha\beta}=0$ for all
-traceless $a,b\in\mathbb{R}^n$, where
-\[
- K^{(pq)}_{ab}
- = \overline{U_{ap}}U_{bq}X^{(pq)}_{ab}
- - \overline{U_{bp}}U_{aq}\overline{X^{(pq)}_{ab}}.
-\]
-Because $X^{(pq)}u_q=0$ and $u_p^* X^{(pq)}=0$, the complex skew-symmetric
-matrix $K^{(pq)}$ has all row and column sums zero; evaluating on
-$e_r-\frac{1}{n}\mathbf{1}$ and $e_s-\frac{1}{n}\mathbf{1}$ gives
-$K^{(pq)}_{rs}=0$ for all $r,s$. Taking moduli yields
-$|U_{ap}||U_{bq}||X^{(pq)}_{ab}|=|U_{bp}||U_{aq}||X^{(pq)}_{ab}|$.
-
-Fix any distinct columns $i,j$. Because $M_{ai},M_{aj}>0$ at $\sigma'$,
-partition $\{1,\ldots,n\}$ into equivalence classes $B_1,\ldots,B_K$ by the
-positive ratio $M_{ai}/M_{aj}\in(0,\infty)$. Cross-class entries of $X^{(ij)}$
-vanish, so $X^{(ij)}$ is block-diagonal on $B_1\sqcup\cdots\sqcup B_K$.
-Because its $n-2\ge 1$ nonzero eigenvalues $c^{(ij)}_l$ are simple, each
-eigenvector $u_l$ ($l\neq i,j$) is supported inside a single block $B_r$. If
-$K=1$, then columns $i$ and $j$ of $M$ are proportional and (summing to $1$)
-equal, contradicting $\det M\neq 0$. If $K\ge 2$, then every block $B_r$ is a
-proper subset of $\{1,\ldots,n\}$, so any eigenvector $u_l$ ($l\neq i,j$)
-vanishes on $\{1,\ldots,n\}\setminus B_r$, contradicting that $U$ is zero-free.
-\end{proof}
-\proves{thm:higher-n-regular}\uses{lem:zero-free-dense,lem:two-gap-bracket,thm:single-witness,eq:power-family}
-
-For a large class of metrics every leaf does contain a regular point. The
-reason is dynamical: following one expectation gradient forever aligns the
-eigenframe with the score basis, unless the kernel $k$ decays fast enough to
-stop the rotation first.
-
-\begin{theorem}[Matching converse for divergent boundary integral]\label{thm:matching-converse}
-\uses{thm:higher-n-regular,thm:matching-leaves,eq:H-radial,eq:power-family}
-Let $n\ge 3$, let $f$ lie outside $\{f_q:0\le q\le 1\}$, and suppose
-\begin{equation}\label{eq:divergent-integral}
- \int_0^1\frac{f(t)}{t}\,dt=\infty,
-\end{equation}
-equivalently $H(\infty)=\infty$ in~\eqref{eq:H-radial}. This holds in
-particular when $f(0^+)>0$. Then $F_P$ admits a local integral manifold through
-a faithful state $\rho$ if and only if every connected component of
-$\Gamma(\rho)$ has at most two vertices.
-\end{theorem}
-
-\begin{proof}
-Theorem~\ref{thm:matching-leaves} gives existence when all components have at
-most two vertices. For the converse, the block projection in the proof of that
-theorem reduces a component with at least three vertices to the case where
-$\Gamma(\rho)$ is connected. Suppose a leaf exists in this case, and let $L$ be
-the maximal connected one. By Theorem~\ref{thm:global-det-retraction} it is
-relatively closed in $\mathcal{S}_n$. By Lemma~\ref{lem:simple-spectrum} we may
-start at a point of $L$ with simple spectrum.
-
-Let $A=\operatorname{diag}(a)$ have distinct entries and follow $F_A$ for
-$t\ge 0$. In a moving eigenframe $U$ write $A_{ij}$ for the entries of
-$U^*AU$. After a common shift of the log eigenvalues $s_i$, which leaves their
-gaps unchanged, $s_i'=A_{ii}$. Since $U'=U\Omega$ with
-$\Omega_{ij}=-k(s_i-s_j)A_{ij}$ for $i\ne j$, differentiating $U^*AU$ gives
-\begin{equation}\label{eq:log-eigenvalue-acceleration}
- s_i''=2\sum_{l\ne i}k(s_i-s_l)|A_{il}|^2 .
-\end{equation}
-The bound $|s_i'|\le\|A\|$ shows that the flow exists for all $t\ge 0$ in
-$\mathcal{S}_n$, and hence stays in $L$. The curve is real analytic and starts at
-simple spectrum, so its eigenvalues have analytic branches with isolated
-crossings. Let $\psi_m(t)$ be the sum of the $m$ largest $s_i(t)$. Away from
-crossings, with eigenvalues in decreasing order, oddness of $k$ cancels the
-pairs inside the top $m$ and leaves
-\[
- \psi_m''=2\sum_{i\le m<l}k(s_i-s_l)|A_{il}|^2\ge 0 .
-\]
-As a maximum of sums of analytic branches, $\psi_m$ can only increase its slope
-at a crossing. It is therefore convex, and $|\psi_m'|\le m\|A\|$, so
-$\int_0^\infty\psi_m''\,dt<\infty$ away from crossings. Summing over
-$m=1,\ldots,n-1$ yields
-\begin{equation}\label{eq:finite-rotation}
- \int_0^\infty\sum_{i<l}k(s_i-s_l)\,|A_{il}|^2\,dt<\infty .
-\end{equation}
-
-Every gap is at most $R+2\|A\|t$ for some constant $R>0$. Since $k$ is decreasing
-on $(0,\infty)$ (Lemma~\ref{lem:k-decreasing}), each kernel value
-in~\eqref{eq:finite-rotation} is at least $k(R+2\|A\|t)$. Writing the
-integration variable of~\eqref{eq:divergent-integral} as $e^{-r}$ and using
-$k(r)=f(e^{-r})/(1-e^{-r})$ shows that $\int_1^\infty k(r)\,dr=\infty$. Hence
-$\sum_{i<l}|A_{il}|^2$ cannot stay bounded away from zero, and there are times
-$t_j\to\infty$, avoiding crossings, along which $U^*AU$ becomes diagonal. After
-passing to a subsequence, $U$ converges to a unitary matrix that diagonalizes
-$A$. Because the entries of $a$ are distinct, this limit is a permutation matrix
-up to phases, so $M$ converges to a permutation matrix. For large $j$ the state
-at time $t_j$ thus lies in $L$, has simple spectrum, and has $\det M\ne 0$. It is
-a regular point, contradicting Theorem~\ref{thm:higher-n-regular}.
-\end{proof}
-\proves{thm:matching-converse}\uses{thm:higher-n-regular,thm:matching-leaves,thm:global-det-retraction,lem:simple-spectrum,lem:k-decreasing,lem:two-gap-bracket}
-
-For example, the average of the SLD function $f_1$ and the harmonic mean
-$2t/(1+t)$ lies outside the power family and has $f(0^+)=\frac14$, so
-Theorem~\ref{thm:matching-converse} applies to it in every dimension. The
-harmonic mean itself has a convergent integral. There the eigenframe can freeze
-before it aligns with the score basis, and the argument gives no regular point.
-Equation~\eqref{eq:log-eigenvalue-acceleration} is the analogue for monotone
-metrics of the monotonicity behind Brockett's diagonalizing
-flows~\cite{Brockett91}.
-
-\section{Noncommuting theory, power leaves, and operator-mean boundaries}\label{sec:noncommuting}
-\ReaderFocus{prop:bkm-noncommuting}
-We now develop the noncommuting qutrit holonomy and controllability dichotomy,
-the arbitrary-dimensional classification and full expectation coverage of
-power-metric leaves, two-exponent rigidity across power metrics, and the
-Kubo--Ando representation of accessible expectation boundaries.
+\subsection{Holonomy and control}\label{sec:holonomy}
+When $f(0^+)>0$, Theorem~\ref{thm:lie-triple} already excludes the plane spanned by
+$E_{11}$ and $E_{12}+E_{21}$ at every qutrit state. For arbitrary $f$ a direct computation
+at diagonal states isolates BKM, and its curvature recovers the metric.
 
 \begin{proposition}[Single noncommuting qutrit plane isolates BKM]\label{prop:bkm-noncommuting}
 \uses{eq:score-field,eq:k-h-def}
@@ -1205,12 +1576,12 @@ of $\nabla^{(f)}$ vanish at $(\rho,V)$ for every $f$.
 
 \begin{proof}
 \uses{eq:score-field,eq:k-h-def}
-The score plane is $P=\mathrm{span}\{H,A\}$ with $H=E_{11}$ (modulo $I$) and
+The score plane is $P=\mathrm{span}\{E_{11},A\}$ (modulo $I$) with
 $A=E_{12}+E_{21}$. Both fields preserve the real symmetric $2\times 2$ block
 plus scalar third level, so any local integral surface lies in that slice.
 Parametrizing the active block by rotation angle $\varphi/2$ and setting
 $t=\log(xy/z^2)$, $r=\log(x/y)$, $b=1/k$, we obtain
-$X=F_H=(1,\cos\varphi,-k\sin\varphi)$ and
+$X=F_{E_{11}}=(1,\cos\varphi,-k\sin\varphi)$ and
 $Y=F_A=(0,2\sin\varphi,2k\cos\varphi)$. Projecting to $(r,\varphi)$ has
 determinant $2k\neq 0$, so an integral surface is a graph obeying
 $dt=\cos\varphi\,dr-b\sin\varphi\,d\varphi$. Equality of mixed partial
@@ -1271,14 +1642,11 @@ of~\eqref{eq:holonomy} at $r_1\to 0^+$ determines $b(r)$ for all $r>0$, hence
 $f(e^r)=(e^r-1)/b(r)$ on $(1,\infty)$ and on $(0,1]$ by $t f(1/t)=f(t)$.
 \end{proof}
 
-Within the power family $f_q$ ($0<q\le 1$), the three-dimensional block-slice
-controllability of Corollary~\ref{cor:holonomy-tomography} upgrades to global
-controllability of the entire faithful state manifold $\mathcal{S}_n$ ($n\ge 3$)
-by just two generic observables, accompanied by a sharp singular transition in
-control cost as $q\to 0^+$ toward BKM.
+For $f_q$ with $0<q\le 1$ two generic observables control all of $\mathcal{S}_n$
+($n\ge 3$), at a cost that diverges as $q\to 0^+$.
 
 \begin{theorem}[Generic two-observable global controllability]\label{thm:two-observable-controllability}
-\uses{eq:power-family,eq:power-bracket}
+\uses{eq:power-family,eq:score-field}
 Fix $n\ge 3$. There exists a nonempty Zariski-open dense subset of score pairs
 $(A,B)\in\mathrm{Herm}_0(n)^2$ such that, for every power metric $f_q$
 ($0<q\le 1$), finite compositions of signed expectation-gradient flows
@@ -1289,13 +1657,9 @@ confined to a two-dimensional integral surface for every $f_q$.)
 \end{theorem}
 
 \begin{proof}
-\uses{eq:power-family,eq:power-bracket,thm:single-witness}
-Let $\mathcal{P}_n$ denote the cone of positive definite $n\times n$ Hermitian
-matrices. Under the ray lift $\rho\mapsto[S]=[\rho^q]\in\mathbb{P}(\mathcal{P}_n)$,
-$F_A$ pushes forward to $\frac{q}{2}\xi_A([S])$, where $\xi_X(S)=XS+SX^*$ is
-the fundamental field of the left congruence action $g\cdot[S]=[gSg^*]$ of
-$GL(n,\mathbb{C})$ (so $\xi_A(S)=\{A,S\}$ has flow
-$[S]\mapsto[e^{qtA/2}Se^{qtA/2}]$). The reachable set of signed flows
+\uses{eq:power-family,lem:power-lift,thm:single-witness}
+By Lemma~\ref{lem:power-lift} the lift $\rho\mapsto[S]=[\rho^q]\in\mathbb{P}(\mathcal{P}_n)$
+turns $F_A$ into the congruence field $\frac q2\xi_A$. The reachable set of signed flows
 $\pm F_A,\pm F_B$ is therefore the orbit of the connected subgroup
 $H_{A,B}=\langle\exp(\mathbb{R}A),\exp(\mathbb{R}B)\rangle\subseteq SL(n,\mathbb{C})$,
 whose Lie algebra is $\operatorname{Lie}_{\mathbb{R}}(A,B)$. Since
@@ -1331,7 +1695,7 @@ every $f_q$ when $n=2$, confining those trajectories to a two-dimensional leaf.
 \end{proof}
 
 \begin{proposition}[Singular control-cost transition near BKM]\label{prop:control-cost-transition}
-\uses{eq:power-family,rem:prior-corollaries}
+\uses{eq:power-family,lem:log-velocity}
 Fix a score subspace $P\subset\mathrm{Herm}_0(n)$, $0<q\le 1$, and a
 piecewise-continuous control $A:[0,\tau]\to P$ driving the controlled power-metric
 trajectory $\dot{\rho}=F_{A(t)}(\rho)$ from the maximally mixed state
@@ -1350,9 +1714,9 @@ $\ell\ge\frac{6\,\operatorname{dist}_F(L(\tau),P)}{R^2 q^2}=\Omega(q^{-2})$.
 \end{proposition}
 
 \begin{proof}
-\uses{eq:control-cost,rem:prior-corollaries}
-By the log-coordinate formula in Remark~\ref{rem:prior-corollaries}(3) with
-$g(r)=r k(r)=\frac{qr}{2}\coth(qr/2)$, the traceless log state obeys
+\uses{eq:control-cost,lem:log-velocity,prop:block-reduction}
+By Lemma~\ref{lem:log-velocity} with $g(r)=\frac{qr}{2}\coth(qr/2)$, the traceless log
+state obeys
 $\dot{L}=\psi(q\operatorname{ad}_L)A(t)$, where $\psi(z)=\frac{z}{2}\coth\frac{z}{2}$
 (automatically Hermitian and traceless since $\psi$ is even,
 $\operatorname{Tr}(\operatorname{ad}_L(\cdot))=0$, and
@@ -1361,178 +1725,64 @@ $\operatorname{Tr}(A(t))=0$). For every $z\in\mathbb{R}$,
  0 \le \psi(z)-1 = \sum_{m=1}^\infty \frac{2z^2}{z^2+4\pi^2 m^2}
  \le \sum_{m=1}^\infty \frac{2z^2}{4\pi^2 m^2} = \frac{z^2}{12}.
 \]
-In an eigenbasis of $L$ with eigenvalues $\ell_1,\ldots,\ell_n$, for $i\neq j$
-we have $(\ell_i-\ell_j)^2\le 2(\ell_i^2+\ell_j^2)\le 2\|L\|_F^2$ (and $0$ for
-$i=j$), so $\|\dot{L}-A\|_F\le\frac{q^2}{6}\|L\|_F^2\|A\|_F$. Moreover, since $\psi(0)=1$,
-the diagonal of $\dot{L}$ in the eigenbasis of $L$ equals that of $A$, giving
-the exact radial identity
-$\frac{d}{dt}\bigl(\frac{1}{2}\|L\|_F^2\bigr)=\operatorname{Tr}(L\dot{L})=\operatorname{Tr}(LA)\le\|L\|_F\|A\|_F$.
-Hence $\|L(t)\|_F\le s(t):=\int_0^t\|A(u)\|_F\,du$ (starting from $L(0)=0$).
+In an eigenbasis of $L$ with eigenvalues $s_1,\ldots,s_n$, for $i\neq j$
+we have $(s_i-s_j)^2\le 2(s_i^2+s_j^2)\le 2\|L\|_F^2$ (and $0$ for
+$i=j$), so $\|\dot{L}-A\|_F\le\frac{q^2}{6}\|L\|_F^2\|A\|_F$. By
+Proposition~\ref{prop:block-reduction}(2),
+$\frac{d}{dt}\bigl(\frac{1}{2}\|L\|_F^2\bigr)=\operatorname{Tr}(LA)\le\|L\|_F\|A\|_F$.
+Hence $\|L(t)\|_F\le \sigma(t):=\int_0^t\|A(u)\|_F\,du$ (starting from $L(0)=0$).
 Projecting orthogonally onto $P^\perp$ gives
 \[
  \operatorname{dist}_F(L(\tau),P)
  \le \int_0^\tau \|\dot{L}(t)-A(t)\|_F\,dt
- \le \frac{q^2}{6}\int_0^\tau s(t)^2 s'(t)\,dt
+ \le \frac{q^2}{6}\int_0^\tau \sigma(t)^2 \sigma'(t)\,dt
  = \frac{q^2\ell^3}{18},
 \]
-proving~\eqref{eq:control-cost}; replacing $s(t)^2$ by $R^2$ yields the compact
+proving~\eqref{eq:control-cost}; replacing $\sigma(t)^2$ by $R^2$ yields the compact
 bound.
 \end{proof}
 
-We next classify all power-metric exponential families of arbitrary dimension
-and determine their exact expectation images. For $P\subset\mathrm{Herm}_0(n)$,
-set $K=\mathrm{span}_{\mathbb{R}}[P,P]\subset\mathfrak{su}(n)$. The group-action
-and SLD every-state ingredients below build on~\cite{CDN21,CDN22,NF26} and
-classical reductive Lie-triple-system geometry.
-
-\begin{theorem}[Arbitrary-dimensional power-metric leaf classification]\label{thm:power-classification}
-\uses{eq:power-family,eq:power-bracket,thm:global-det-retraction}\ReaderCites{CDN22,NF26}
-Fix $0<q\le 1$, a real score subspace $P\subset\mathrm{Herm}_0(n)$ of arbitrary
-dimension $d\ge 1$, and $\rho\in\mathcal{S}_n$, and set $S=\rho^q>0$.
-\begin{enumerate}
-\item $F_P$ admits a local (equivalently global) integral manifold through
-      $\rho$ if and only if
-      \begin{equation}\label{eq:power-criterion}
-       [K,P]\subseteq P
-       \qquad\text{and}\qquad
-       H_D\in P\quad\text{for all }D\in K,
-      \end{equation}
-      where $H_D\in\mathrm{Herm}_0(n)$ is the unique solution of the Sylvester
-      equation $H_D S+S H_D=[D,S]$.
-\item The set of determinant-maximizing centres $b\in\mathcal{B}=u^{-1}(0)$ of
-      maximal $F_P$-leaves is empty if $[K,P]\not\subseteq P$, and otherwise
-      equals the $q$-independent open convex spectrahedron
-      \begin{equation}\label{eq:power-centres}
-       \mathcal{C}_{\mathrm{ctr}}(P)
-       = \{b\in\mathcal{S}_n : [K,b]=0,\ u(b)=0\}.
-      \end{equation}
-\item For every $b\in\mathcal{C}_{\mathrm{ctr}}(P)$ and every $q\in(0,1]$, the
-      maximal integral leaf $L_q=c_q^{-1}(b)$ is globally diffeomorphic to $P$
-      via
-      \begin{equation}\label{eq:power-exp-map}
-       A \longmapsto \rho_A
-       = \frac{(e^{qA/2} b^q e^{qA/2})^{1/q}}
-              {\operatorname{Tr}\bigl((e^{qA/2} b^q e^{qA/2})^{1/q}\bigr)}.
-      \end{equation}
-\end{enumerate}
-\end{theorem}
-
-\begin{proof}
-\uses{eq:power-criterion,eq:power-centres,eq:power-exp-map,thm:global-det-retraction}
-Lifting $\rho\mapsto[S]=[\rho^q]$ to rays in the positive-definite cone sends
-$F_A$ to $L_A([S])=\frac{q}{2}\{A,S\}\pmod{\mathbb{R}S}=\frac{q}{2}\xi_A([S])$,
-where $\xi_X(S)=XS+SX^*$ is the fundamental field of the left congruence action
-$g\cdot[S]=[gSg^*]$ of $GL(n,\mathbb{C})$ (with $[\xi_X,\xi_Y]=-\xi_{[X,Y]}$).
-Hence $[L_A,L_B](S)=-\frac{q^2}{4}[[A,B],S]$ and
-$[[L_A,L_B],L_C]=\frac{q^2}{4}L_{[[A,B],C]}$. For any $S>0$ and
-$H\in\mathrm{Herm}_0(n)$, $\{H,S\}=\alpha S$ forces
-$n\alpha=\operatorname{Tr}(S^{-1}\{H,S\})=2\operatorname{Tr}(H)=0$, so $H=0$;
-likewise $[D,S]=\{H,S\}+\alpha S$ forces $\alpha=0$ and $H=H_D$ (automatically
-traceless since $\operatorname{Tr}(S^{-1}[D,S])=0$).
-
-If $F_P$ integrates through $\rho$, tangency of $[[L_A,L_B],L_C]$ and
-injectivity of $L_\cdot([S])$ on $\mathrm{Herm}_0(n)$ force $[[A,B],C]\in P$,
-hence $[K,P]\subseteq P$, while tangency of $[L_A,L_B]$ forces $H_D\in P$ for
-all $D\in K$. Conversely, when~\eqref{eq:power-criterion} holds, the Jacobi
-identity gives $[K,K]\subseteq K$, so $\mathfrak{g}=P\oplus K\subset\mathfrak{sl}(n,\mathbb{C})$
-is a real reductive Lie subalgebra stable under $\theta(X)=-X^*$. Let
-$G=\langle\exp(\mathfrak{g})\rangle$. For $X=H+D\in P\oplus K$,
-$\xi_X(S)\in\mathbb{R}S\iff\{H+H_D,S\}\in\mathbb{R}S\iff H=-H_D$, so
-$\mathfrak{g}_{[S]}=\{D-H_D:D\in K\}$ has dimension $\dim K$. The orbit
-$M=G\cdot[S]$ therefore has dimension $\dim P$, and at every $[S']\in M$ the
-$\dim P$-dimensional subspace $L_P([S'])\subseteq T_{[S']}M$ equals
-$T_{[S']}M$, making $M$ an integral manifold of $L_P$ through $[S]$.
-
-For~\eqref{eq:power-centres}, let $b=c_q(\rho)\in L_q$ and $B=b^q$. Since
-$b\in L_q$, $G\cdot[B]\subseteq L_q$, so for every $D\in K$ and
-$t\in\mathbb{R}$ the unitary conjugation $e^{tD}be^{-tD}$ lies in $L_q$ and has
-the same determinant as $b$. Uniqueness of the determinant maximizer on $L_q$
-(Theorem~\ref{thm:global-det-retraction}) forces $e^{tD}be^{-tD}=b$, hence
-$[K,b]=0$. Conversely, $[K,b]=0$ implies $[K,b^q]=0$ and $H_D(b^q)=0\in P$ for
-every $q\in(0,1]$. Finally, decomposing $\mathfrak{g}=\mathfrak{z}(\mathfrak{g})\oplus\mathfrak{g}_{ss}$
-into $\theta$-stable summands yields the Cartan factorization
-$G=\exp(P)K_0$ where $K_0=\langle\exp(K)\rangle\subset SU(n)$ fixes $B$. Thus
-$G\cdot[B]=\{[e^{qA/2}Be^{qA/2}]:A\in P\}$. Because $A\in P\subset\mathrm{Herm}_0(n)$
-is traceless, $\|A_m\|\to\infty$ drives $\lambda_{\min}/\lambda_{\max}$ of
-$\rho_{A_m}$ to $0$, so the image of~\eqref{eq:power-exp-map} is relatively
-closed in $\mathcal{S}_n$ and equals $L_q$. If $g=e^{qA/2}k\in G$ ($A\in P$,
-$k\in K_0$) stabilizes $[B]$, then $e^{qA/2}Be^{qA/2}=cB$, so
-$X=B^{-1/2}e^{qA/2}B^{1/2}$ satisfies $XX^*=cI$ while being similar to
-$e^{qA/2}>0$; hence all eigenvalues of $e^{qA/2}$ equal $\sqrt{c}$, forcing
-$A\in\mathbb{R}I\cap\mathrm{Herm}_0(n)=\{0\}$ and $g=k\in K_0$. Thus the full
-stabilizer $G_{[B]}$ equals $K_0$. By uniqueness of polar decomposition in
-$GL(n,\mathbb{C})$, $A\mapsto e^{qA/2}K_0$ is a diffeomorphism
-$P\xrightarrow{\sim}G/K_0$, and the $G$-equivariant orbit map
-$G/K_0\to G\cdot[B]=L_q$ is a smooth bijection of constant rank
-$\dim P=\dim L_q$, so~\eqref{eq:power-exp-map} is a global diffeomorphism
-$P\xrightarrow{\sim}L_q$.
-\end{proof}
-
-\begin{corollary}[Universal metric-independent exponential families]\label{cor:universal-leaves}
-\uses{thm:power-classification,eq:power-exp-map}
-If $P\subset\mathrm{Herm}_0(n)$ is a Lie triple system ($[[P,P],P]\subseteq P$),
-then for $b=I/n$ (and more generally for any $b\in\mathcal{C}_{\mathrm{ctr}}(P)$
-commuting with $P$), the maximal integral leaf $L_q=c_q^{-1}(b)$ is identical
-for every power metric and BKM ($0\le q\le 1$):
-\[
- L_q = \left\{\frac{b\,e^A}{\operatorname{Tr}(b\,e^A)} : A\in P\right\}
- \qquad (0\le q\le 1),
-\]
-reducing at $b=I/n$ to $\{e^A/\operatorname{Tr}(e^A):A\in P\}$.
-\end{corollary}
-
-\begin{proof}
-\uses{thm:power-classification,eq:power-exp-map}
-Since $P\subset\mathrm{Herm}_0(n)$ is traceless, $u(I/n)=0$ and $[I/n,K]=0$, so
-$I/n\in\mathcal{C}_{\mathrm{ctr}}(P)$. For any $b\in\mathcal{C}_{\mathrm{ctr}}(P)$
-commuting with $P$, commuting $b^q$ past $e^{qA/2}$ in~\eqref{eq:power-exp-map}
-yields $(e^{qA/2}b^q e^{qA/2})^{1/q}=b\,e^A$ for every $0<q\le 1$; at $q=0$,
-$[b,A]=0$ gives $\exp(\log b+A)=b\,e^A$, so the BKM leaf coincides with $L_q$.
-\end{proof}
-
+\subsection{Expectation coverage and exponent rigidity}\label{sec:coverage}
 Define the quantum convex support
 $\mathcal{C}_P=\{u(\rho):\rho\succeq 0,\ \operatorname{Tr}\rho=1\}\subset\mathbb{R}^d$
 (studied systematically in~\cite{Weis11}). At $q=1$ (SLD) on integrable orbits,
 convex-interior surjectivity connects to real reductive gradient-map
-convexity~\cite{BR17,Biliotti19}. The next theorem resolves expectation
-coverage for all $0<q\le 1$ by an elementary operator-monotonicity and Brouwer
-argument that requires neither integrability nor gradient-map structure and
-supplies a $q$-independent score-magnitude bound.
+convexity~\cite{BR17,Biliotti19}. For $0<q\le1$ coverage holds for every score
+space, integrable or not, with a bound on the scores that does not depend on $q$.
 
 \begin{theorem}[Full convex expectation coverage for power metrics]\label{thm:power-coverage}
 \uses{eq:power-exp-map,thm:global-det-retraction,thm:power-classification}\ReaderCites{Weis11,BR17,Biliotti19}
 Fix $0<q\le 1$, any real score subspace $P\subset\mathrm{Herm}_0(n)$ with basis
 $A_1,\ldots,A_d$ (writing $A(v)=\sum_{i=1}^d v_i A_i$ for $v\in\mathbb{R}^d$),
-and any faithful state $b\in\mathcal{S}_n$ with spectral condition number
-$\kappa(b)=\lambda_{\max}(b)/\lambda_{\min}(b)$. Define $\rho_A$
+and any faithful state $\omega\in\mathcal{S}_n$ with spectral condition number
+$\kappa(\omega)=\lambda_{\max}(\omega)/\lambda_{\min}(\omega)$. Define $\rho_A$
 by~\eqref{eq:power-exp-map}.
 \begin{enumerate}
 \item For every $A\in P$, the effective Hermitian generator
-      $M=\frac{1}{q}\log(e^{qA/2}b^q e^{qA/2})$ satisfies
+      $M=\frac{1}{q}\log(e^{qA/2}\omega^q e^{qA/2})$ satisfies
       \begin{equation}\label{eq:power-loewner}
       \begin{aligned}
-       A+(\log b_{\min})\,I &\preceq M \preceq A+(\log b_{\max})\,I,\\
+       A+(\log \omega_{\min})\,I &\preceq M \preceq A+(\log \omega_{\max})\,I,\\
        \lambda_{\max}(A)-\operatorname{Tr}(A\rho_A)
-       &\le \log n + \log\kappa(b).
+       &\le \log n + \log\kappa(\omega).
       \end{aligned}
       \end{equation}
 \item Without assuming integrability of $F_P$, the image
       $\{u(\rho_A):A\in P\}$ equals $\operatorname{int}\mathcal{C}_P$.
       Explicitly, if the Euclidean ball $\overline{B}(u_*,\delta)$ lies in
       $\mathcal{C}_P$, there exists $v\in\mathbb{R}^d$ with Euclidean norm
-      $\|v\|\le\frac{\log n+\log\kappa(b)}{\delta}$ and $u(\rho_{A(v)})=u_*$,
-      uniformly over all $q\in(0,1]$ (and persisting in the BKM limit
-      $q\downarrow 0$).
-\item Consequently, whenever $F_P$ admits a maximal integral leaf $L$ through
-      $b$ under $f_q$ ($0<q\le 1$), $u(L)=\operatorname{int}\mathcal{C}_P$.
+      $\|v\|\le\frac{\log n+\log\kappa(\omega)}{\delta}$ and $u(\rho_{A(v)})=u_*$,
+      uniformly over all $q\in(0,1]$.
+\item Consequently, whenever $F_P$ admits a maximal integral leaf $\Lambda$ through
+      $\omega$ under $f_q$ ($0<q\le 1$), $u(\Lambda)=\operatorname{int}\mathcal{C}_P$.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-\uses{eq:power-exp-map,eq:power-loewner}
-Because $b_{\min}^q I\preceq b^q\preceq b_{\max}^q I$ and $e^{qA/2}\succ 0$,
+\uses{eq:power-exp-map,eq:power-loewner,lem:power-lift}
+Because $\omega_{\min}^q I\preceq \omega^q\preceq \omega_{\max}^q I$ and $e^{qA/2}\succ 0$,
 congruence gives
-$b_{\min}^q e^{qA}\preceq e^{qA/2}b^q e^{qA/2}\preceq b_{\max}^q e^{qA}$.
+$\omega_{\min}^q e^{qA}\preceq e^{qA/2}\omega^q e^{qA/2}\preceq \omega_{\max}^q e^{qA}$.
 Since $x\mapsto\log x$ is operator monotone on $(0,\infty)$ and $q>0$, applying
 $\frac{1}{q}\log$ yields the Loewner sandwich in~\eqref{eq:power-loewner}.
 By~\eqref{eq:power-exp-map}, $\rho_A=e^M/\operatorname{Tr}(e^M)$, so
@@ -1543,12 +1793,12 @@ gives the Gibbs identity
  = \operatorname{Tr}(M\rho_A) - \operatorname{Tr}(\rho_A\log\rho_A).
 \]
 The lower Loewner bound gives
-$\log\operatorname{Tr}(e^M)\ge\lambda_{\max}(M)\ge\lambda_{\max}(A)+\log b_{\min}$,
+$\log\operatorname{Tr}(e^M)\ge\lambda_{\max}(M)\ge\lambda_{\max}(A)+\log \omega_{\min}$,
 while the upper Loewner bound and the von Neumann entropy bound
 $-\operatorname{Tr}(\rho_A\log\rho_A)\le\log n$ give
-$\operatorname{Tr}(M\rho_A)-\operatorname{Tr}(\rho_A\log\rho_A)\le\operatorname{Tr}(A\rho_A)+\log b_{\max}+\log n$.
+$\operatorname{Tr}(M\rho_A)-\operatorname{Tr}(\rho_A\log\rho_A)\le\operatorname{Tr}(A\rho_A)+\log \omega_{\max}+\log n$.
 Combining the two inequalities yields
-$\lambda_{\max}(A)-\operatorname{Tr}(A\rho_A)\le\log n+\log\kappa(b)$.
+$\lambda_{\max}(A)-\operatorname{Tr}(A\rho_A)\le\log n+\log\kappa(\omega)$.
 
 If $\overline{B}(u_*,\delta)\subset\mathcal{C}_P$, then for every
 $v\in\mathbb{R}^d$,
@@ -1556,18 +1806,17 @@ $\lambda_{\max}(A(v))=\max_{\sigma\succeq 0,\operatorname{Tr}\sigma=1}\langle v,
 so~\eqref{eq:power-loewner} gives
 \[
  \langle v,\,u(\rho_{A(v)})-u_*\rangle
- \ge \delta\|v\| - \bigl(\log n + \log\kappa(b)\bigr).
+ \ge \delta\|v\| - \bigl(\log n + \log\kappa(\omega)\bigr).
 \]
-For any $R>\frac{\log n+\log\kappa(b)}{\delta}$, the inner product is strictly
+For any $R>\frac{\log n+\log\kappa(\omega)}{\delta}$, the inner product is strictly
 positive on $\partial B_R$. By Brouwer's fixed-point theorem (applied to
 $v\mapsto -R F(v)/\|F(v)\|$ if $F(v)=u(\rho_{A(v)})-u_*$ had no zero in
 $\overline{B}_R$), there exists $v\in B_R$ with $u(\rho_{A(v)})=u_*$; letting
-$R\downarrow\frac{\log n+\log\kappa(b)}{\delta}$ by compactness gives the
-closed bound, which passes to $q\downarrow 0$ by Lie--Trotter convergence of
-$\rho_{A(v)}$ to the BKM exponential family through $b$. Finally, for every
-$A\in P$, $t\mapsto\rho_{tA}$ is the integral curve of $F_A$ through $b$ and
-stays in any maximal integral leaf $L$ through $b$, so
-$\operatorname{int}\mathcal{C}_P=\{u(\rho_A):A\in P\}\subseteq u(L)\subseteq u(\mathcal{S}_n)\subseteq\operatorname{int}\mathcal{C}_P$.
+$R\downarrow\frac{\log n+\log\kappa(\omega)}{\delta}$ by compactness gives the
+closed bound. Finally, for every
+$A\in P$, $t\mapsto\rho_{tA}$ is the integral curve of $F_A$ through $\omega$ and
+stays in any maximal integral leaf $\Lambda$ through $\omega$, so
+$\operatorname{int}\mathcal{C}_P=\{u(\rho_A):A\in P\}\subseteq u(\Lambda)\subseteq u(\mathcal{S}_n)\subseteq\operatorname{int}\mathcal{C}_P$.
 \end{proof}
 
 In contrast to the singular control-cost transition of
@@ -1578,7 +1827,7 @@ interior feasible expectation vector requires a score magnitude bounded
 uniformly across $q\in(0,1]$.
 
 \begin{proposition}[Two-exponent rigidity across power metrics]\label{prop:two-exponents}
-\ReaderPlate{7}
+\ReaderPlate{8}
 \ReaderInteractive{rigidity}
 \uses{eq:power-family,eq:power-bracket}
 Fix $\rho\in\mathcal{S}_n$ and a two-dimensional score subspace
@@ -1593,7 +1842,7 @@ realizable as a singleton).
 \uses{eq:power-family,eq:power-bracket,thm:power-classification,thm:global-det-retraction}\ReaderCites{Jiang14}
 Commuting $P$ passes for every $q\in(0,1]$. Suppose $P$ is noncommuting, and
 choose Hilbert--Schmidt orthonormal $A,B\in P$ with $D=[A,B]\neq 0$ and
-$d=\|D\|^2=-\operatorname{Tr}(D^2)$, so $K=\mathbb{R}D$. By
+$d=\|D\|_F^2=-\operatorname{Tr}(D^2)$, so $K=\mathbb{R}D$. By
 Theorem~\ref{thm:power-classification}(1), if $P$ fails triple closure
 ($[K,P]\not\subseteq P$), no $q$ passes. Otherwise, triple closure and trace
 cyclicity give $[D,A]=-d B$ and $[D,B]=d A$. Setting $L=\log\rho$, solving
@@ -1603,7 +1852,7 @@ remaining test $H_q=-\tanh(\frac{q}{2}\mathrm{ad}_L)D\in P$
 $\operatorname{Tr}(H_q L)=0$.
 
 If some $q$ passes, Theorem~\ref{thm:power-classification}(2)--(3) gives a
-determinant-maximizing centre $c(\rho)\in L_q$ with $C=c(\rho)^q$ commuting
+determinant-maximizing center $c(\rho)\in \Lambda_q$ with $C=c(\rho)^q$ commuting
 with $D$ and $\rho^q\propto e^W C e^W$ for a unique $W\in P\setminus\{0\}$
 (nonzero since $[L,D]\neq 0$). Since $[D,P]=P$, trace cyclicity gives
 $\operatorname{Tr}(W\log C)=0$, while
@@ -1622,47 +1871,18 @@ and put $J_y=-\mathrm{i}[J_z,J_x]$, $P=\mathrm{span}\{J_x,J_y\}$. For any
 $q_0\in(0,1]$, taking $C=\operatorname{diag}(1,2,1)$ and
 $\rho\propto(e^{t J_x}Ce^{t J_x})^{1/q_0}$ ($t>0$) passes at $q_0$; the
 $(e_s,e_o)$ block has determinant $2$, trace $3\cosh(2t)>3$, and off-diagonal
-entry $\frac{3}{2}\sinh(2t)>0$, so its eigenvalues satisfy
-$\lambda_-<1<2<\lambda_+$ with $\lambda_-\lambda_+=2\neq 1$, and $J_z$ couples
+entry $\frac{3}{2}\sinh(2t)>0$, so its eigenvalues
+$\mu_\pm$ satisfy $\mu_-<1<2<\mu_+$ with $\mu_-\mu_+=2\neq 1$, and $J_z$ couples
 $e_a$ to both eigenvectors with two distinct absolute log gaps; hence no other
 $q$ passes. Taking eigenvalues proportional to $1,2,6$ in the $J_x$ eigenbasis
-realizes the empty set (tangency holds iff $\lambda_+\lambda_-=\lambda_a^2$,
-which fails for all permutations of $1,2,6$), and any state commuting with
+realizes the empty set (with eigenvalue $\lambda_a$ on $e_a$ and $\lambda_\pm$ on the other two eigenvectors of
+$J_x$, tangency holds iff $\lambda_+\lambda_-=\lambda_a^2$, which fails for all permutations
+of $1,2,6$), and any state commuting with
 $J_z$ realizes $(0,1]$.
 \end{proof}
 \input{two-exponent-rigidity}
 
-\begin{proposition}[Exact qubit expectation boundary]\label{prop:qubit-boundary}
-\uses{eq:H-radial,lem:k-decreasing}
-On $\mathcal{S}_2$, identify $Z=\frac{1}{2}x\cdot\sigma$ ($r=|x|$,
-$\hat{n}=x/r$) with $\mathbb{R}^3$ and define $H(r)$ by~\eqref{eq:H-radial}.
-Then $y=H(r)\hat{n}=(H(r)/r)x$ (analytic across $x=0$ since $H(r)/r$ is even
-and real analytic on $\mathbb{R}$) is an analytic diffeomorphism from
-$\mathcal{S}_2$ onto the open ball of radius $H(\infty)\in(0,\infty]$. For any score subspace
-$P$ (a line or plane in $\mathbb{R}^3$), the maximal integral leaves of $F_P$
-are the parallel sections $y_\perp=d$, and the Pauli expectation image of the
-leaf $y_\perp=d$ is the open ball of radius $\sqrt{1-|d|^2/H(\infty)^2}$
-(radius $1$ if $H(\infty)=\infty$). Every leaf fills the full expectation
-interior if and only if $\int_0^{1/2}\frac{f(t)}{t}\,dt=\infty$.
-\end{proposition}
-
-\begin{proof}
-\uses{eq:H-radial,lem:k-decreasing}
-For a score $\frac{1}{2}a\cdot\sigma$, the log-coordinate velocity is
-$x'=g(r)a+(1-g(r))(\hat{n}\cdot a)\hat{n}$ where $g(r)=r k(r)$. Because
-$H'(r)=H(r)g(r)/r$, differentiating $y=H(r)\hat{n}$ gives $y'=H'(r)a$, so
-parallel sections $y_\perp=d$ are precisely the integral leaves of $F_P$.
-The Bloch expectation projection onto $P$ has norm
-$\tanh(r/2)\sqrt{1-|d|^2/H(r)^2}$, which increases strictly from $0$ to
-$\sqrt{1-|d|^2/H(\infty)^2}$ as $r$ increases from $H^{-1}(|d|)$ to $\infty$,
-realizing the origin at $r=H^{-1}(|d|)$ and all directions in $P$ for every
-$r>H^{-1}(|d|)$ (Figure~\ref{fig:expectation-regions}). Finally,
-$g(s)/s=f(e^{-s})/(1-e^{-s})$, so $\int_1^\infty g(s)\,ds/s$ diverges if and
-only if $\int_0^{1/2} f(t)\,dt/t=\infty$. (For the harmonic mean
-$f(t)=2t/(1+t)$, $H(r)=2\tanh(r/2)$ has $H(\infty)=2$, so off-center leaves
-miss an annulus; for BKM and all $f_q$, $H(\infty)=\infty$.)
-\end{proof}
-
+\subsection{Kubo--Ando form of the expectation boundary}\label{sec:kubo-ando}
 \begin{corollary}[Kubo--Ando boundary formula and pointwise metric ordering]\label{cor:kubo-ando-boundary}
 \uses{prop:qubit-boundary,thm:matching-leaves,eq:H-radial}\ReaderCites{KA80,Petz96}
 Let $\mu$ be the unique symmetric probability measure on $[0,1]$
@@ -1704,26 +1924,29 @@ $-\int_0^1\log s\,d\mu(s)=\frac{1}{2}\int_0^1(-\log(s(1-s)))\,d\mu(s)\ge\log 2$,
 with equality if and only if $\mu=\delta_{1/2}$ (the harmonic mean); for
 $f(t)=\sqrt{t}$, $d\mu(s)=\frac{ds}{\pi\sqrt{s(1-s)}}$ evaluates to $\log 4$,
 giving $H(\infty)=4$. Finally, $f\le\tilde{f}$ on $(0,1]$ gives
-$k_f\le k_{\tilde{f}}$ on $(0,\infty)$, so
+$k_f\le k_{\tilde{f}}$ on $(0,\infty)$. Let $\rho_0$ (or its block on an edge) have
+log gap $r_0$ and Bloch direction $\hat{n}_0$, with component $\hat{n}_{0,\perp}$ orthogonal to $P$. Then
 $H_f(r_0)/H_f(\infty)=\exp(-\int_{r_0}^\infty k_f(r)\,dr)\ge H_{\tilde{f}}(r_0)/H_{\tilde{f}}(\infty)$,
 which shrinks each boundary radius $\sqrt{1-(H_f(r_0)/H_f(\infty))^2|\hat{n}_{0,\perp}|^2}$
 in Proposition~\ref{prop:qubit-boundary} and~\eqref{eq:matching-region}.
 \end{proof}
 
 \section{Conclusion and open problems}\label{sec:conclusion}
-Two mechanisms govern quantum exponential families for Petz monotone metrics:
-the ambient determinant identity~\eqref{eq:log-det-identity}, which turns any
-local integral patch into a global embedded fiber with a unique determinant
-center, and the moving-frame two-gap kernel~\eqref{eq:C-kernel}, which exposes
-the derivative $h'(r)$ once a system has three levels. Together they collapse
-finite-dimensional Lie closure, universal every-state integrability, and
-existence of a single commuting qutrit leaf into one equivalence
-(Theorem~\ref{thm:single-witness}), classify fixed commuting qutrit scores
-across all faithful states (Theorem~\ref{thm:all-state-qutrit}), and pair with
-the power-metric Lie-triple-system and Loewner--Brouwer structure
-(Theorems~\ref{thm:power-classification}--\ref{thm:power-coverage}) and the
-qutrit holonomy and Kubo--Ando boundary formulas
-(Corollaries~\ref{cor:holonomy-tomography} and~\ref{cor:kubo-ando-boundary}).
+In log coordinates every score field is $g(\operatorname{ad}_L)A$, and every bracket is
+the field of one further score, whose weights measure how far $b(r)=(e^r-1)/f(e^r)$ is
+from being additive. BKM is the additive case and the power family is the case of the
+$\tanh$ addition law. On two levels the bracket score never leaves $P$, so every qubit score space
+integrates. On three levels it can, and one qutrit leaf decides the metric
+(Theorem~\ref{thm:single-witness}).
+
+Two further mechanisms turn this local formula into classifications. The determinant
+retraction extends any local leaf to a global one and supplies a center at which to test it
+(Theorems~\ref{thm:global-det-retraction} and~\ref{thm:all-state-qutrit}). The flow to
+infinity aligns a leaf with any of its scores, which gives the matching criterion for
+diagonal scores and the Lie triple criterion for all others
+(Theorems~\ref{thm:matching-converse} and~\ref{thm:lie-triple}). The second mechanism needs
+$k$ to have a divergent integral, or $f(0^+)>0$, and the remaining questions lie beyond
+that range.
 
 Three concrete problems remain open:
 \begin{enumerate}
@@ -1732,17 +1955,22 @@ Three concrete problems remain open:
       such as the harmonic mean, does every connected coherence component of
       size at least $4$ obstruct local integrability of diagonal scores $F_P$?
       Theorem~\ref{thm:matching-converse} settles the divergent case, and
-      Theorem~\ref{thm:higher-n-regular} reduces the rest to ruling out a connected leaf on which $\det M\equiv 0$
-      everywhere on the simple-spectrum locus
-      ($1\le\operatorname{rank}(ds|_L)\le n-2$, for $n\ge 4$).
+      Theorem~\ref{thm:higher-n-regular} reduces the rest to ruling out a
+      connected leaf on which $\det M\equiv 0$ everywhere on the simple-spectrum locus
+      ($1\le\operatorname{rank}(ds|_\Lambda)\le n-2$, for $n\ge 4$).
 \item \emph{Detection length at singular frames.} Theorem~\ref{thm:exact-length}
       gives the exact first Lie-bracket escape length on regular irreducible
       qutrit frames. Determining the exact length at repeated-eigenvalue or
       singular-$M$ non-block points (where non-existence is already settled by
       Theorem~\ref{thm:all-state-qutrit}) remains open.
-\item \emph{Pointwise noncommuting classification.} Outside BKM and the power
-      family, which isolated pairs $(\rho,P)$ with noncommuting $P$ admit a
-      local integral leaf?
+\item \emph{Pointwise noncommuting classification.} Let $n\ge3$. Outside
+      BKM and the power family, which pairs $(\rho,P)$ with $P$ noncommuting and
+      proper admit a local integral leaf? For every $f$,
+      Corollary~\ref{cor:universal-leaves} supplies the leaves through states
+      commuting with $P$ when $P$ is a Lie triple system. When $f(0^+)>0$,
+      Theorem~\ref{thm:lie-triple} shows that no other $P$ integrates anywhere,
+      and the states off these leaves remain open. When $f(0^+)=0$ it is also open
+      which $P$ integrate at some state.
 \end{enumerate}
 
 \input{references}
