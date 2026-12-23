@@ -22,6 +22,14 @@
     [
       "thm:all-state-qutrit",
       "Outside the power family, commuting qutrit scores integrate if and only if the state lies in one of the three block slices."
+    ],
+    [
+      "thm:power-classification",
+      "For every power metric f_q (0 < q <= 1), arbitrary-dimensional leaves are classified by Lie-triple-system closure and a Sylvester condition, with q-independent spectrahedral centres."
+    ],
+    [
+      "thm:power-coverage",
+      "Every power-metric exponential family covers the full interior of the quantum convex support, with an explicit score-magnitude bound via a Loewner and Brouwer argument."
     ]
   ],
   "matters": [

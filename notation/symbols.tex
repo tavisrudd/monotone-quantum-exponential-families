@@ -27,13 +27,9 @@
   {Determinant retraction}{Real-analytic map $\mathcal{S}_n\to\mathcal{B}$}
   {Inward radial retraction sending each state to the unique zero-expectation determinant maximizer on its fiber.}
   {}{paper-start}
-\ReaderSymbol{paper-start}{E_{11}}
-  {First diagonal projector}{Matrix unit}
-  {Diagonal matrix unit with $1$ in entry $(1,1)$ (taken modulo scalars as a score).}
-  {}{paper-start}
-\ReaderSymbol{paper-start}{E_{22}}
-  {Second diagonal projector}{Matrix unit}
-  {Diagonal matrix unit with $1$ in entry $(2,2)$ (taken modulo scalars as a score).}
+\ReaderSymbol{paper-start}{f_0}
+  {BKM operator monotone function}{Function $(0,\infty)\to(0,\infty)$}
+  {The Bogoliubov--Kubo--Mori function $f_0(t)=(t-1)/\log t$ (the $q=0$ endpoint of $f_q$).}
   {}{paper-start}
 \ReaderSymbol{paper-start}{f_q}
   {Power monotone family}{One-parameter family of functions}
@@ -52,10 +48,17 @@
 \ReaderUse{sec:intro}{paper-start}{F_P}
 \ReaderUse{sec:intro}{paper-start}{\rho}
 \ReaderUse{sec:intro}{paper-start}{c}
-\ReaderUse{sec:intro}{paper-start}{E_{11}}
-\ReaderUse{sec:intro}{paper-start}{E_{22}}
+\ReaderUse{sec:intro}{paper-start}{f_0}
 \ReaderUse{sec:intro}{paper-start}{f_q}
 \ReaderUse{sec:intro}{paper-start}{q}
+\ReaderSymbol{sec:intro}{E_{11}}
+  {First diagonal projector}{Matrix unit}
+  {Diagonal matrix unit with $1$ in entry $(1,1)$ (taken modulo scalars as a score).}
+  {}{sec:intro}
+\ReaderSymbol{sec:intro}{E_{22}}
+  {Second diagonal projector}{Matrix unit}
+  {Diagonal matrix unit with $1$ in entry $(2,2)$ (taken modulo scalars as a score).}
+  {}{sec:intro}
 \ReaderSymbol{sec:intro}{f}
   {Operator monotone function}{Function $(0,\infty)\to(0,\infty)$}
   {Normalized symmetric operator monotone function satisfying $f(1)=1$ and $t f(1/t)=f(t)$.}
@@ -155,10 +158,6 @@
 \ReaderSymbol{sec:intro}{T^{(f)}}
   {Torsion tensor}{Tensor field on $\mathcal{S}_n$}
   {Torsion of $\nabla^{(f)}$, given on parallel fields by $T^{(f)}(F_A,F_B)=-[F_A,F_B]$.}
-  {}{sec:intro}
-\ReaderSymbol{sec:intro}{f_0}
-  {BKM function}{Operator monotone function}
-  {Logarithmic mean $f_0(t)=(t-1)/\log t$ defining the Bogoliubov--Kubo--Mori metric.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{f_{1/2}}
   {Wigner--Yanase function}{Operator monotone function}
@@ -359,8 +358,8 @@
 \ReaderUse{sec:two-gap}{paper-start}{F_P}
 \ReaderUse{sec:two-gap}{paper-start}{F_A}
 \ReaderUse{sec:two-gap}{paper-start}{\rho}
-\ReaderUse{sec:two-gap}{paper-start}{E_{11}}
-\ReaderUse{sec:two-gap}{paper-start}{E_{22}}
+\ReaderUse{sec:two-gap}{sec:intro}{E_{11}}
+\ReaderUse{sec:two-gap}{sec:intro}{E_{22}}
 \ReaderUse{sec:two-gap}{sec:intro}{\mathcal{S}_n}
 \ReaderUse{sec:two-gap}{sec:intro}{J_\rho}
 \ReaderUse{sec:two-gap}{sec:intro}{A}
@@ -370,7 +369,7 @@
   {Scalar function $G(t)=g(2\sqrt{1+t^2})$ arising in the noncommuting qubit example.}
   {}{sec:two-gap}
 \ReaderUse{sec:two-gap}{sec:intro}{I}
-\ReaderUse{sec:two-gap}{sec:intro}{f_0}
+\ReaderUse{sec:two-gap}{paper-start}{f_0}
 \ReaderUse{sec:two-gap}{sec:intro}{i}
 \ReaderUse{sec:two-gap}{sec:intro}{a}
 \ReaderUse{sec:two-gap}{sec:intro}{\lambda_i}
@@ -559,8 +558,8 @@
   {Spectral multiplier $g(r)=r k(r)$ representing $F_A$ in traceless log coordinates.}
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{\alpha}
-  {Linear Loewner weight}{Nonnegative real number}
-  {Coefficient of $1+t$ in L\"owner's integral representation of $f$.}
+  {Linear Loewner weight or scalar multiple}{Real number}
+  {Nonnegative coefficient of $1+t$ in L\"owner's integral representation of $f$, or scalar coefficient $\alpha$ in $[D,S]=\{H,S\}+\alpha S$ in Remark~\ref{rem:prior-corollaries}.}
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{\mu}
   {Loewner measure}{Finite positive Borel measure}
@@ -580,14 +579,14 @@
 \ReaderUse{sec:qutrit}{paper-start}{F_P}
 \ReaderUse{sec:qutrit}{paper-start}{F_A}
 \ReaderUse{sec:qutrit}{paper-start}{\rho}
-\ReaderUse{sec:qutrit}{paper-start}{E_{11}}
-\ReaderUse{sec:qutrit}{paper-start}{E_{22}}
+\ReaderUse{sec:qutrit}{sec:intro}{E_{11}}
+\ReaderUse{sec:qutrit}{sec:intro}{E_{22}}
 \ReaderUse{sec:qutrit}{sec:intro}{I}
 \ReaderSymbol{sec:qutrit}{G}
   {Metric Gram matrix}{Positive definite $d\times d$ matrix}
   {Jacobian $du\,F$ with entries $g_f(F_{A_i},F_{A_j})$.}
   {}{sec:intro}
-\ReaderUse{sec:qutrit}{sec:intro}{f_0}
+\ReaderUse{sec:qutrit}{paper-start}{f_0}
 \ReaderUse{sec:qutrit}{sec:intro}{\rho_*}
 \ReaderUse{sec:qutrit}{sec:intro}{i}
 \ReaderUse{sec:qutrit}{sec:intro}{m}
@@ -992,12 +991,10 @@
 \ReaderUse{sec:noncommuting}{paper-start}{F_P}
 \ReaderUse{sec:noncommuting}{paper-start}{F_A}
 \ReaderUse{sec:noncommuting}{paper-start}{\rho}
-\ReaderUse{sec:noncommuting}{paper-start}{E_{11}}
+\ReaderUse{sec:noncommuting}{sec:intro}{E_{11}}
 \ReaderUse{sec:noncommuting}{sec:intro}{A}
-\ReaderUse{sec:noncommuting}{sec:two-gap}{B}
-\ReaderUse{sec:noncommuting}{sec:intro}{F_B}
 \ReaderUse{sec:noncommuting}{sec:intro}{I}
-\ReaderUse{sec:noncommuting}{sec:intro}{f_0}
+\ReaderUse{sec:noncommuting}{paper-start}{f_0}
 \ReaderUse{sec:noncommuting}{sec:intro}{i}
 \ReaderUse{sec:noncommuting}{sec:intro}{j}
 \ReaderUse{sec:noncommuting}{sec:intro}{\nabla^{(f)}}
@@ -1006,19 +1003,11 @@
 \ReaderUse{sec:noncommuting}{sec:two-gap}{s_j}
 \ReaderSymbol{sec:noncommuting}{S}
   {Powered state}{Positive definite matrix}
-  {Matrix $\rho^q$ in the power-family congruence $\rho^q\propto e^W C e^W$.}
-  {}{sec:noncommuting}
-\ReaderSymbol{sec:noncommuting}{S_0}
-  {Initial powered state}{Positive definite matrix}
-  {Base matrix $S_0=\rho_0^q$ along the power congruence orbit.}
+  {Matrix $\rho^q$ in the power-family ray lift and congruence action.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{G}
-  {Congruence subgroup}{Closed subgroup of $\mathrm{SL}(n,\mathbb{C})$}
-  {Lie subgroup of $\mathrm{SL}(n,\mathbb{C})$ acting by congruence on powered states in Proposition~\ref{prop:two-exponents}.}
-  {}{sec:noncommuting}
-\ReaderSymbol{sec:noncommuting}{W_m}
-  {Orbit generator sequence}{Traceless Hermitian matrix in $P$}
-  {The $m$-th score matrix along a sequence in $P$ in Proposition~\ref{prop:two-exponents}.}
+  {Congruence subgroup}{Subgroup of $\mathrm{SL}(n,\mathbb{C})$}
+  {Connected Lie subgroup $\langle\exp(P\oplus K)\rangle\subset\mathrm{SL}(n,\mathbb{C})$ acting by congruence on powered states.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{e_s}
   {Symmetric spin-one basis vector}{Unit vector in $\mathbb{C}^3$}
@@ -1032,13 +1021,9 @@
   {Antisymmetric spin-one basis vector}{Unit vector in $\mathbb{C}^3$}
   {Third orthonormal basis vector in the $n=3$ sharpness construction.}
   {}{sec:noncommuting}
-\ReaderSymbol{sec:noncommuting}{H_0}
-  {Cartan element}{Traceless Hermitian matrix}
-  {Cartan element of $\mathfrak{sl}(2,\mathbb{C})$ in Proposition~\ref{prop:two-exponents}.}
-  {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{K}
-  {Compact circle subgroup}{Compact subgroup of $G$}
-  {One-parameter compact subgroup $\exp(\mathbb{R}D)$ generated by $D=[A,B]$.}
+  {Score commutator algebra}{Subspace of $\mathfrak{su}(n)$}
+  {Real span $\mathrm{span}_{\mathbb{R}}[P,P]\subset\mathfrak{su}(n)$ of commutators of scores in $P$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{y_\perp}
   {Transverse linearized coordinate}{Vector in $P^\perp \subset \mathbb{R}^3$}
@@ -1053,20 +1038,24 @@
   {Unit direction vector $\hat{n}=x/r$ of the log-Bloch vector in Proposition~\ref{prop:qubit-boundary}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{k}
-  {Spectral kernel or compact circle element}{Odd function or element of $K$}
-  {Odd spectral kernel $k(r)=f(e^r)/(e^r-1)$, or element $k\in K=\exp(\mathbb{R}D)$ in Proposition~\ref{prop:two-exponents}.}
+  {Spectral kernel or compact subgroup element}{Odd function or matrix in $K_0$}
+  {Odd spectral kernel $k(r)=f(e^r)/(e^r-1)$, or element $k\in K_0=\langle\exp(K)\rangle\subset SU(n)$ in Theorem~\ref{thm:power-classification}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{g}
-  {Log-coordinate multiplier or group element}{Even function or matrix in $G$}
-  {Spectral multiplier $g(r)=rk(r)$, or group element $g\in G\subset\mathrm{SL}(n,\mathbb{C})$ in Proposition~\ref{prop:two-exponents}.}
+  {Log-coordinate multiplier or group element}{Even function or matrix in $GL(n,\mathbb{C})$}
+  {Spectral multiplier $g(r)=rk(r)$, or congruence group element $g\in GL(n,\mathbb{C})$ or $G$ in Theorem~\ref{thm:power-classification}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{b}
-  {Reciprocal spectral kernel}{Odd function $1/k$}
-  {Function $b(r)=1/k(r)$ satisfying $b'=1-hb^2$ in general (and $b'=1-cb^2$ under constant curvature $h\equiv c$).}
+  {Reciprocal kernel or faithful base state}{Odd function $1/k$ or state in $\mathcal{S}_n$}
+  {Function $b(r)=1/k(r)$ in Proposition~\ref{prop:bkm-noncommuting} and Corollary~\ref{cor:holonomy-tomography}, or faithful base state / determinant-maximizing centre $b\in\mathcal{S}_n$ in Theorems~\ref{thm:power-classification}--\ref{thm:power-coverage}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{H}
-  {Hermitian score or qubit radial function}{Matrix in $P$ or increasing function}
-  {Hermitian score $H\in P$ in Propositions~\ref{prop:bkm-noncommuting} and~\ref{prop:two-exponents}, or qubit radial function $H(r)$ in Proposition~\ref{prop:qubit-boundary}.}
+  {Hermitian score, shifted matrix, or radial function}{Matrix or increasing function}
+  {Score $H\in P$ (Proposition~\ref{prop:bkm-noncommuting}), traceless Hermitian $H\in\mathrm{Herm}_0(n)$ (Theorem~\ref{thm:power-classification}), shifted positive semidefinite matrix $H=\lambda I-A\succeq 0$ (Theorem~\ref{thm:power-coverage}), or qubit radial coordinate $H(r)$ (Proposition~\ref{prop:qubit-boundary}).}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{B}
+  {Second score, active block, powered centre, or ball}{Matrix or Euclidean ball}
+  {Active $2\times 2$ block $B$ (Corollary~\ref{cor:holonomy-tomography}), powered centre $B=b^q$ (Theorem~\ref{thm:power-classification}), Euclidean ball $\overline{B}(u_*,\delta)$ (Theorem~\ref{thm:power-coverage}), or second orthonormal score $B\in P$ (Proposition~\ref{prop:two-exponents}).}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{V}
   {Fixed tangent plane}{Two-dimensional subspace of $T_\rho\mathcal{S}_3$}
@@ -1093,16 +1082,16 @@
   {Coordinate $\log(xy/z^2)$ in Proposition~\ref{prop:bkm-noncommuting}, orbit parameter in Proposition~\ref{prop:two-exponents}, or argument $t\in(0,1/2)$ of $f(t)$ in Proposition~\ref{prop:qubit-boundary}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{D}
-  {Score commutator}{Skew-Hermitian matrix}
-  {Commutator $[A,B]$ of an orthonormal basis of $P$ in Proposition~\ref{prop:two-exponents}.}
+  {Score commutator}{Skew-Hermitian matrix in $K$}
+  {Skew-Hermitian commutator element $D\in K=\mathrm{span}_{\mathbb{R}}[P,P]$ (Theorem~\ref{thm:power-classification}), or $D=[A,B]$ for an orthonormal basis of $P$ (Proposition~\ref{prop:two-exponents}).}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{d}
-  {Squared norm, section offset, or differential}{Positive real number, vector, or operator}
-  {Norm $\|D\|^2$ in Proposition~\ref{prop:two-exponents}, transverse offset $y_\perp=d$ in Proposition~\ref{prop:qubit-boundary}, or exterior differential $d$.}
+  {Score dimension, squared norm, offset, or differential}{Integer, real number, vector, or operator}
+  {Score-space dimension $d=\dim P$ (Theorems~\ref{thm:power-classification}--\ref{thm:power-coverage}), norm $\|D\|^2$ (Proposition~\ref{prop:two-exponents}), transverse offset $y_\perp=d$ (Proposition~\ref{prop:qubit-boundary}), or exterior differential $d$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{L}
-  {Matrix logarithm or ray vector field}{Hermitian matrix or vector field}
-  {Matrix $\log\rho$ in Proposition~\ref{prop:two-exponents}; with subscript $A$, the ray vector field $L_A(S)=\frac{q}{2}\{A,S\}$.}
+  {Integral leaf, matrix logarithm, or ray field}{Submanifold, Hermitian matrix, or vector field}
+  {Maximal integral leaf $L$ (Theorem~\ref{thm:power-coverage}), matrix $\log\rho$ (Proposition~\ref{prop:two-exponents}), or with subscript $A$, the ray vector field $L_A([S])=\frac{q}{2}\{A,S\}$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{H_q}
   {Hyperbolic commutator filter}{Hermitian matrix}
@@ -1146,7 +1135,119 @@
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{s}
   {Integration variable}{Positive real number}
-  {Dummy integration variable in $H(r)$ and the divergence test.}
+  {Dummy integration variable in $H(r)$, the Kubo--Ando representation, and the divergence test.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\mathcal{M}_3}
+  {Real block qutrit slice}{Three-dimensional manifold}
+  {The real symmetric $(2\oplus 1)$-block qutrit slice in $\mathcal{S}_3$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{r_1}
+  {Lower radial endpoint}{Positive real number}
+  {Lower log-gap endpoint of the holonomy rectangle $[r_1,r_2]\times[\varphi_1,\varphi_2]$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{r_2}
+  {Upper radial endpoint}{Positive real number}
+  {Upper log-gap endpoint of the holonomy rectangle $[r_1,r_2]\times[\varphi_1,\varphi_2]$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\varphi_1}
+  {Initial angle endpoint}{Real angle}
+  {First angular endpoint of the holonomy rectangle $[r_1,r_2]\times[\varphi_1,\varphi_2]$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\varphi_2}
+  {Final angle endpoint}{Real angle}
+  {Second angular endpoint of the holonomy rectangle $[r_1,r_2]\times[\varphi_1,\varphi_2]$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\Delta t}
+  {Spectator-level holonomy}{Real number}
+  {Net shift in the spectator coordinate $t=\log(xy/z^2)$ around a closed rectangular loop in $(r,\varphi)$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{H_D}
+  {Sylvester commutator score}{Traceless Hermitian matrix}
+  {Unique solution in $\mathrm{Herm}_0(n)$ of the Sylvester equation $H_D S+SH_D=[D,S]$ for $D\in K$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\mathcal{C}_{\mathrm{ctr}}(P)}
+  {Admissible centre spectrahedron}{Open convex subset of $\mathcal{S}_n$}
+  {The $q$-independent set $\{b\in\mathcal{S}_n:[K,b]=0,\ u(b)=0\}$ of determinant-maximizing centres of power-metric $F_P$-leaves.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{c_q}
+  {Power-metric determinant retraction}{Real-analytic map $\mathcal{S}_n\to\mathcal{B}$}
+  {The ambient determinant retraction of Theorem~\ref{thm:global-det-retraction} specialized to the power metric $f_q$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{L_q}
+  {Maximal power-metric leaf}{Embedded submanifold of $\mathcal{S}_n$}
+  {The maximal integral leaf $c_q^{-1}(b)$ of $F_P$ under the power metric $f_q$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\rho_A}
+  {Constant-score power state}{Faithful density matrix}
+  {Normalized state $(e^{qA/2}b^q e^{qA/2})^{1/q}/\operatorname{Tr}((e^{qA/2}b^q e^{qA/2})^{1/q})$ reached along $F_A$ from $b$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\xi_X}
+  {Congruence fundamental field}{Vector field on positive cone}
+  {Infinitesimal generator $\xi_X(S)=XS+SX^*$ of the left congruence action $g\cdot[S]=[gSg^*]$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\theta}
+  {Cartan involution}{Lie algebra involution}
+  {The involution $\theta(X)=-X^*$ on $\mathfrak{sl}(n,\mathbb{C})$ decomposing $\mathfrak{g}=P\oplus K$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{K_0}
+  {Compact commutator subgroup}{Subgroup of $SU(n)$}
+  {Connected subgroup $\langle\exp(K)\rangle\subset SU(n)$ stabilizing $[b^q]$ in the Cartan factorization $G=\exp(P)K_0$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{G_{[B]}}
+  {Ray stabilizer}{Subgroup of $G$}
+  {Stabilizer of the positive ray $[B]=[b^q]$ in $G=\langle\exp(P\oplus K)\rangle$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\mathcal{C}_P}
+  {Quantum convex support}{Compact convex body in $\mathbb{R}^d$}
+  {Set $\{u(\rho):\rho\succeq 0,\ \operatorname{Tr}\rho=1\}$ of physically admissible expectation vectors for $P$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\kappa}
+  {Spectral condition number}{Real number $\ge 1$}
+  {Ratio $\kappa(b)=\lambda_{\max}(b)/\lambda_{\min}(b)$ of extreme eigenvalues of a faithful state $b$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{b_{\max}}
+  {Largest eigenvalue of base state}{Positive real number}
+  {Maximum eigenvalue $\lambda_{\max}(b)$ of the base state $b\in\mathcal{S}_n$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{b_{\min}}
+  {Smallest eigenvalue of base state}{Positive real number}
+  {Minimum eigenvalue $\lambda_{\min}(b)$ of the base state $b\in\mathcal{S}_n$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{u_*}
+  {Target expectation vector}{Vector in $\operatorname{int}\mathcal{C}_P$}
+  {Prescribed interior expectation vector reached by $u(\rho_{A(v)})=u_*$ in Theorem~\ref{thm:power-coverage}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\delta}
+  {Interior margin radius}{Positive real number}
+  {Radius of a closed Euclidean ball $\overline{B}(u_*,\delta)$ contained in the quantum convex support $\mathcal{C}_P$.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{B_R}
+  {Euclidean score ball}{Open Euclidean ball in $\mathbb{R}^d$}
+  {Ball $\{v\in\mathbb{R}^d:\|v\|<R\}$ used in the Brouwer fixed-point step of Theorem~\ref{thm:power-coverage}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\mu}
+  {Eigenvalue or Kubo--Ando measure}{Positive real number or probability measure}
+  {Eigenvalue $\mu\in(0,b_{\max}^q]$ of $M$ (Theorem~\ref{thm:power-coverage}), or unique symmetric probability measure on $[0,1]$ representing $f(t)=\int_0^1 \frac{t}{s+(1-s)t}\,d\mu(s)$ (Corollary~\ref{cor:kubo-ando-boundary}).}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{H_f}
+  {Metric-indexed radial coordinate}{Function $[0,\infty)\to[0,\infty)$}
+  {The qubit radial diffeomorphism coordinate $H(r)$ of~\eqref{eq:H-radial} with metric $f$ indicated explicitly.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{k_f}
+  {Metric-indexed angular kernel}{Function $(0,\infty)\to(0,\infty)$}
+  {The kernel $k(r)=f(e^{-r})/(1-e^{-r})$ with operator monotone function $f$ indicated explicitly.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\tilde{f}}
+  {Dominant operator monotone function}{Function $(0,\infty)\to(0,\infty)$}
+  {Normalized symmetric operator monotone function satisfying $f\le\tilde{f}$ pointwise on $(0,1]$ in Corollary~\ref{cor:kubo-ando-boundary}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\rho_0}
+  {Shared initial state}{Faithful density matrix}
+  {Common initial state compared across metrics $f\le\tilde{f}$ in Corollary~\ref{cor:kubo-ando-boundary}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{r_0}
+  {Initial log gap}{Nonnegative real number}
+  {Active-block log eigenvalue gap of the shared initial state $\rho_0$ in Corollary~\ref{cor:kubo-ando-boundary}.}
   {}{sec:noncommuting}
 
 % sec:conclusion

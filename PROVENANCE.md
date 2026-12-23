@@ -1,7 +1,7 @@
 # Export provenance
 
 - Public repository: `https://github.com/tavisrudd/monotone-quantum-exponential-families`
-- Exported-content SHA-256: `7798c598c669093364a4bc296732080819e8914183ad4b4925a49faf5fde671c`
+- Exported-content SHA-256: `f780b41d41a58e8256b5d934becc77a831f8131f48c94f2dd81bac15f6054f8e`
 - Export method: deterministic, content-addressed source materialization.
 - File hashes are recorded in `export-manifest.json`; the public Git commit is the repository's own `git rev-parse HEAD`.
 not part of this public provenance record.

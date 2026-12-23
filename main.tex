@@ -27,7 +27,7 @@ pdfkeywords={quantum information geometry, monotone metrics, quantum exponential
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 \input{reader-annotations}
-\title{A Single Commuting Qutrit Leaf Characterizes Power Monotone Metrics and Global Quantum Exponential Families}
+\title{Quantum Exponential Families for Petz Monotone Metrics: Universal Classification, Power Leaves, and Single-Qutrit Obstructions}
 \author{Tavis Rudd}
 \date{December 2026}
 \begin{document}
@@ -36,30 +36,36 @@ pdfkeywords={quantum information geometry, monotone metrics, quantum exponential
 On the manifold of faithful $n\times n$ density matrices, a normalized symmetric
 Petz monotone metric $g_f$ and the mixture connection induce a dual connection
 whose parallel vector fields are the metric gradients $F_A$ of linear
-expectation values. We study when the distribution $F_P$ of a fixed subspace $P$
-of Hermitian scores modulo scalars integrates to a local or global autoparallel
-submanifold, that is, a quantum exponential family. We prove three main results.
-First, for every symmetric Petz monotone metric and every score subspace $P$, an
-ambient inward radial flow (strictly increasing $\log\det(\rho)$ whenever
-$u(\rho)\neq 0$) defines an analytic retraction $c$ onto the zero-expectation
-slice; any local integral patch of $F_P$ extends uniquely to its entire
-$c$-fiber, which is an embedded, relatively closed maximal leaf carrying global
-expectation coordinates and a unique determinant maximizer at $c(\rho)$.
-Second, existence of a single local integral surface for the two commuting
-qutrit scores $E_{11},E_{22}$ at one explicit state characterizes the
-Bogoliubov--Kubo--Mori and power family $f_q$ ($0\le q\le 1$), and is
-simultaneously equivalent to finite-dimensional Lie closure of all expectation
-gradients in any dimension $n\ge 2$ and to every-state integrability of some
-proper score subspace of dimension at least two in some dimension $n\ge 3$. Third, for fixed commuting qutrit scores outside
-this family, a local leaf exists at a faithful state if and only if the state
-lies in one of the three block slices, while on regular irreducible frames the
-exact first Lie-bracket escape length realizes every integer at least two at
-one fixed witness. We also establish matching-graph global leaves with convex
-expectation regions, open-dense simple spectrum in all dimensions $n\ge 2$
-(with open-dense zero-free eigenframes on every connected-coherence
-diagonal-score leaf), an unconditional higher-dimensional regular obstruction
-for all $n\ge 3$, a single noncommuting qutrit characterization of the
-Bogoliubov--Kubo--Mori metric, and two-exponent rigidity across power metrics.
+expectation values. We classify when the distribution $F_P$ of a fixed subspace
+$P$ of Hermitian scores modulo scalars integrates to a local or global
+autoparallel submanifold, that is, a quantum exponential family. For $n=2$,
+every score subspace integrates at every state for every Petz metric; for
+$n\ge 3$, universal every-state integrability splits into an exact trichotomy:
+every subspace for the Bogoliubov--Kubo--Mori (BKM) metric $f_0$, precisely the
+commuting subspaces and the full space for the power family $f_q$
+($0<q\le 1$), and only trivial, one-dimensional, and full subspaces for every
+other Petz metric. We prove that this boundary is detected by a single local
+commuting qutrit leaf at one explicit state and is simultaneously equivalent to
+finite-dimensional Lie closure of all expectation gradients in any dimension
+$n\ge 2$. For every Petz metric and every score space, an ambient inward radial
+flow strictly increasing $\log\det(\rho)$ defines an analytic retraction $c$
+onto the zero-expectation slice; any local integral patch extends uniquely to
+its entire $c$-fiber, which is an embedded, relatively closed maximal leaf with
+global expectation coordinates and a unique determinant maximizer at $c(\rho)$.
+For fixed commuting qutrit scores outside $\{f_q:0\le q\le 1\}$, a leaf exists
+at a state if and only if its coherence graph is disconnected, while on regular
+irreducible frames the first Lie-bracket escape length realizes every integer
+at least two at one fixed witness, defeating every uniform deterministic finite
+adaptive jet oracle. For the power family $f_q$ ($0<q\le 1$), we classify all
+leaves of arbitrary dimension via a Lie-triple-system and Sylvester criterion
+whose determinant-maximizing centres form a $q$-independent spectrahedron, and
+prove that every power-metric leaf covers the full interior of the quantum
+convex support with an explicit score-magnitude bound. We also establish
+matching-graph global leaves, an unconditional higher-dimensional regular
+obstruction for all $n\ge 3$, an exact qutrit holonomy and 3D block-slice
+controllability dichotomy (with metric tomography inversion), two-exponent
+rigidity across power metrics, and a Kubo--Ando logarithmic-moment formula and
+pointwise inclusion ordering for accessible expectation boundaries.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -277,11 +283,16 @@ spectrum is open and dense on every diagonal-score leaf for all $n\ge 2$
 eigenframes are open and dense on every connected-coherence leaf
 (Lemma~\ref{lem:zero-free-dense}), and deduce an unconditional regular
 connected-coherence obstruction for all $n\ge 3$
-(Theorem~\ref{thm:higher-n-regular}). Section~\ref{sec:noncommuting} collects three
-noncommuting companions: a single noncommuting qutrit plane isolating BKM alone,
-two-exponent rigidity for a fixed score plane across power metrics, and the
-exact qubit expectation boundary. Section~\ref{sec:conclusion} states open
-problems.
+(Theorem~\ref{thm:higher-n-regular}). Section~\ref{sec:noncommuting} develops
+the noncommuting and power-metric theory: a single noncommuting qutrit plane
+isolating BKM together with its exact rectangular holonomy, 3D block-slice
+controllability dichotomy, and metric tomography inversion; an
+arbitrary-dimensional finite classification of power-metric leaves and
+$q$-independent determinant-maximizing centres; full convex expectation coverage
+with an explicit score-magnitude bound; two-exponent rigidity across power
+metrics; and the exact qubit expectation boundary together with its
+Kubo--Ando logarithmic-moment formula and pointwise metric ordering.
+Section~\ref{sec:conclusion} states three remaining open problems.
 
 \section{Ambient determinant retraction and global leaves}\label{sec:global}
 \ReaderFocus{thm:global-det-retraction}
@@ -544,8 +555,10 @@ rows have nonzero triangle area. Rotating those three rows by $U$
 in~\eqref{eq:witness-state} and assigning arbitrary distinct eigenvalues on
 this $3\times 3$ block makes any $C\in P$ with $s_1'=s_2'=s_3'=0$ scalar on
 those three rows (by invertibility of the $3\times 3$ block of $M$), hence
-$(F_C(\rho))_{12}=0$, forcing $T_{12}(\rho)=0$ and therefore
-$C(x,y)+h(x+y)=0$ on an open set of block gaps; thus $f=f_q$ ($0\le q\le 1$). If $P$ is noncommuting and $f\neq f_0$, choose $r>0$
+$(F_C(\rho))_{12}=0$, forcing $T_{12}(\rho)=0$; because the $l=3$ minor
+$A_{13}B_{32}-B_{13}A_{32}$ is proportional to the nonzero triangle area times
+the $(E_{11},E_{22})$ minor $-4/27$, this forces $C(x,y)+h(x+y)=0$ on an open
+set of block gaps, so $f=f_q$ ($0\le q\le 1$). If $P$ is noncommuting and $f\neq f_0$, choose $r>0$
 with $h(r)\neq 0$ and evaluate~\eqref{eq:two-eval-bracket} at the
 two-eigenvalue state $\rho\propto\exp(r Q)$ for any rank-one orthogonal
 projector $Q$. Inverting $J_\rho$ divides the off-block commutator by the
@@ -596,9 +609,10 @@ classical results directly:
       traceless real symmetric matrices, $[P,P]=\mathfrak{so}(n)$ (via
       $[E_{ii}-E_{jj},E_{ij}+E_{ji}]=2(E_{ij}-E_{ji})$) and $P$ is triple
       closed. Passing to $S=\rho^q=Q+\mathrm{i}R$ ($Q>0$ real symmetric, $R$
-      real skew), pair-bracket tangency requires that for every
-      $D\in\mathfrak{so}(n)$ there exists real symmetric $H$ with
-      $[D,S]=\{H,S\}$ (and $\operatorname{Tr}(H)=0$ by pairing with $S^{-1}$).
+      real skew), pair-bracket tangency $[D,S]=\{H,S\}+\alpha S$ ($H\in P$)
+      forces $\alpha=0$ by pairing with $S^{-1}$, so for every
+      $D\in\mathfrak{so}(n)$ there exists traceless real symmetric $H$ with
+      $[D,S]=\{H,S\}$.
       Setting $U=D-H$ gives $UQ+QU^T=0$ and $UR+RU^T=0$. The Lyapunov operator
       $H\mapsto\{H,Q\}$ is invertible on real symmetric matrices, so
       $D\mapsto W=Q^{-1/2}UQ^{1/2}$ is a linear isomorphism onto
@@ -1097,11 +1111,12 @@ vanishes on $\{1,\ldots,n\}\setminus B_r$, contradicting that $U$ is zero-free.
 \end{proof}
 \proves{thm:higher-n-regular}\uses{lem:zero-free-dense,lem:two-gap-bracket,thm:single-witness,eq:power-family}
 
-\section{Noncommuting companions and qubit boundaries}\label{sec:noncommuting}
+\section{Noncommuting theory, power leaves, and operator-mean boundaries}\label{sec:noncommuting}
 \ReaderFocus{prop:bkm-noncommuting}
-We record three sharp companion results that separate BKM from the power
-family, compare power exponents at a fixed score plane, and determine the exact
-expectation boundary for qubits.
+We now develop the noncommuting qutrit holonomy and controllability dichotomy,
+the arbitrary-dimensional classification and full expectation coverage of
+power-metric leaves, two-exponent rigidity across power metrics, and the
+Kubo--Ando representation of accessible expectation boundaries.
 
 \begin{proposition}[Single noncommuting qutrit plane isolates BKM]\label{prop:bkm-noncommuting}
 \uses{eq:score-field,eq:k-h-def}
@@ -1133,6 +1148,217 @@ $\varphi=0$ equals $\frac{k'+k^2}{k}Y\in V$, so normal torsion vanishes at
 $\rho$ (and curvature vanishes everywhere since $\nabla^{(f)}$ is flat).
 \end{proof}
 
+\begin{corollary}[Qutrit holonomy, block-slice controllability, and metric tomography]\label{cor:holonomy-tomography}
+\uses{prop:bkm-noncommuting,eq:k-h-def}
+On the three-dimensional real symmetric $(2\oplus 1)$-block qutrit slice
+$\mathcal{M}_3$ with score plane $P=\mathrm{span}\{E_{11},E_{12}+E_{21}\}$
+(modulo scalars) and nondegenerate coordinates $(t,r,\varphi)$ ($r>0$) from
+Proposition~\ref{prop:bkm-noncommuting}:
+\begin{enumerate}
+\item Integrating $dt=\cos\varphi\,dr-b(r)\sin\varphi\,d\varphi$ around the
+      positively oriented rectangle $[r_1,r_2]\times[\varphi_1,\varphi_2]$
+      ($0<r_1<r_2$) produces the exact spectator-level holonomy
+      \begin{equation}\label{eq:holonomy}
+       \Delta t
+       = \bigl[r_2-r_1-b(r_2)+b(r_1)\bigr](\cos\varphi_1-\cos\varphi_2),
+      \end{equation}
+      with curvature $2$-form $(1-b'(r))\sin\varphi\,dr\wedge d\varphi$, where
+      $1-b'(r)=h(r)/k(r)^2$ (identically $0$ for BKM, $\tanh^2(qr/2)>0$ for
+      $f_q$, and $1-\cosh r<0$ for the harmonic mean).
+\item For $f=f_0$ (BKM), every trajectory tangent to $F_P$ is confined to a
+      two-dimensional surface $t-r\cos\varphi=\mathrm{const}$ (which extends
+      smoothly across $r=0$ as $2((\log B)_{22}-\log z)$). For every non-BKM
+      symmetric Petz metric $f\neq f_0$, the reachable set of $F_P$ from any
+      state in $\mathcal{M}_3$ is the entire three-dimensional slice
+      $\mathcal{M}_3$.
+\item Letting $r_1\to 0^+$ (using $b(0)=0$) in~\eqref{eq:holonomy} for any
+      pair with $\cos\varphi_1\neq\cos\varphi_2$ recovers $b(r)$ and hence the
+      operator monotone function $f(e^r)=(e^r-1)/b(r)$ uniquely on
+      $(0,\infty)$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\uses{prop:bkm-noncommuting,eq:holonomy}
+Integrating $\cos\varphi\,dr-b(r)\sin\varphi\,d\varphi$ over the four edges of
+$[r_1,r_2]\times[\varphi_1,\varphi_2]$ (or applying Stokes's theorem to its
+exterior derivative $(1-b'(r))\sin\varphi\,dr\wedge d\varphi$)
+yields~\eqref{eq:holonomy}, and $b=1/k$ gives $1-b'=1+k'/k^2=h/k^2$. For
+$f\neq f_0$, analyticity of $b$ and $b(0)=0$ imply $b(r)\not\equiv r$, so some
+$0<r_1<r_2$ has $r_2-r_1-b(r_2)+b(r_1)\neq 0$. Setting $\varphi_1=0$ and
+varying $\varphi_2\in[0,\pi]$ varies $\cos\varphi_1-\cos\varphi_2=1-\cos\varphi_2$
+continuously over $[0,2]$, so repeating and reversing these loops from
+$(t,r_1,0)$ generates every shift $\Delta t\in\mathbb{R}$ while returning to
+$(r_1,0)$. Since $\{r>0\}\times S^1$ is path-connected and flowing forward or
+backward along $F_{E_{11}}$ connects any degenerate state ($r=0$) to $\{r>0\}$,
+every state in $\mathcal{M}_3$ is reachable from every other. Inversion
+of~\eqref{eq:holonomy} at $r_1\to 0^+$ determines $b(r)$ for all $r>0$, hence
+$f(e^r)=(e^r-1)/b(r)$ on $(1,\infty)$ and on $(0,1]$ by $t f(1/t)=f(t)$.
+\end{proof}
+
+We next classify all power-metric exponential families of arbitrary dimension
+and determine their exact expectation images. For $P\subset\mathrm{Herm}_0(n)$,
+set $K=\mathrm{span}_{\mathbb{R}}[P,P]\subset\mathfrak{su}(n)$. The group-action
+and SLD every-state ingredients below build on~\cite{CDN21,CDN22,NF26} and
+classical reductive Lie-triple-system geometry.
+
+\begin{theorem}[Arbitrary-dimensional power-metric leaf classification]\label{thm:power-classification}
+\uses{eq:power-family,eq:power-bracket,thm:global-det-retraction}\ReaderCites{CDN22,NF26}
+Fix $0<q\le 1$, a real score subspace $P\subset\mathrm{Herm}_0(n)$ of arbitrary
+dimension $d\ge 1$, and $\rho\in\mathcal{S}_n$, and set $S=\rho^q>0$.
+\begin{enumerate}
+\item $F_P$ admits a local (equivalently global) integral manifold through
+      $\rho$ if and only if
+      \begin{equation}\label{eq:power-criterion}
+       [K,P]\subseteq P
+       \qquad\text{and}\qquad
+       H_D\in P\quad\text{for all }D\in K,
+      \end{equation}
+      where $H_D\in\mathrm{Herm}_0(n)$ is the unique solution of the Sylvester
+      equation $H_D S+S H_D=[D,S]$.
+\item The set of determinant-maximizing centres $b\in\mathcal{B}=u^{-1}(0)$ of
+      maximal $F_P$-leaves is empty if $[K,P]\not\subseteq P$, and otherwise
+      equals the $q$-independent open convex spectrahedron
+      \begin{equation}\label{eq:power-centres}
+       \mathcal{C}_{\mathrm{ctr}}(P)
+       = \{b\in\mathcal{S}_n : [K,b]=0,\ u(b)=0\}.
+      \end{equation}
+\item For every $b\in\mathcal{C}_{\mathrm{ctr}}(P)$ and every $q\in(0,1]$, the
+      maximal integral leaf $L_q=c_q^{-1}(b)$ is globally diffeomorphic to $P$
+      via
+      \begin{equation}\label{eq:power-exp-map}
+       A \longmapsto \rho_A
+       = \frac{(e^{qA/2} b^q e^{qA/2})^{1/q}}
+              {\operatorname{Tr}\bigl((e^{qA/2} b^q e^{qA/2})^{1/q}\bigr)}.
+      \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{eq:power-criterion,eq:power-centres,eq:power-exp-map,thm:global-det-retraction}
+Lifting $\rho\mapsto[S]=[\rho^q]$ to rays in the positive-definite cone sends
+$F_A$ to $L_A([S])=\frac{q}{2}\{A,S\}\pmod{\mathbb{R}S}=\frac{q}{2}\xi_A([S])$,
+where $\xi_X(S)=XS+SX^*$ is the fundamental field of the left congruence action
+$g\cdot[S]=[gSg^*]$ of $GL(n,\mathbb{C})$ (with $[\xi_X,\xi_Y]=-\xi_{[X,Y]}$).
+Hence $[L_A,L_B](S)=-\frac{q^2}{4}[[A,B],S]$ and
+$[[L_A,L_B],L_C]=\frac{q^2}{4}L_{[[A,B],C]}$. For any $S>0$ and
+$H\in\mathrm{Herm}_0(n)$, $\{H,S\}=\alpha S$ forces
+$n\alpha=\operatorname{Tr}(S^{-1}\{H,S\})=2\operatorname{Tr}(H)=0$, so $H=0$;
+likewise $[D,S]=\{H,S\}+\alpha S$ forces $\alpha=0$ and $H=H_D$ (automatically
+traceless since $\operatorname{Tr}(S^{-1}[D,S])=0$).
+
+If $F_P$ integrates through $\rho$, tangency of $[[L_A,L_B],L_C]$ and
+injectivity of $L_\cdot([S])$ on $\mathrm{Herm}_0(n)$ force $[[A,B],C]\in P$,
+hence $[K,P]\subseteq P$, while tangency of $[L_A,L_B]$ forces $H_D\in P$ for
+all $D\in K$. Conversely, when~\eqref{eq:power-criterion} holds, the Jacobi
+identity gives $[K,K]\subseteq K$, so $\mathfrak{g}=P\oplus K\subset\mathfrak{sl}(n,\mathbb{C})$
+is a real reductive Lie subalgebra stable under $\theta(X)=-X^*$. Let
+$G=\langle\exp(\mathfrak{g})\rangle$. For $X=H+D\in P\oplus K$,
+$\xi_X(S)\in\mathbb{R}S\iff\{H+H_D,S\}\in\mathbb{R}S\iff H=-H_D$, so
+$\mathfrak{g}_{[S]}=\{D-H_D:D\in K\}$ has dimension $\dim K$. The orbit
+$M=G\cdot[S]$ therefore has dimension $\dim P$, and at every $[S']\in M$ the
+$\dim P$-dimensional subspace $L_P([S'])\subseteq T_{[S']}M$ equals
+$T_{[S']}M$, making $M$ an integral manifold of $L_P$ through $[S]$.
+
+For~\eqref{eq:power-centres}, let $b=c_q(\rho)\in L_q$ and $B=b^q$. Since
+$b\in L_q$, $G\cdot[B]\subseteq L_q$, so for every $D\in K$ and
+$t\in\mathbb{R}$ the unitary conjugation $e^{tD}be^{-tD}$ lies in $L_q$ and has
+the same determinant as $b$. Uniqueness of the determinant maximizer on $L_q$
+(Theorem~\ref{thm:global-det-retraction}) forces $e^{tD}be^{-tD}=b$, hence
+$[K,b]=0$. Conversely, $[K,b]=0$ implies $[K,b^q]=0$ and $H_D(b^q)=0\in P$ for
+every $q\in(0,1]$. Finally, decomposing $\mathfrak{g}=\mathfrak{z}(\mathfrak{g})\oplus\mathfrak{g}_{ss}$
+into $\theta$-stable summands yields the Cartan factorization
+$G=\exp(P)K_0$ where $K_0=\langle\exp(K)\rangle\subset SU(n)$ fixes $B$. Thus
+$G\cdot[B]=\{[e^{qA/2}Be^{qA/2}]:A\in P\}$. Because $A\in P\subset\mathrm{Herm}_0(n)$
+is traceless, $\|A_m\|\to\infty$ drives $\lambda_{\min}/\lambda_{\max}$ of
+$\rho_{A_m}$ to $0$, so the image of~\eqref{eq:power-exp-map} is relatively
+closed in $\mathcal{S}_n$ and equals $L_q$. If $g=e^{qA/2}k\in G$ ($A\in P$,
+$k\in K_0$) stabilizes $[B]$, then $e^{qA/2}Be^{qA/2}=cB$, so
+$X=B^{-1/2}e^{qA/2}B^{1/2}$ satisfies $XX^*=cI$ while being similar to
+$e^{qA/2}>0$; hence all eigenvalues of $e^{qA/2}$ equal $\sqrt{c}$, forcing
+$A\in\mathbb{R}I\cap\mathrm{Herm}_0(n)=\{0\}$ and $g=k\in K_0$. Thus the full
+stabilizer $G_{[B]}$ equals $K_0$. By uniqueness of polar decomposition in
+$GL(n,\mathbb{C})$, $A\mapsto e^{qA/2}K_0$ is a diffeomorphism
+$P\xrightarrow{\sim}G/K_0$, and the $G$-equivariant orbit map
+$G/K_0\to G\cdot[B]=L_q$ is a smooth bijection of constant rank
+$\dim P=\dim L_q$, so~\eqref{eq:power-exp-map} is a global diffeomorphism
+$P\xrightarrow{\sim}L_q$.
+\end{proof}
+
+Define the quantum convex support
+$\mathcal{C}_P=\{u(\rho):\rho\succeq 0,\ \operatorname{Tr}\rho=1\}\subset\mathbb{R}^d$
+(studied systematically in~\cite{Weis11}). At $q=1$ (SLD) on integrable orbits,
+convex-interior surjectivity connects to real reductive gradient-map
+convexity~\cite{BR17,Biliotti19}. The next theorem resolves expectation
+coverage for all $0<q\le 1$ by an elementary Loewner and Brouwer argument that
+requires neither integrability nor gradient-map structure and supplies an
+explicit score-magnitude bound.
+
+\begin{theorem}[Full convex expectation coverage for power metrics]\label{thm:power-coverage}
+\uses{eq:power-exp-map,thm:global-det-retraction,thm:power-classification}\ReaderCites{Weis11,BR17,Biliotti19}
+Fix $0<q\le 1$, any real score subspace $P\subset\mathrm{Herm}_0(n)$ with basis
+$A_1,\ldots,A_d$ (writing $A(v)=\sum_{i=1}^d v_i A_i$ for $v\in\mathbb{R}^d$),
+and any faithful state $b\in\mathcal{S}_n$ with spectral condition number
+$\kappa(b)=\lambda_{\max}(b)/\lambda_{\min}(b)$. Define $\rho_A$
+by~\eqref{eq:power-exp-map}.
+\begin{enumerate}
+\item For every $A\in P$ with $\lambda=\lambda_{\max}(A)$,
+      \begin{equation}\label{eq:power-loewner}
+       \rho_A \preceq \kappa(b)\,e^{q(A-\lambda I)}
+       \qquad\text{and}\qquad
+       \lambda_{\max}(A)-\operatorname{Tr}(A\rho_A)
+       \le \frac{(n-1)\kappa(b)}{eq}.
+      \end{equation}
+\item Without assuming integrability of $F_P$, the image
+      $\{u(\rho_A):A\in P\}$ equals $\operatorname{int}\mathcal{C}_P$.
+      Explicitly, if the Euclidean ball $\overline{B}(u_*,\delta)$ lies in
+      $\mathcal{C}_P$, there exists $v\in\mathbb{R}^d$ with Euclidean norm
+      $\|v\|\le\frac{(n-1)\kappa(b)}{eq\delta}$ and $u(\rho_{A(v)})=u_*$.
+\item Consequently, whenever $F_P$ admits a maximal integral leaf $L$ through
+      $b$ under $f_q$ ($0<q\le 1$), $u(L)=\operatorname{int}\mathcal{C}_P$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\uses{eq:power-exp-map,eq:power-loewner}
+Set $H=\lambda I-A\succeq 0$ and $M=e^{-qH/2}b^q e^{-qH/2}>0$, so
+$\rho_A=M^{1/q}/\operatorname{Tr}(M^{1/q})$. Because $b\preceq b_{\max}I$ and
+$0\prec e^{-qH/2}\preceq I$, congruence gives
+$0\prec M\preceq b_{\max}^q e^{-qH}\preceq b_{\max}^q I$. Although
+$X\mapsto X^{1/q}$ is not operator monotone for $0<q<1$, $M$ commutes with
+itself and every eigenvalue $\mu\in(0,b_{\max}^q]$ of $M$ satisfies
+$\mu^{1/q}=\mu^{\frac{1}{q}-1}\mu\le b_{\max}^{1-q}\mu$, yielding the Loewner
+bound
+\[
+ M^{1/q} \preceq b_{\max}^{1-q} M \preceq b_{\max}\,e^{-qH}.
+\]
+For a unit eigenvector $w$ of $A$ with eigenvalue $\lambda$,
+$e^{-qH/2}w=w$, so $\lambda_{\max}(M)\ge w^*Mw=w^*b^q w\ge b_{\min}^q$, hence
+$\operatorname{Tr}(M^{1/q})\ge\lambda_{\max}(M)^{1/q}\ge b_{\min}$. Dividing
+proves the first inequality in~\eqref{eq:power-loewner}. Pairing with
+$H\succeq 0$ gives
+$\lambda-\operatorname{Tr}(A\rho_A)=\operatorname{Tr}(H\rho_A)\le\kappa(b)\operatorname{Tr}(He^{-qH})$.
+Since $H$ has at least one zero eigenvalue and $xe^{-qx}\le 1/(eq)$ for
+$x\ge 0$, the second inequality in~\eqref{eq:power-loewner} follows.
+
+If $\overline{B}(u_*,\delta)\subset\mathcal{C}_P$, then for every
+$v\in\mathbb{R}^d$,
+$\lambda_{\max}(A(v))=\max_{\sigma\succeq 0,\operatorname{Tr}\sigma=1}\langle v,u(\sigma)\rangle\ge\langle v,u_*\rangle+\delta\|v\|$,
+so~\eqref{eq:power-loewner} gives
+\[
+ \langle v,\,u(\rho_{A(v)})-u_*\rangle
+ \ge \delta\|v\| - \frac{(n-1)\kappa(b)}{eq}.
+\]
+For any $R>\frac{(n-1)\kappa(b)}{eq\delta}$, the inner product is strictly
+positive on $\partial B_R$. By Brouwer's fixed-point theorem (applied to
+$v\mapsto -R F(v)/\|F(v)\|$ if $F(v)=u(\rho_{A(v)})-u_*$ had no zero in
+$\overline{B}_R$), there exists $v\in B_R$ with $u(\rho_{A(v)})=u_*$; letting
+$R\downarrow\frac{(n-1)\kappa(b)}{eq\delta}$ by compactness gives the closed
+bound. Finally, for every $A\in P$, $t\mapsto\rho_{tA}$ is the integral curve
+of $F_A$ through $b$ and stays in any maximal integral leaf $L$ through $b$,
+so $\operatorname{int}\mathcal{C}_P=\{u(\rho_A):A\in P\}\subseteq u(L)\subseteq u(\mathcal{S}_n)\subseteq\operatorname{int}\mathcal{C}_P$.
+\end{proof}
+
 \begin{proposition}[Two-exponent rigidity across power metrics]\label{prop:two-exponents}
 \ReaderPlate{7}
 \ReaderInteractive{rigidity}
@@ -1146,45 +1372,23 @@ realizable as a singleton).
 \end{proposition}
 
 \begin{proof}
-\uses{eq:power-family,eq:power-bracket,thm:global-det-retraction}\ReaderCites{Jiang14}
-Commuting $P$ passes for every $q\in(0,1]$. For $0<q\le 1$, lifting to the
-positive ray $S=[\rho^q]$ sends $F_A$ to $L_A(S)=\frac{q}{2}\{A,S\}$ and
-$[[L_A,L_B],L_C]=\frac{q^2}{4}L_{[[A,B],C]}$. Thus local integrability requires
-$[[P,P],P]\subset P$ and $[F_A,F_B](\rho)\in F_P(\rho)$ for $A,B\in P$.
-Conversely, when both hold for noncommuting $P$ with $D=[A,B]\neq 0$, the group
-$G=\langle\exp(P\oplus\mathbb{R}D)\rangle\subset SL(n,\mathbb{C})$ acts on rays
-by $g\cdot[S]=[gSg^*]$, and tangency $[D,S_0]=\{H',S_0\}$ ($H'\in P$) places the nonzero element
-$D-H'$ in the stabilizer $\mathfrak{g}_{[S_0]}$ of $[S_0]$. Because
-$H\mapsto\{H,S\}\bmod\mathbb{R}S$ is injective on $P$, we have
-$\mathfrak{g}_{[S_0]}\cap P=\{0\}$, so $\dim(G\cdot[S_0])=3-1=2$; at every
-$[S]\in G\cdot[S_0]$, $L_P([S])=P\cdot[S]\subset\mathfrak{g}\cdot[S]=T_{[S]}(G\cdot[S_0])$
-has dimension $2$ and therefore equals $T_{[S]}(G\cdot[S_0])$, giving the
-desired integral surface.
+\uses{eq:power-family,eq:power-bracket,thm:power-classification,thm:global-det-retraction}\ReaderCites{Jiang14}
+Commuting $P$ passes for every $q\in(0,1]$. Suppose $P$ is noncommuting, and
+choose Hilbert--Schmidt orthonormal $A,B\in P$ with $D=[A,B]\neq 0$ and
+$d=\|D\|^2=-\operatorname{Tr}(D^2)$, so $K=\mathbb{R}D$. By
+Theorem~\ref{thm:power-classification}(1), if $P$ fails triple closure
+($[K,P]\not\subseteq P$), no $q$ passes. Otherwise, triple closure and trace
+cyclicity give $[D,A]=-d B$ and $[D,B]=d A$. Setting $L=\log\rho$, solving
+$\{H_q,\rho^q\}=[D,\rho^q]$ entrywise in the eigenbasis of $\rho$ yields the
+remaining test $H_q=-\tanh(\frac{q}{2}\mathrm{ad}_L)D\in P$
+(cf.~\cite{Jiang14}). If $[L,D]=0$, all $q$ pass. Otherwise $H_q\neq 0$ and
+$\operatorname{Tr}(H_q L)=0$.
 
-If $P$ fails triple closure, no $q$ passes. Otherwise choose Hilbert--Schmidt
-orthonormal $A,B\in P$ with $D=[A,B]\neq 0$ and $d=\|D\|^2=-\operatorname{Tr}(D^2)$;
-triple closure and trace cyclicity give $[D,A]=-d B$ and $[D,B]=d A$.
-Setting $L=\log\rho$, solving $\{H_q,\rho^q\}=[D,\rho^q]$ entrywise in the
-eigenbasis of $\rho$ yields the remaining test
-$H_q=-\tanh(\frac{q}{2}\mathrm{ad}_L)D\in P$ (cf.~\cite{Jiang14}). If
-$[L,D]=0$, all $q$ pass. Otherwise $H_q\neq 0$ and $\operatorname{Tr}(H_q L)=0$.
-
-If some $q$ passes, setting $H_0=-\frac{2\mathrm{i}}{d}D$,
-$E=(A+\mathrm{i}B)/\sqrt{d}$, and $F=(A-\mathrm{i}B)/\sqrt{d}$ produces an
-$\mathfrak{sl}(2,\mathbb{C})$-triple, so $H_0$ has integer eigenvalues and
-$K=\exp(\mathbb{R}D)$ is a compact circle. Because $\mathfrak{g}\cong\mathfrak{sl}(2,\mathbb{R})$ with Cartan involution
-$X\mapsto -X^*$ and integer eigenvalues of $H_0$, we have the Cartan
-decomposition $G=\exp(P)K$. By compactness of $K$, the orbit $G\cdot[\rho^q]$
-is relatively closed in $\mathcal{S}_n$ (since $W_m\in P$ is traceless
-Hermitian, $\|W_m\|\to\infty$ forces $\lambda_{\max}(W_m)\to+\infty$ and
-$\lambda_{\min}(W_m)\to-\infty$, driving the smallest eigenvalue of the
-normalized state $e^{W_m}k_m\rho^q k_m^* e^{W_m}$ to $0$). Thus $G\cdot[\rho^q]$
-contains the unique determinant maximizer $c(\rho)^q$ of
-Theorem~\ref{thm:global-det-retraction}. Because the unitary flow $e^{tD}$
-preserves the leaf and the determinant, it fixes $C=c(\rho)^q$, so $[D,C]=0$.
-Writing $[\rho^q]=e^W k\cdot[C]$ yields $\rho^q\propto e^W C e^W$ for some
-$W\in P\setminus\{0\}$ (nonzero since $[L,D]\neq 0$).
-Since $[D,P]=P$, trace cyclicity gives $\operatorname{Tr}(W\log C)=0$, while
+If some $q$ passes, Theorem~\ref{thm:power-classification}(2)--(3) gives a
+determinant-maximizing centre $c(\rho)\in L_q$ with $C=c(\rho)^q$ commuting
+with $D$ and $\rho^q\propto e^W C e^W$ for a unique $W\in P\setminus\{0\}$
+(nonzero since $[L,D]\neq 0$). Since $[D,P]=P$, trace cyclicity gives
+$\operatorname{Tr}(W\log C)=0$, while
 $\frac{d}{dt}\operatorname{Tr}(W\log(e^{tW}Ce^{tW}))>0$ (positive spectral
 divided difference), so $\operatorname{Tr}(W L)>0$. Hence $P\cap L^\perp$ is
 one-dimensional, forcing all passing $H_q$ to be proportional. If two distinct
@@ -1214,8 +1418,9 @@ $J_z$ realizes $(0,1]$.
 \uses{eq:H-radial,lem:k-decreasing}
 On $\mathcal{S}_2$, identify $Z=\frac{1}{2}x\cdot\sigma$ ($r=|x|$,
 $\hat{n}=x/r$) with $\mathbb{R}^3$ and define $H(r)$ by~\eqref{eq:H-radial}.
-Then $y=H(r)\hat{n}$ is an analytic diffeomorphism from $\mathcal{S}_2$ onto
-the open ball of radius $H(\infty)\in(0,\infty]$. For any score subspace
+Then $y=H(r)\hat{n}=(H(r)/r)x$ (analytic across $x=0$ since $H(r)/r$ is even
+and real analytic on $\mathbb{R}$) is an analytic diffeomorphism from
+$\mathcal{S}_2$ onto the open ball of radius $H(\infty)\in(0,\infty]$. For any score subspace
 $P$ (a line or plane in $\mathbb{R}^3$), the maximal integral leaves of $F_P$
 are the parallel sections $y_\perp=d$, and the Pauli expectation image of the
 leaf $y_\perp=d$ is the open ball of radius $\sqrt{1-|d|^2/H(\infty)^2}$
@@ -1240,18 +1445,69 @@ $f(t)=2t/(1+t)$, $H(r)=2\tanh(r/2)$ has $H(\infty)=2$, so off-center leaves
 miss an annulus; for BKM and all $f_q$, $H(\infty)=\infty$.)
 \end{proof}
 
+\begin{corollary}[Kubo--Ando boundary formula and pointwise metric ordering]\label{cor:kubo-ando-boundary}
+\uses{prop:qubit-boundary,thm:matching-leaves,eq:H-radial}\ReaderCites{KA80,Petz96}
+Let $\mu$ be the unique symmetric probability measure on $[0,1]$
+($d\mu(s)=d\mu(1-s)$) representing $f$ in the Kubo--Ando form~\cite{KA80,Petz96}
+\[
+ f(t) = \int_0^1 \frac{t}{s+(1-s)t}\,d\mu(s).
+\]
+Then the radial coordinate $H_f(r)$ of~\eqref{eq:H-radial} satisfies
+\begin{equation}\label{eq:H-kubo-ando}
+ \begin{aligned}
+  H_f(r) &= (1-e^{-r})\exp\left[-\int_0^1 \log\bigl(s+(1-s)e^{-r}\bigr)\,d\mu(s)\right],\\
+  H_f(\infty) &= \exp\left(-\int_0^1 \log s\,d\mu(s)\right).
+ \end{aligned}
+\end{equation}
+In particular, $H_f(\infty)\ge 2$ for every normalized symmetric Petz monotone
+metric, with equality if and only if $f(t)=2t/(1+t)$ is the harmonic mean
+($H_f(\infty)=4$ for the geometric mean $f(t)=\sqrt{t}$, and
+$H_f(\infty)=\infty$ for BKM and every $f_q$). Moreover, if $f\le\tilde{f}$
+pointwise on $(0,1]$, then from any shared initial state $\rho_0$, the
+accessible expectation ball in Proposition~\ref{prop:qubit-boundary}---and in
+arbitrary dimension $n\ge 2$, the accessible matching-graph expectation
+polytope in Theorem~\ref{thm:matching-leaves}---under $f$ is contained in
+that under $\tilde{f}$.
+\end{corollary}
+
+\begin{proof}
+\uses{eq:H-kubo-ando,eq:H-radial,prop:qubit-boundary,thm:matching-leaves}
+By partial fractions,
+\begin{align*}
+ \frac{e^{-r}}{(1-e^{-r})(s+(1-s)e^{-r})}
+ &= \frac{e^{-r}}{1-e^{-r}} + \frac{(1-s)e^{-r}}{s+(1-s)e^{-r}} \\
+ &= \frac{d}{dr}\Bigl[\log(1-e^{-r})-\log\bigl(s+(1-s)e^{-r}\bigr)\Bigr].
+\end{align*}
+Integrating $H_f'/H_f=k_f(r)=f(e^{-r})/(1-e^{-r})$ against $d\mu(s)$ with
+$H_f(r)\sim r$ as $r\to 0^+$ yields the first identity
+in~\eqref{eq:H-kubo-ando}, and monotone convergence as $r\to\infty$ gives the
+second. By symmetry of $\mu$,
+$-\int_0^1\log s\,d\mu(s)=\frac{1}{2}\int_0^1(-\log(s(1-s)))\,d\mu(s)\ge\log 2$,
+with equality if and only if $\mu=\delta_{1/2}$ (the harmonic mean); for
+$f(t)=\sqrt{t}$, $d\mu(s)=\frac{ds}{\pi\sqrt{s(1-s)}}$ evaluates to $\log 4$,
+giving $H(\infty)=4$. Finally, $f\le\tilde{f}$ on $(0,1]$ gives
+$k_f\le k_{\tilde{f}}$ on $(0,\infty)$, so
+$H_f(r_0)/H_f(\infty)=\exp(-\int_{r_0}^\infty k_f(r)\,dr)\ge H_{\tilde{f}}(r_0)/H_{\tilde{f}}(\infty)$,
+which shrinks each boundary radius $\sqrt{1-(H_f(r_0)/H_f(\infty))^2|\hat{n}_{0,\perp}|^2}$
+in Proposition~\ref{prop:qubit-boundary} and~\eqref{eq:matching-region}.
+\end{proof}
+
 \section{Conclusion and open problems}\label{sec:conclusion}
 Two mechanisms govern quantum exponential families for Petz monotone metrics:
 the ambient determinant identity~\eqref{eq:log-det-identity}, which turns any
 local integral patch into a global embedded fiber with a unique determinant
 center, and the moving-frame two-gap kernel~\eqref{eq:C-kernel}, which exposes
 the derivative $h'(r)$ once a system has three levels. Together they collapse
-finite-dimensional Lie closure, every-state integrability, and existence of a
-single commuting qutrit leaf into one equivalence
-(Theorem~\ref{thm:single-witness}), and completely classify fixed commuting
-qutrit scores across all faithful states (Theorem~\ref{thm:all-state-qutrit}).
+finite-dimensional Lie closure, universal every-state integrability, and
+existence of a single commuting qutrit leaf into one equivalence
+(Theorem~\ref{thm:single-witness}), classify fixed commuting qutrit scores
+across all faithful states (Theorem~\ref{thm:all-state-qutrit}), and pair with
+the power-metric Lie-triple-system and Loewner--Brouwer structure
+(Theorems~\ref{thm:power-classification}--\ref{thm:power-coverage}) and the
+qutrit holonomy and Kubo--Ando boundary formulas
+(Corollaries~\ref{cor:holonomy-tomography} and~\ref{cor:kubo-ando-boundary}).
 
-Four concrete problems remain open:
+Three concrete problems remain open:
 \begin{enumerate}
 \item \emph{Arbitrary-$n$ matching converse.} For $n\ge 4$ and $f$ outside
       $\{f_q:0\le q\le 1\}$, does every connected coherence component of size
@@ -1268,10 +1524,6 @@ Four concrete problems remain open:
 \item \emph{Pointwise noncommuting classification.} Outside BKM and the power
       family, which isolated pairs $(\rho,P)$ with noncommuting $P$ admit a
       local integral leaf?
-\item \emph{Expectation coverage for nonabelian power leaves.} Determining the
-      exact expectation image of general nonabelian leaves for $0<q<1$ beyond
-      the matching-graph polytopes of Theorem~\ref{thm:matching-leaves} and
-      the qubit balls of Proposition~\ref{prop:qubit-boundary} remains open.
 \end{enumerate}
 
 \input{references}
