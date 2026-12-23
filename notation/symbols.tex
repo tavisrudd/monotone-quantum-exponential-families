@@ -1433,7 +1433,7 @@
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{\Lambda}
   {Integral manifold}{Submanifold of $\mathcal{S}_n$}
-  {Local integral manifold of $F_P$, assumed connected and through the given state where a result says so.}
+  {Integral manifold of $F_P$: local and connected through the given state where a result says so, and the maximal leaf through the given state in the proofs of the two matching criteria.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{\Lambda_{\mathrm{reg}}}
   {Regular points of a leaf}{Open subset of $\Lambda$}
@@ -1982,6 +1982,205 @@
   {Logarithm of the eigenvalue of the state with the given index, in decreasing order and up to a common shift.}
   {}{thm:matching-converse}
 \ReaderAlias{proof-thm:matching-converse}{s_i}{s_l}
+
+% rem:separated-weights
+\ReaderSymbol{rem:separated-weights}{x}
+  {First log gap}{Real number}
+  {First argument of the kernel $\gamma$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{y}
+  {Second log gap}{Real number}
+  {Second argument of the kernel $\gamma$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{r}
+  {Log gap}{Real number}
+  {Argument of $b$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{b}
+  {Gap function}{Odd real-analytic function on $\mathbb{R}$}
+  {Function $b(r)=(e^r-1)/f(e^r)$ of the metric considered.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{b'}
+  {Derivative of the gap function}{Even real-analytic function}
+  {First derivative of $b$, with $b'(0)=1$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{b''}
+  {Second derivative of the gap function}{Odd real-analytic function}
+  {Second derivative of $b$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{b'''}
+  {Third derivative of the gap function}{Even real-analytic function}
+  {Third derivative of $b$; its value at $0$ is the constant in the differential equation.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{\gamma}
+  {Bracket weight}{Real-analytic function on $\mathbb{R}^2$}
+  {Kernel $\gamma(x,y)=(b(x)+b(y)-b(x+y))/(b(x)b(y))$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{\chi}
+  {Weight at a zero gap}{Odd real-analytic function on $\mathbb{R}$}
+  {Function $\chi(r)=\gamma(r,0)=(1-b'(r))/b(r)$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{\theta}
+  {Solution parameter}{Positive real number}
+  {Square root of the absolute value of $b'''(0)$ when this is not zero.}
+  {}{rem:separated-weights}
+
+% thm:sinh-family
+\ReaderSymbol{thm:sinh-family}{\theta}
+  {Family parameter}{Real number in $(0,1]$}
+  {Parameter of the metrics with $b(r)=\sinh(\theta r)/\theta$. The value $1$ gives the harmonic mean, $\frac12$ the geometric mean, and the limit $0$ the Bogoliubov--Kubo--Mori metric.}
+  {}{thm:sinh-family}
+\ReaderSymbol{thm:sinh-family}{b}
+  {Gap function}{Odd real-analytic function on $\mathbb{R}$}
+  {Function $b(r)=(e^r-1)/f(e^r)$, here equal to $\sinh(\theta r)/\theta$.}
+  {}{thm:sinh-family}
+\ReaderSymbol{thm:sinh-family}{r}
+  {Log gap}{Real number}
+  {Argument of $b$, in the role of a difference of two log eigenvalues.}
+  {}{thm:sinh-family}
+\ReaderSymbol{thm:sinh-family}{f_0}
+  {Bogoliubov--Kubo--Mori function}{Operator monotone function}
+  {Function $f_0(t)=(t-1)/\log t$ with $f_0(1)=1$.}
+  {}{thm:sinh-family}
+
+% proof-thm:sinh-family
+\ReaderUse{proof-thm:sinh-family}{thm:sinh-family}{\theta}
+\ReaderSymbol{proof-thm:sinh-family}{r}
+  {Log gap, or column index}{Real number, or integer in $\{1,\ldots,n\}$}
+  {As the argument of $h$, $\chi$ and $w$, a log gap. In $r\notin\{p,q\}$, the index of a third column.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{t}
+  {Complex argument}{Nonzero complex number in the closed upper half plane}
+  {Argument of the analytic continuation of $f$; the metric uses positive $t$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{A}
+  {First score}{Hermitian matrix}
+  {First argument of the bracket score; a diagonal score in $P$ when leaves are considered.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{x}
+  {Positive number, or log gap}{Real number}
+  {In the proof of admissibility, the modulus of a point $t=-x$ of the negative axis. As an argument of $\gamma$ and $w$, a log gap.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{y}
+  {Second log gap}{Real number}
+  {Second argument of the kernel $\gamma$, a log gap.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{x^\theta}
+  {Power of a modulus}{Positive real number}
+  {Real power of the positive number $x$.}
+  {}{proof-thm:sinh-family}
+\ReaderAlias{proof-thm:sinh-family}{x^\theta}{x^{-\theta}}
+\ReaderSymbol{proof-thm:sinh-family}{z}
+  {Boundary value of the denominator}{Nonzero complex number}
+  {Value of $t^\theta-t^{-\theta}$ at $t=-x$, reached from the upper half plane.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{\mathrm{i}}
+  {Imaginary unit}{Complex number}
+  {Square root of $-1$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{\pi}
+  {Circle constant}{Real number}
+  {Argument of a negative number reached from the upper half plane.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{h}
+  {Curvature function}{Even real-analytic function on $\mathbb{R}$}
+  {Function $h=(1-b')/b^2$, which is constant exactly for the power family.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{u}
+  {Real argument}{Real number}
+  {First argument in the hyperbolic identities, used with $u=\theta(s_p-s_l)$ for the weights.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{v}
+  {Real argument}{Real number}
+  {Second argument in the hyperbolic identities, used with $v=\theta(s_l-s_q)$ for the weights.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{w}
+  {Scaled hyperbolic tangent}{Odd increasing function $\mathbb{R}\to(-1,1)$}
+  {Function $w(r)=\tanh(\theta r/2)$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{\gamma}
+  {Bracket weight}{Real-analytic function on $\mathbb{R}^2$}
+  {Kernel $\gamma(x,y)=(b(x)+b(y)-b(x+y))/(b(x)b(y))$, here equal to $-\theta(w(x)+w(y))$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{\chi}
+  {Weight at a zero gap}{Odd real-analytic function on $\mathbb{R}$}
+  {Function $\chi(r)=\gamma(r,0)$, here equal to $-\theta w(r)$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{\mathcal{T}}
+  {Entrywise tangent operator}{Linear operator on matrices}
+  {Operator $\tanh(\frac\theta2\operatorname{ad}_L)$, which multiplies the $(i,j)$ entry in an eigenbasis of $L$ by $w(s_i-s_j)$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{L}
+  {Log coordinate}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Traceless part of $\log\rho$, with eigenvalues $s_i$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{\beta}
+  {Bracket score}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Score $\beta(A,B;L)$ whose field is the bracket of $F_A$ and $F_B$ at $L$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{\beta_{pq}}
+  {Entry of the bracket score}{Complex number}
+  {Entry $(p,q)$ of the bracket score in an eigenbasis of $L$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{B}
+  {Second score}{Hermitian matrix}
+  {Second argument of the bracket score; a diagonal score in $P$ when leaves are considered.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{p}
+  {First column index}{Integer in $\{1,\ldots,n\}$}
+  {Index of the first of two compared columns.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{q}
+  {Second column index}{Integer in $\{1,\ldots,n\}$}
+  {Index of the second of two compared columns, with $q\ne p$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{l}
+  {Intermediate index}{Integer in $\{1,\ldots,n\}$}
+  {Index different from $p$ and $q$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{l'}
+  {Second intermediate index}{Integer in $\{1,\ldots,n\}$}
+  {Index different from $p$, $q$ and $l$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{s_l}
+  {Log eigenvalue}{Real number}
+  {Eigenvalue of $L$ with the index shown. The eigenvalues sum to $0$.}
+  {}{proof-thm:sinh-family}
+\ReaderAlias{proof-thm:sinh-family}{s_l}{s_p,s_q,s_r,s_i,s_{l'}}
+\ReaderSymbol{proof-thm:sinh-family}{c^{(pq)}_l}
+  {Weight of an intermediate level}{Nonzero real number}
+  {Number $\gamma(s_p-s_l,s_l-s_q)-\chi(s_p-s_q)$ for $l\notin\{p,q\}$.}
+  {}{proof-thm:sinh-family}
+\ReaderAlias{proof-thm:sinh-family}{c^{(pq)}_l}{c^{(pq)}_{l'}}
+\ReaderSymbol{proof-thm:sinh-family}{X^{(pq)}}
+  {Weighted sum of projectors}{Hermitian $n\times n$ matrix}
+  {Matrix $\sum_{l\ne p,q}c^{(pq)}_lu_lu_l^*$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{u_l}
+  {Eigenvector}{Unit vector in $\mathbb{C}^n$}
+  {Column $l$ of the eigenframe $U$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{u_l^*}
+  {Adjoint eigenvector}{Row vector}
+  {Conjugate transpose of $u_l$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{M_{ap}}
+  {Squared modulus of a frame entry}{Positive real number}
+  {Squared modulus of the entry of $U$ in row $a$ and the column shown.}
+  {}{proof-thm:sinh-family}
+\ReaderAlias{proof-thm:sinh-family}{M_{ap}}{M_{aq}}
+\ReaderSymbol{proof-thm:sinh-family}{\rho_{aa}}
+  {Diagonal state entry}{Positive real number}
+  {Diagonal entry of a state on $\Lambda$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{\lambda_i}
+  {State eigenvalue}{Positive real number}
+  {Eigenvalue of the state belonging to column $i$ of $U$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{i}
+  {Column index}{Integer in $\{1,\ldots,n\}$}
+  {Index of an eigenvalue or of a column of $U$.}
+  {}{proof-thm:sinh-family}
 
 % sec:noncommuting
 \ReaderUse{sec:noncommuting}{paper-start}{n}
@@ -3491,7 +3690,10 @@
   {}{proof-cor:kubo-ando-boundary}
 
 % sec:conclusion
-\ReaderUse{sec:conclusion}{paper-start}{n}
+\ReaderSymbol{sec:conclusion}{n}
+  {Hilbert-space dimension}{Positive integer}
+  {Number of levels of the system. In the rank bound of the first open problem, the size of the coherence component, whose block is treated as an $n$-level system.}
+  {}{sec:conclusion}
 \ReaderUse{sec:conclusion}{sec:two-gap}{f}
 \ReaderUse{sec:conclusion}{paper-start}{t}
 \ReaderUse{sec:conclusion}{paper-start}{dt}

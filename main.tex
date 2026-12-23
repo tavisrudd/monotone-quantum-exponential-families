@@ -50,13 +50,13 @@ generates the family $\{e^A/\operatorname{Tr}\,e^A:A\in P\}$ for all Petz
 metrics at once. Outside the power family, the space of all diagonal scores
 integrates exactly at the states whose coherence graph has components of at
 most two vertices. This holds for every such metric in dimension three, and in
-every dimension when $\int_0^1 f(t)\,dt/t$ diverges. For every metric and
-score space, a local family extends to a unique maximal one with global
-expectation coordinates. Failure to integrate can be arbitrarily hard to
-detect, since at one fixed state the first bracket that reveals it can have
-any prescribed length at least two, depending on the metric. It is also a
-resource: for $0<q\le 1$ and $n\ge 3$, the gradient flows of two generic
-observables connect any two faithful states.
+every dimension when $\int_0^1 f(t)\,dt/t$ diverges or $f$ is the harmonic or
+geometric mean. For every metric and score space, a local family extends to a
+unique maximal one with global expectation coordinates. Failure to integrate
+can be arbitrarily hard to detect, since at one fixed state the first bracket
+that reveals it can have any prescribed length at least two, depending on the
+metric. It is also a resource: for $0<q\le 1$ and $n\ge 3$, the gradient flows
+of two generic observables connect any two faithful states.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -239,7 +239,9 @@ contradiction (Figure~\ref{fig:coherence-graphs}).
 In dimension $n\ge4$ the same dichotomy holds for a large class of metrics. If
 $\int_0^1f(t)\,dt/t=\infty$, in particular if $f(0^+)>0$, then outside the power family
 $F_P$ integrates at $\rho$ exactly when every component of $\Gamma(\rho)$ has at most two
-vertices (Theorem~\ref{thm:matching-converse}). For every metric, such states carry global
+vertices (Theorem~\ref{thm:matching-converse}). The same holds, by a different
+argument, for the one-parameter family~\eqref{eq:sinh-family}, which contains the harmonic and
+geometric means and tends to BKM (Theorem~\ref{thm:sinh-family}). For every metric, such states carry global
 leaves with explicit convex expectation regions (Theorem~\ref{thm:matching-leaves}). The
 nonexistence can be hard to see locally: at one fixed state, the first iterated bracket that
 detects it can have any length at least two (Proposition~\ref{prop:all-delays}).
@@ -1170,7 +1172,100 @@ $2t/(1+t)$ is operator monotone with $f(0^+)=\frac14$. It is outside the power f
 member with that value is $f_{1/2}=(1+\sqrt t)^2/4$, so
 Theorem~\ref{thm:matching-converse} applies to it in every dimension. The
 harmonic mean itself has a convergent integral. There the eigenframe can freeze
-before it aligns with the score basis, and the argument gives no regular point.
+before it aligns with the score basis, and the argument gives no regular point. A different
+argument settles it, because its bracket weights split into one term for each gap.
+
+\begin{theorem}[Matching criterion for the harmonic and geometric means]\label{thm:sinh-family}
+\uses{thm:matching-leaves,eq:k-h-def}
+Let $n\ge3$ and $0<\theta\le1$, and let
+\begin{equation}\label{eq:sinh-family}
+ f(t)=\frac{2\theta(t-1)}{t^\theta-t^{-\theta}},
+ \qquad\text{that is}\qquad
+ b(r)=\frac{\sinh(\theta r)}{\theta}.
+\end{equation}
+This is a normalized symmetric operator monotone function outside the power family. It is
+the harmonic mean for $\theta=1$ and the geometric mean $\sqrt t$ for $\theta=\frac12$, and it
+tends to $f_0$ as $\theta\to0$. For this metric $F_P$ admits a local integral manifold
+through a faithful state $\rho$ if and only if every connected component of $\Gamma(\rho)$
+has at most two vertices.
+\end{theorem}
+
+\begin{proof}
+\emph{Admissibility.} Symmetry and $f(1)=1$ are direct. For $\theta=1$, $f(t)=2t/(1+t)$. Let
+$\theta<1$. Then $t^\theta-t^{-\theta}$ vanishes in the closed upper half plane without $0$
+only at $t=1$, where $f$ is regular. On the positive axis $f$ is real. At $t=-x$ with $x>0$,
+reached from above, put $z=x^\theta e^{\mathrm{i}\pi\theta}-x^{-\theta}e^{-\mathrm{i}\pi\theta}$.
+Then
+\[
+ \operatorname{Im}f=\frac{2\theta(1+x)(x^\theta+x^{-\theta})\sin(\pi\theta)}{|z|^2}>0 .
+\]
+Since $f$ is continuous at $0$ and grows at most like $|t|^{1-\theta}$, the
+Phragm\'en--Lindel\"of principle gives $\operatorname{Im}f\ge0$ on the upper half plane, so
+$f$ is operator monotone. It is outside the power family because
+$h(r)=-\frac{\theta^2}{2}\cosh^{-2}(\theta r/2)$ is not constant.
+
+\emph{The bracket score vanishes on leaves.} Put $w(r)=\tanh(\theta r/2)$. The identity
+$\sinh u+\sinh v-\sinh(u+v)=-4\sinh\frac u2\sinh\frac v2\sinh\frac{u+v}2$ gives
+\[
+ \gamma(x,y)=-\theta\bigl(w(x)+w(y)\bigr),\qquad \chi(r)=-\theta\,w(r).
+\]
+With $\mathcal{T}=\tanh(\frac\theta2\operatorname{ad}_L)$, formula~\eqref{eq:bracket-score}
+becomes
+\begin{equation}\label{eq:separated-bracket}
+ \beta(A,B;L)=-\theta\bigl([\mathcal{T}A,B]+[A,\mathcal{T}B]\bigr).
+\end{equation}
+If $A$ and $B$ are diagonal, a commutator with $A$ or $B$ has zero diagonal, and so does
+$\beta$. On a leaf $\beta$ lies in $P$, so it is itself diagonal. Hence $\beta(A,B;L)=0$ for
+all $A,B\in P$ at every point of every leaf.
+
+\emph{The weights.} By Theorem~\ref{thm:matching-leaves} and
+Proposition~\ref{prop:block-reduction}(3) it remains to exclude a leaf through a state with
+connected coherence graph on at least three vertices. We write $n$ for this number. Let $\Lambda$ be the maximal one. By
+Lemma~\ref{lem:zero-free-dense}, the points of $\Lambda$ with simple spectrum and a zero-free
+eigenframe are open and dense. At such a point let $p\ne q$ and $l\notin\{p,q\}$. The addition
+law of $\tanh$ gives
+\[
+ c^{(pq)}_l=\gamma(s_p-s_l,s_l-s_q)-\chi(s_p-s_q)
+ =-\theta\,w(s_p-s_q)\,w(s_p-s_l)\,w(s_l-s_q)\ne0 .
+\]
+Moreover $\tanh\frac u2\tanh\frac v2=(\cosh\frac{u+v}2-\cosh\frac{u-v}2)/(\cosh\frac{u+v}2+\cosh\frac{u-v}2)$
+is strictly decreasing in $\cosh\frac{u-v}2$ when $u+v$ is fixed. With $u=\theta(s_p-s_l)$ and
+$v=\theta(s_l-s_q)$ this gives, for $l\ne l'$
+\begin{equation}\label{eq:weight-coincidence}
+ c^{(pq)}_l=c^{(pq)}_{l'}\quad\Longleftrightarrow\quad s_l+s_{l'}=s_p+s_q .
+\end{equation}
+
+\emph{Columns of $M$.} As in the proof of Theorem~\ref{thm:higher-n-regular}, where this step
+uses only a vanishing bracket score and not $\det M\ne0$, $\beta_{pq}=0$ makes $X^{(pq)}=\sum_{l\ne p,q}c^{(pq)}_lu_lu_l^*$ block-diagonal on the classes of rows with
+equal ratio $M_{ap}/M_{aq}$. If some weight $c^{(pq)}_l$ differs from all the others, it is a
+nonzero simple eigenvalue of $X^{(pq)}$. Then $u_l$ is supported in one class, and since $U$
+is zero-free there is only one. So columns $p$ and $q$ of $M$ are proportional, and as both
+sum to $1$ they are equal.
+
+Suppose instead that for the pair $\{p,q\}$ every weight is repeated.
+By~\eqref{eq:weight-coincidence} the indices outside $\{p,q\}$ then fall into pairs with
+$s_l+s_{l'}=s_p+s_q$. Summing over them and using $\sum_is_i=0$ gives
+$-(s_p+s_q)=\frac{n-2}2(s_p+s_q)$, so $s_q=-s_p$. For $r\notin\{p,q\}$, if every
+weight for $\{p,r\}$ were repeated too, then $s_r=-s_p=s_q$, against simplicity. So the pairs
+$\{p,r\}$ and, likewise, $\{r,q\}$ have a weight that is not repeated, and columns $p$, $r$ and
+$q$ are equal. In all cases the columns of $M$ are
+equal, so $M_{ai}=\frac1n$.
+
+\emph{Conclusion.} Thus $\rho_{aa}=\sum_i\lambda_iM_{ai}=\frac1n$ on an open dense subset of
+$\Lambda$. But the diagonal of the state is a chart on $\Lambda$ by
+Theorem~\ref{thm:global-det-retraction}, and $\dim\Lambda=n-1\ge2$. This is a contradiction.
+\end{proof}
+\proves{thm:sinh-family}\uses{lem:two-gap-bracket,thm:matching-leaves,prop:block-reduction,lem:zero-free-dense,thm:higher-n-regular,thm:global-det-retraction,eq:k-h-def}
+
+\begin{remark}[Which weights separate]\label{rem:separated-weights}
+\uses{thm:sinh-family,eq:gamma-kernel}\ReaderCites{KA80}
+These metrics and BKM are exactly the ones whose weights separate. If
+$\gamma(x,y)=\chi(x)+\chi(y)$, then~\eqref{eq:gamma-kernel} reads
+$b(x+y)=b(x)b'(y)+b'(x)b(y)$. Taking two derivatives in $y$ at $0$ gives
+$b''=b'''(0)\,b$, so $b(r)$ is $r$, $\sinh(\theta r)/\theta$ or $\sin(\theta r)/\theta$. The
+sine is excluded because $b>0$ on $(0,\infty)$, and $\theta\le1$ because the harmonic mean is the
+smallest symmetric operator monotone function~\cite{KA80}.
+\end{remark}
 
 \section{Noncommuting scores and Lie triple systems}\label{sec:noncommuting}
 \ReaderFocus{thm:lie-triple}
@@ -1945,19 +2040,21 @@ retraction extends any local leaf to a global one and supplies a center at which
 infinity aligns a leaf with any of its scores, which gives the matching criterion for
 diagonal scores and the Lie triple criterion for all others
 (Theorems~\ref{thm:matching-converse} and~\ref{thm:lie-triple}). The second mechanism needs
-$k$ to have a divergent integral, or $f(0^+)>0$, and the remaining questions lie beyond
-that range.
+$k$ to have a divergent integral, or $f(0^+)>0$. Beyond that range the diagonal question is
+settled for the metrics~\eqref{eq:sinh-family}, whose weights separate, and the remaining
+questions are the following.
 
 Three concrete problems remain open:
 \begin{enumerate}
 \item \emph{Matching converse for convergent boundary integral.} For $n\ge 4$
-      and $f$ outside $\{f_q:0\le q\le 1\}$ with $\int_0^1 f(t)\,dt/t<\infty$,
-      such as the harmonic mean, does every connected coherence component of
+      and $f$ outside $\{f_q:0\le q\le 1\}$ with $\int_0^1 f(t)\,dt/t<\infty$, does every connected coherence component of
       size at least $4$ obstruct local integrability of diagonal scores $F_P$?
-      Theorem~\ref{thm:matching-converse} settles the divergent case, and
-      Theorem~\ref{thm:higher-n-regular} reduces the rest to ruling out a
-      connected leaf on which $\det M\equiv 0$ everywhere on the simple-spectrum locus
-      ($1\le\operatorname{rank}(ds|_\Lambda)\le n-2$, for $n\ge 4$).
+      Theorem~\ref{thm:matching-converse} settles the divergent case and
+      Theorem~\ref{thm:sinh-family} the metrics~\eqref{eq:sinh-family}, whose bracket weights
+      separate. In general
+      Theorem~\ref{thm:higher-n-regular} reduces the question to a connected leaf on which
+      $\det M\equiv 0$ everywhere on the simple-spectrum locus, so that the generic rank of
+      $ds|_\Lambda$ is between $1$ and $n-2$, where $n\ge4$ is the component size.
 \item \emph{Detection length at singular frames.} Theorem~\ref{thm:exact-length}
       gives the exact first Lie-bracket escape length on regular irreducible
       qutrit frames. Determining the exact length at repeated-eigenvalue or
