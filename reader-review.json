@@ -693,6 +693,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "b3d65b7b5859a6e6a674103df9619365b4d3c252cd8c4a7348020cc67af34997",
    "words": "d39b170bd6c93df059609d305c94d62fb00007ca84b94906ac5021b329ff00b1"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1733 distribution of the diagonal scores",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M210 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "498f1a0ac65e629fabaf9be9f7401b59e03d5150cba46da6fb0d2405ee3075a1",
+   "words": "d39b170bd6c93df059609d305c94d62fb00007ca84b94906ac5021b329ff00b1"
   }
  ],
  "sec:conclusion L": [
@@ -725,6 +735,26 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "c4994af385aef9dd83ecd5ab86fd6ab80afc45e1522cee321d12cd60b5d64440",
    "words": "3cb121c5c04c1a3715a071dfdd9efb2bd34bc2b9b127c6fea2cd53375c0fde5b"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1737 connected leaf carrying ds restricted to L",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M215 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "aa541ff3eb70248421ad7eb9fc9c0ea374d420de36442241a511b66ebb20e491",
+   "words": "3cb121c5c04c1a3715a071dfdd9efb2bd34bc2b9b127c6fea2cd53375c0fde5b"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1735 L is the connected leaf restricting ds",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M25 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "aa541ff3eb70248421ad7eb9fc9c0ea374d420de36442241a511b66ebb20e491",
+   "words": "983439cf3ed89b9400b22649c3e00c5ba62fd80cc3ea0a25d626536492b0385c"
   }
  ],
  "sec:conclusion M": [
@@ -746,6 +776,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M311 at cf503fdc96b42620214e1cb9977e38f88bb66e33",
    "run": "c983964a-0c66-4c8a-913b-99374b2ee626",
    "text": "a9b7cc6006faee49124db92b8fbc645ef9d3e7d52a73a6aaca3951197e21e73f",
+   "words": "5dc013b5e26944efdfc82637c6e68655119909905527232f3424bba7c58f3375"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1735 det M; transpose formula matches score field",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M214 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "38ab13c0e119249bfcb39c5cf28932fa97f61fc74c34079fd30322900af1012c",
    "words": "5dc013b5e26944efdfc82637c6e68655119909905527232f3424bba7c58f3375"
   }
  ],
@@ -789,6 +829,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "b3d65b7b5859a6e6a674103df9619365b4d3c252cd8c4a7348020cc67af34997",
    "words": "dbd46597e290a39a8774e06623dfaaf0d388547cd1e1ace0692b0b62cb1188e8"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1744 noncommuting score subspace in pair (rho,P)",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M209 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "498f1a0ac65e629fabaf9be9f7401b59e03d5150cba46da6fb0d2405ee3075a1",
+   "words": "dbd46597e290a39a8774e06623dfaaf0d388547cd1e1ace0692b0b62cb1188e8"
   }
  ],
  "sec:conclusion \\rho": [
@@ -831,6 +881,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "b3d65b7b5859a6e6a674103df9619365b4d3c252cd8c4a7348020cc67af34997",
    "words": "b2dc2c59b4ba266538e28563f0ada2a578d6b7e69f83d1d68c90ba9e38b13498"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1744 state in the pointwise pair (rho,P)",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M211 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "498f1a0ac65e629fabaf9be9f7401b59e03d5150cba46da6fb0d2405ee3075a1",
+   "words": "b2dc2c59b4ba266538e28563f0ada2a578d6b7e69f83d1d68c90ba9e38b13498"
   }
  ],
  "sec:conclusion f": [
@@ -862,6 +922,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M307 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "c7f54f3971c82f52ca34ae3dd8245be45098e12811d6bde6a60cd69e4017e6b4",
+   "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1731 metric function outside the power family",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M205 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "6b4bf3f655c660702762a03716b7c96ea2a5551dfd44e71b319cb886a4be7414",
    "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
   }
  ],
@@ -905,6 +975,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "b3d65b7b5859a6e6a674103df9619365b4d3c252cd8c4a7348020cc67af34997",
    "words": "3cf959747958bbe3d84385e1e26044e18c5516b873b21896e5682dd2cc776993"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1731 family includes BKM endpoint q=0",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M207 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "498f1a0ac65e629fabaf9be9f7401b59e03d5150cba46da6fb0d2405ee3075a1",
+   "words": "3cf959747958bbe3d84385e1e26044e18c5516b873b21896e5682dd2cc776993"
   }
  ],
  "sec:conclusion h": [
@@ -926,6 +1006,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M309 at cf503fdc96b42620214e1cb9977e38f88bb66e33",
    "run": "c983964a-0c66-4c8a-913b-99374b2ee626",
    "text": "a9b7cc6006faee49124db92b8fbc645ef9d3e7d52a73a6aaca3951197e21e73f",
+   "words": "d7c2d04fdfe6da09ac15c97207280a3a8415cd1d33731128cfc27e0cc7a6dfe3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1718 derivative h' of function defined at 413",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M212 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "38ab13c0e119249bfcb39c5cf28932fa97f61fc74c34079fd30322900af1012c",
    "words": "d7c2d04fdfe6da09ac15c97207280a3a8415cd1d33731128cfc27e0cc7a6dfe3"
   }
  ],
@@ -969,6 +1059,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "b3d65b7b5859a6e6a674103df9619365b4d3c252cd8c4a7348020cc67af34997",
    "words": "39849857c94238e0b9d1aa9dc1088db6a068c0ff3ccbb293b03a19879434eb2f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1730 dimension restricted to n at least 4",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M204 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "498f1a0ac65e629fabaf9be9f7401b59e03d5150cba46da6fb0d2405ee3075a1",
+   "words": "39849857c94238e0b9d1aa9dc1088db6a068c0ff3ccbb293b03a19879434eb2f"
   }
  ],
  "sec:conclusion q": [
@@ -1011,6 +1111,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "b3d65b7b5859a6e6a674103df9619365b4d3c252cd8c4a7348020cc67af34997",
    "words": "94341f24f5f5a5e542b5284ab17b65f9d0555cc2a4f948b185fd5701eaa64b88"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1731 exponent ranges over closed unit interval",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M208 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "498f1a0ac65e629fabaf9be9f7401b59e03d5150cba46da6fb0d2405ee3075a1",
+   "words": "94341f24f5f5a5e542b5284ab17b65f9d0555cc2a4f948b185fd5701eaa64b88"
   }
  ],
  "sec:conclusion r": [
@@ -1033,6 +1143,38 @@
    "run": "c983964a-0c66-4c8a-913b-99374b2ee626",
    "text": "a9b7cc6006faee49124db92b8fbc645ef9d3e7d52a73a6aaca3951197e21e73f",
    "words": "3ceea1cdfafd97d978b2aaabc42e6bf45d0e32d29e4e129453bbe00cf53b2fea"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1718 real argument of h'",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M213 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "38ab13c0e119249bfcb39c5cf28932fa97f61fc74c34079fd30322900af1012c",
+   "words": "3ceea1cdfafd97d978b2aaabc42e6bf45d0e32d29e4e129453bbe00cf53b2fea"
+  }
+ ],
+ "sec:conclusion t": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "6b4bf3f655c660702762a03716b7c96ea2a5551dfd44e71b319cb886a4be7414",
+   "words": "93d89f1c099ba308589a6b9fa5ad89d652ce675b23c7c85f74a219cbf903cc9b"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1731 integration variable is positive argument of f",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M206 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "6b4bf3f655c660702762a03716b7c96ea2a5551dfd44e71b319cb886a4be7414",
+   "words": "93d89f1c099ba308589a6b9fa5ad89d652ce675b23c7c85f74a219cbf903cc9b"
   }
  ],
  "sec:global A": [
@@ -1065,6 +1207,36 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
    "words": "6b3440e0c92b4927941763143a2c07e29fb9887bf6c01fdb99455379723aa85c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:299 defines A(v)=\\sum_i v_i A_i, so in this section A is the linear parametrization \\mathbb{R}^d\\to P and not a fixed Hermitian matrix; add a sec:global entry for the map A, with A(v) the resulting traceless score.",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M61 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "6b3440e0c92b4927941763143a2c07e29fb9887bf6c01fdb99455379723aa85c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "bff2deae7700cdba82d8b2aa300d2e794d91a6ba92d650e9f72a8a7767bf0121",
+   "words": "24f961b7fc3872fc46f8750e1ee1d4137d4df6a8eb29681cb7503721415911e9"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:299 A(v) sums coefficients against fixed basis",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M4 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "bff2deae7700cdba82d8b2aa300d2e794d91a6ba92d650e9f72a8a7767bf0121",
+   "words": "24f961b7fc3872fc46f8750e1ee1d4137d4df6a8eb29681cb7503721415911e9"
   }
  ],
  "sec:global A_1": [
@@ -1097,6 +1269,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
    "words": "37ae5581f03b1eaffc90894af627be5cc8f7463986079e8ac5185b125d0a52a2"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:297 first element of fixed real basis",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M62 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "37ae5581f03b1eaffc90894af627be5cc8f7463986079e8ac5185b125d0a52a2"
   }
  ],
  "sec:global A_d": [
@@ -1128,6 +1310,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M80 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
+   "words": "71c9b023e0766ed1166d4a3d4f7e579eb5bf7f3bbe4bba25578c06037fc59f18"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:297 last element, d=dim P",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M64 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
    "words": "71c9b023e0766ed1166d4a3d4f7e579eb5bf7f3bbe4bba25578c06037fc59f18"
   }
  ],
@@ -1170,6 +1362,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M4 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
+   "words": "c17856caa7a42ea0a646dafb560f2ee9f192377eec83861e6ef90a4ac3d77f10"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:307 both basis elements index Gram entries",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M63 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
    "words": "c17856caa7a42ea0a646dafb560f2ee9f192377eec83861e6ef90a4ac3d77f10"
   }
  ],
@@ -1236,6 +1438,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M30 at 62a3ccf2f0ecdb77d3ba7d7f0f035925a4b8da11",
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
+   "words": "a7e99fd59b72f8520266ffef8c24c52fca7442bad3765244e8d2a225e25f8e14"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:299 aliases substitute basis or combined scores",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M74 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
    "words": "a7e99fd59b72f8520266ffef8c24c52fca7442bad3765244e8d2a225e25f8e14"
   }
  ],
@@ -1343,6 +1555,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
    "words": "76c141afe5943df0925691626476ef24c36967ed2e0c39f1fa29a73d77926486"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:306 symmetric positive definite Jacobian du F",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M70 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "76c141afe5943df0925691626476ef24c36967ed2e0c39f1fa29a73d77926486"
   }
  ],
  "sec:global H": [
@@ -1397,6 +1619,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
    "words": "9de6239e6d1a92e8551e5403bb29f94788d7a587ccc9025cabf513670dfc7083"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:308 basis independence taken modulo I",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M65 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "9de6239e6d1a92e8551e5403bb29f94788d7a587ccc9025cabf513670dfc7083"
   }
  ],
  "sec:global J_\\rho": [
@@ -1428,6 +1660,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M76 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
+   "words": "a18831326fa38f649e1385425a9d66d1f3c801b0237714104964340ef9dee816"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:300 R f(L R^{-1}) gives same multiplier",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M60 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
    "words": "a18831326fa38f649e1385425a9d66d1f3c801b0237714104964340ef9dee816"
   }
  ],
@@ -1573,6 +1815,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
    "words": "64358e7f99334386a3a079c4cf8278feaba5686eba250dfe863e9503adf2ce86"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:312 all subscripts are constant expectation velocities",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M71 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "64358e7f99334386a3a079c4cf8278feaba5686eba250dfe863e9503adf2ce86"
   }
  ],
  "sec:global \\Phi^s_v": [
@@ -1639,6 +1891,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
    "words": "74c13f45642081af17f15dac0f5c99c2531c56e27c6367401bb1c916afe683ca"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:298 real scalars for v in R^d",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M73 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "74c13f45642081af17f15dac0f5c99c2531c56e27c6367401bb1c916afe683ca"
   }
  ],
  "sec:global \\mathcal{B}": [
@@ -1670,6 +1932,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M86 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
+   "words": "907555e3f31ef3cc0310a83ee68fcc4d2eef6f6032932a32d2c853e81f702410"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:341 target of the retraction c",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M69 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
    "words": "907555e3f31ef3cc0310a83ee68fcc4d2eef6f6032932a32d2c853e81f702410"
   }
  ],
@@ -1833,6 +2105,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
    "words": "fab2863fa0c7a66cf2a6a1e47203918a5fcb3699486001ea62bf2f0d7e9e51be"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:341 c(p)=E_1(p), values in B",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M59 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "fab2863fa0c7a66cf2a6a1e47203918a5fcb3699486001ea62bf2f0d7e9e51be"
   }
  ],
  "sec:global c_0": [
@@ -1877,6 +2159,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
    "words": "14dcf2cb1616216befd58e49e86837d7311b79480412b971f649e32a0d1cc938"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:298 d=dim P; lines 314, 334 differentials",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M5 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "d2e91861cd866b587773d460e1c6fc34cd1c9626d338fbe73a9ad5579733f576"
   }
  ],
  "sec:global f": [
@@ -1908,6 +2200,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M69 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
+   "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:300 same f inside J_rho calculus",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M58 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
    "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
   }
  ],
@@ -2007,6 +2309,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
    "words": "63d56452e1228c456aaa6816e4c8d38416be2335c70974d60b70ad2a0f7507a7"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:299 sums basis scores; matrix diagonal at 319",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M66 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "63d56452e1228c456aaa6816e4c8d38416be2335c70974d60b70ad2a0f7507a7"
   }
  ],
  "sec:global j": [
@@ -2038,6 +2350,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M83 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
+   "words": "9f43f6141a90f61cf46fbc230b3bd470f94c8f8b10834724a7de961ee14e67a4"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:306 column index of Jacobian matrix G",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M67 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
    "words": "9f43f6141a90f61cf46fbc230b3bd470f94c8f8b10834724a7de961ee14e67a4"
   }
  ],
@@ -2249,6 +2571,26 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "91338351c29f39eafaae20156083652f4a00bc913fe634c103fe449a9b8dadd8",
    "words": "f322a1c3f51e58b8dd014c574faec774ea8b5f1c5b07c64a17070eaa6e01db6e"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:298-299 first uses v as the coefficient vector of the score A(v)=\\sum_i v_i A_i (also in Fv and at main.tex:318), whereas only main.tex:310-314 uses it as expectation velocity; describe v as a vector in \\mathbb{R}^d serving as score coefficients in A(v) and expectation velocity in X_v.",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M72 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "f322a1c3f51e58b8dd014c574faec774ea8b5f1c5b07c64a17070eaa6e01db6e"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:314 du X_v=v; line 298 v in R^d",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M6 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "60968c2454d15e4eb16f43ffec0e39040560afc9648f9a6bce472fe4fa8930f7",
+   "words": "cc8d3cfb4522e5b5725db88d4f017a462aaef6c6f10bfb283d305fdb6e4a645d"
   }
  ],
  "sec:global v_i": [
@@ -2329,6 +2671,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "0a7a91788a28600bcbc6829505fb6b7ca0821f0c9961ea3151c0741fa8c66611",
    "words": "6b3440e0c92b4927941763143a2c07e29fb9887bf6c01fdb99455379723aa85c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:928 diagonal score is a Hermitian observable",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M108 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
+   "words": "6b3440e0c92b4927941763143a2c07e29fb9887bf6c01fdb99455379723aa85c"
   }
  ],
  "sec:higher-n A_b": [
@@ -2350,6 +2702,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M191 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "1f9b411ea22373add505d70bc4aa2ac0542d8782bbe6f27dc87c206bd9e7aebb"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1030 E_bb minus I/n, belongs to P",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M159 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "1f9b411ea22373add505d70bc4aa2ac0542d8782bbe6f27dc87c206bd9e7aebb"
   }
  ],
@@ -2383,6 +2745,38 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "0bc4612c2a32b4efeffe558649f11080e623b605f4f5bd0f8928da130a95ed6e"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:928 block summand; A_j at 930",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M127 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "0bc4612c2a32b4efeffe558649f11080e623b605f4f5bd0f8928da130a95ed6e"
+  }
+ ],
+ "sec:higher-n A_{ij}": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "2cadf23f1018855f37aeeb7d5a8725fb8ea31341455814f1f602687e5c8f5c5e"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1141 entries of U^*AU in moving frame",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M189 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "2cadf23f1018855f37aeeb7d5a8725fb8ea31341455814f1f602687e5c8f5c5e"
   }
  ],
  "sec:higher-n B": [
@@ -2415,6 +2809,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "ee97c170c78e336a50db6262ea05f0776cfe29890d5d9ef793811b233582f4f4",
    "words": "fcb5a0ab864eb397fedda362c4665e4d44a0e40008a92f3e965ecfb722ba3987"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1076 second score in vanishing bracket",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M109 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "499761c9e5c662353a73a036f66100a60532c7070d56ae9be018b79c8384f600",
+   "words": "fcb5a0ab864eb397fedda362c4665e4d44a0e40008a92f3e965ecfb722ba3987"
   }
  ],
  "sec:higher-n B_c": [
@@ -2436,6 +2840,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M177 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "ce7e4020a8843e9fabc756642bee0f6d1ba4d8a65693d682aa00ca185390d0b1"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:891 diagonal block of faithful rho",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M145 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "ce7e4020a8843e9fabc756642bee0f6d1ba4d8a65693d682aa00ca185390d0b1"
   }
  ],
@@ -2469,6 +2883,26 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "8e86ff5de7612f69669cdb1ac048b246abaaa37b2a1f12a193d9a2f4d55ca59c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:1102 defines the classes by the positive ratio M_ai/M_aj in (0,infinity), not a projective ratio in P^1; the partition is the same here, but use the source's ratio and range.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M165 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "8e86ff5de7612f69669cdb1ac048b246abaaa37b2a1f12a193d9a2f4d55ca59c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1102 classes of rows by positive ratio",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M17 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "e55ce6ed42b787040dd93fe67e54cd341d6a1e9ab794815981a1f7c6830639ea"
   }
  ],
  "sec:higher-n C": [
@@ -2501,6 +2935,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "ee97c170c78e336a50db6262ea05f0776cfe29890d5d9ef793811b233582f4f4",
    "words": "fff4d4b590de0a45bd66f39a4ff6840c60173c48086bea6b38dc814b5b459d63"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1077 two-gap kernel from equation at 441",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M116 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "499761c9e5c662353a73a036f66100a60532c7070d56ae9be018b79c8384f600",
+   "words": "fff4d4b590de0a45bd66f39a4ff6840c60173c48086bea6b38dc814b5b459d63"
   }
  ],
  "sec:higher-n E": [
@@ -2522,6 +2966,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M182 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "d4ff6162df95f96d8d06d758c41fe983079e7b30139a33070608dfc02c103f4b"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:977 eigenspace of dimension at least two",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M150 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "d4ff6162df95f96d8d06d758c41fe983079e7b30139a33070608dfc02c103f4b"
   }
  ],
@@ -2564,6 +3018,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M53 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "0a7a91788a28600bcbc6829505fb6b7ca0821f0c9961ea3151c0741fa8c66611",
+   "words": "4ac89abe80f5196cfb87f6c6a478913402e95f3165254a617868adba12e2e8c8"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:986 diagonal units E_aa; E_bb at 1030",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M114 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
    "words": "4ac89abe80f5196cfb87f6c6a478913402e95f3165254a617868adba12e2e8c8"
   }
  ],
@@ -2617,6 +3081,26 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "0a7a91788a28600bcbc6829505fb6b7ca0821f0c9961ea3151c0741fa8c66611",
    "words": "80e54ca4071cf3ceb6fda24c0129f4e7adf2483c3150be7ced20d6cf9f906e2f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:931 evaluates F_{A_c} at sigma_c, so it is a field on S_{n_c} with formula J_{sigma_c}A_c-Tr(sigma_c A_c)sigma_c, not a field on S_n; add this block case or give F_{A_c} its own entry.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M105 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
+   "words": "80e54ca4071cf3ceb6fda24c0129f4e7adf2483c3150be7ced20d6cf9f906e2f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:86 gradient formula matches; A_b at 1030",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M10 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
+   "words": "6e6356f36c08c0561c323a325cf0a7df611ebfc6163a1628f172d3ce8a97d613"
   }
  ],
  "sec:higher-n F_B": [
@@ -2648,6 +3132,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M142 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "0a7a91788a28600bcbc6829505fb6b7ca0821f0c9961ea3151c0741fa8c66611",
+   "words": "98e6e9a4814c68788f4b68553aef2eece37c5e5e11905a9b9d2a652e7e52a747"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1076 gradient field of score B",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M110 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
    "words": "98e6e9a4814c68788f4b68553aef2eece37c5e5e11905a9b9d2a652e7e52a747"
   }
  ],
@@ -2701,6 +3195,70 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "4bcbb76492773e4d71158ae704a8637245c15e4fdcda8bdd67236f93de9c49bd",
    "words": "ffa2431f72482d8f6ee7304f29cf8cedecc828ffb25c592c714e84809178d556"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:934 uses F_{P_c} for the distribution of block scores P_c through sigma_c, so it lives on S_{n_c}, not S_n, and is not spanned by scores in P; state this block case or give F_{P_c} its own entry.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M104 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "efc820779cf9b433b1bd3e049fd0d43b7c5466de46fe297975bf68a369091b1d",
+   "words": "ffa2431f72482d8f6ee7304f29cf8cedecc828ffb25c592c714e84809178d556"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:93 set of F_A for A in P",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M9 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "efc820779cf9b433b1bd3e049fd0d43b7c5466de46fe297975bf68a369091b1d",
+   "words": "d39b170bd6c93df059609d305c94d62fb00007ca84b94906ac5021b329ff00b1"
+  }
+ ],
+ "sec:higher-n F_{A_c}": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "36c76c05c0b5a4c3ca386a62727c606ad7952cfb020839c3e15e9c8c39eff06e"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:931 sigma_c'=F_{A_c}(sigma_c) on the block",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M19 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "36c76c05c0b5a4c3ca386a62727c606ad7952cfb020839c3e15e9c8c39eff06e"
+  }
+ ],
+ "sec:higher-n F_{P_c}": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "c37a2da2ae9f25e4f6d609e57d7f315628d84130ffa6c6330409065bdb7cd688"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:934 projected patch integrates F_{P_c} through sigma_c",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M20 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "c37a2da2ae9f25e4f6d609e57d7f315628d84130ffa6c6330409065bdb7cd688"
   }
  ],
  "sec:higher-n H": [
@@ -2722,6 +3280,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M180 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "ab8cb9aa7c16e435a98e4b22b57baf492e95b7c3b2801b00f438c27591130438"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:908 formula matches; positive k gives increase",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M148 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "ab8cb9aa7c16e435a98e4b22b57baf492e95b7c3b2801b00f438c27591130438"
   }
  ],
@@ -2765,6 +3333,36 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "0a7a91788a28600bcbc6829505fb6b7ca0821f0c9961ea3151c0741fa8c66611",
    "words": "9de6239e6d1a92e8551e5403bb29f94788d7a587ccc9025cabf513670dfc7083"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:939 writes A_c=a_c I on a component, where I is the n_c by n_c identity, not n by n; say the identity matrix of the indicated size.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M111 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
+   "words": "9de6239e6d1a92e8551e5403bb29f94788d7a587ccc9025cabf513670dfc7083"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "f253b77c311e2ad4ba11c7e115657d4abb0789db1239b0b4f0a15dbe737164b5"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:939 block identity; line 985 full identity",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M11 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "f253b77c311e2ad4ba11c7e115657d4abb0789db1239b0b4f0a15dbe737164b5"
   }
  ],
  "sec:higher-n J": [
@@ -2777,6 +3375,26 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "89d6bde98d48ff8dfcde76a849d8e73bb7d9025cc7dfc42a6a367d0563e17c2b"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:73 makes J_rho multiply entries by positive means, so it is positive definite for the Hilbert-Schmidt product but not positivity-preserving in general (SLD fails), as \"Positive superoperator\" normally means; correct the type to \"Positive-definite self-adjoint linear operator on matrices (Hilbert-Schmidt inner product)\".",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M22 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "80939392c706f19af744f6eb4bdaa422e14ad820954ab27230d2a9596d1dbbe8"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:72 positive real entry multipliers; block use at 929",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M3 at e6a1032a916c21252615d2d506b03a91bf257ad4",
+   "run": "ae751d7d1b95be6ea",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "159a4952194790590f6657e6690967f2c7b86ca5dbbf7012dc7c53603fb2704a"
   }
  ],
  "sec:higher-n K": [
@@ -2799,6 +3417,26 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "7f95f25f2719bef71a1d72f6af29ba072576e6835b2b25e4f8bdc7bfcb86a059"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:1102 defines the K classes by the positive ratio M_ai/M_aj, whereas the entry uses the projective notation [M_ai:M_aj] that the source does not use; replace it with M_ai/M_aj.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M166 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "7f95f25f2719bef71a1d72f6af29ba072576e6835b2b25e4f8bdc7bfcb86a059"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1102 K counts row classes by ratio",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M2 at e6a1032a916c21252615d2d506b03a91bf257ad4",
+   "run": "ae751d7d1b95be6ea",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "12f732d8dda8c24820a27f904dd2f16d4904e1ae0a327d4654ef83c7c1ef2480"
   }
  ],
  "sec:higher-n K^{(pq)}": [
@@ -2821,6 +3459,26 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "8ee3c3ac12373ab5d32e7e2e402f1b02e6ec506cfa6b8d83559a9833d0d1d2cb"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1092 entry formula and skew symmetry agree",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M164 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "8ee3c3ac12373ab5d32e7e2e402f1b02e6ec506cfa6b8d83559a9833d0d1d2cb"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1091 entry formula; skew because X Hermitian",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M1 at e6a1032a916c21252615d2d506b03a91bf257ad4",
+   "run": "ae751d7d1b95be6ea",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "5207fc6d69d25c1e8f218c8f98aa6d0da418fb3607ecb47f113fa4d794d31a0c"
   }
  ],
  "sec:higher-n L": [
@@ -2843,6 +3501,26 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "2ae6758ebe6b3b9bc437f6b103936121136a1d8f667fd50b365fa05fae62259c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:960 and main.tex:997 use L for every n>=2, not only n>=3; change the range to n>=2.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M142 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "2ae6758ebe6b3b9bc437f6b103936121136a1d8f667fd50b365fa05fae62259c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:963 local manifold, n>=2; 1061 assumes n>=3",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M15 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "60b1a05b1f1ae37b4234979e26b7b37ec315ff98643b5fd8fc752a183f9d45bd"
   }
  ],
  "sec:higher-n L_{\\mathrm{reg}}": [
@@ -2864,6 +3542,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M186 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "bb43d8252a4e61831dc59a7ca824db9004e9de6414a52217f318d53f609596a2"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:992 simple spectrum and invertible M",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M154 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "bb43d8252a4e61831dc59a7ca824db9004e9de6414a52217f318d53f609596a2"
   }
  ],
@@ -2896,6 +3584,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M149 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "ee97c170c78e336a50db6262ea05f0776cfe29890d5d9ef793811b233582f4f4",
+   "words": "5dc013b5e26944efdfc82637c6e68655119909905527232f3424bba7c58f3375"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:992 squared moduli; differential agrees with 687",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M117 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "499761c9e5c662353a73a036f66100a60532c7070d56ae9be018b79c8384f600",
    "words": "5dc013b5e26944efdfc82637c6e68655119909905527232f3424bba7c58f3375"
   }
  ],
@@ -2939,6 +3637,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "ee97c170c78e336a50db6262ea05f0776cfe29890d5d9ef793811b233582f4f4",
    "words": "0820cb78252f9956495e7a43686e74bb7cc0758a9599ab26d1798dda373172ba"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1101 entries in columns i and j",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M118 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "499761c9e5c662353a73a036f66100a60532c7070d56ae9be018b79c8384f600",
+   "words": "0820cb78252f9956495e7a43686e74bb7cc0758a9599ab26d1798dda373172ba"
   }
  ],
  "sec:higher-n M_{bi}": [
@@ -2961,6 +3669,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "19fd9ca6fcb98b9ba6e60e182b02f918664c120bb129bf26ba20ff2e98ae61d6"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1024 entry in row b, column i",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M160 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "19fd9ca6fcb98b9ba6e60e182b02f918664c120bb129bf26ba20ff2e98ae61d6"
   }
  ],
  "sec:higher-n N": [
@@ -2972,6 +3690,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M63 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "9536f73b268f5f47be7789be04fa62f4172749e7f1ced07747518ed38b21399f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1016 simple-spectrum open set; N' at 1020",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M171 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "9536f73b268f5f47be7789be04fa62f4172749e7f1ced07747518ed38b21399f"
   }
  ],
@@ -2995,6 +3723,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "1502d584b702e3a189022b78f63cf33d9b382362b30df3b1e73dd21d8fa6a962"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:888 real diagonal scores modulo scalars",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M137 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "1502d584b702e3a189022b78f63cf33d9b382362b30df3b1e73dd21d8fa6a962"
   }
  ],
  "sec:higher-n P_E": [
@@ -3016,6 +3754,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M183 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "7957a4211dc7e8855502ac64a88307cb5e9035d08b5ee36df6a9940cfe3a8b19"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:977 orthogonal projector; continued along flow 980",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M151 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "7957a4211dc7e8855502ac64a88307cb5e9035d08b5ee36df6a9940cfe3a8b19"
   }
  ],
@@ -3039,6 +3787,38 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "c1b6be25bf0db22c4914dceb26660e3e0ec4f077d793bdbe4f6ddf2b1f4b07d0"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1027 smooth projector u_i u_i^*",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M157 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "c1b6be25bf0db22c4914dceb26660e3e0ec4f077d793bdbe4f6ddf2b1f4b07d0"
+  }
+ ],
+ "sec:higher-n R": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "0c99e335111249d9978521c490feba0a069b90a5e4ef19b9414940ecffb81099"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1165 positive constant in linear gap bound",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M191 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "0c99e335111249d9978521c490feba0a069b90a5e4ef19b9414940ecffb81099"
   }
  ],
  "sec:higher-n S_1": [
@@ -3060,6 +3840,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M201 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "67f39c03683d8edc596a4f9e872a6c3d351dc26ac07dc617ab329b0e9c30dd99"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1006 first side of nontrivial partition",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M169 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "67f39c03683d8edc596a4f9e872a6c3d351dc26ac07dc617ab329b0e9c30dd99"
   }
  ],
@@ -3083,6 +3873,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "57e64439a668856247dcfddd834992689b4063af14f85cb9c03fed219f438548"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1006 second side of nontrivial partition",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M170 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "57e64439a668856247dcfddd834992689b4063af14f85cb9c03fed219f438548"
   }
  ],
  "sec:higher-n S_i": [
@@ -3105,6 +3905,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "db472fc42294596e5eb8b40acabe6bf035ad0ad0532045a7856cc3dba6646b4a"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1024 positive rows; nonempty by column sum",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M156 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "db472fc42294596e5eb8b40acabe6bf035ad0ad0532045a7856cc3dba6646b4a"
   }
  ],
  "sec:higher-n T_{pq}": [
@@ -3116,6 +3926,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M77 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "f57447152da188fdfcdf2433ef3b470c9801f1ff892d76641224a60f7ed705a7"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1087 off-diagonal entry from formula at 457",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M185 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "f57447152da188fdfcdf2433ef3b470c9801f1ff892d76641224a60f7ed705a7"
   }
  ],
@@ -3139,6 +3959,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "f493a024fc26af1463b7a590ae7d83aeb44660885785315071f998761207cd1d"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:974 neighborhood in V; eigenframe at 992",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M143 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "f493a024fc26af1463b7a590ae7d83aeb44660885785315071f998761207cd1d"
   }
  ],
  "sec:higher-n U_{ai}": [
@@ -3150,6 +3980,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M71 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "7e9c67b6d60b8881f68b4e0bbc6e80de32e456deb4ee45e6517bf71daecea777"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:992 eigenframe entries; column pairs at 1092",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M179 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "7e9c67b6d60b8881f68b4e0bbc6e80de32e456deb4ee45e6517bf71daecea777"
   }
  ],
@@ -3173,6 +4013,26 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "9f4994d6b389a786917feeb1e4c3a4652d5beda413156c054218c1944c1c58c6"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:970 takes V to be only a nonempty open subset of L and never assumes connectedness; replace \"Connected open subset\" by \"Nonempty open subset on which the discriminant vanishes\".",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M134 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "9f4994d6b389a786917feeb1e4c3a4652d5beda413156c054218c1944c1c58c6"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:970 nonempty open subset with vanishing discriminant",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M14 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "46e313cd8cb4f9e142e7fb1e223bec17075aaa53445ba70387bcdffe1ea4380f"
   }
  ],
  "sec:higher-n W": [
@@ -3184,6 +4044,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M73 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "7b5547d0c26332c1726c1f752e533a26a057f6575ddad442b2201f93b2386117"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1075 connected image of eigenvalue-gap coordinates",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M181 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "7b5547d0c26332c1726c1f752e533a26a057f6575ddad442b2201f93b2386117"
   }
  ],
@@ -3217,6 +4087,26 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "e793992018aebc34430d1f50b4cc0c3522fc38f9757bfdfc693970cb26d47a59"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:1042 uses W^(i)_{ab} as a scalar matrix entry, but this alias is typed as a Hermitian matrix and its entry meaning is not stated; add \"with (a,b) entry W^(i)_{ab}, a complex number\" or give the entry its own row.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M158 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "e793992018aebc34430d1f50b4cc0c3522fc38f9757bfdfc693970cb26d47a59"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1041 defining sum, Hermitian; block-diagonal at 1043",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M16 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "c208ded9e179f28b52593da843d90d1c716e11585bc9cea0cddef0b66a43f6ef"
   }
  ],
  "sec:higher-n X^{(pq)}": [
@@ -3249,6 +4139,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "4e65eb62d7e5b4006e32a8a41f6d120029f5631f06b910132a1d6419f032357a"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1085 weighted sum; ij instance at 1103",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M163 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "4e65eb62d7e5b4006e32a8a41f6d120029f5631f06b910132a1d6419f032357a"
   }
  ],
  "sec:higher-n X^{(pq)}_{ab}": [
@@ -3271,6 +4171,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "0a733499390c8dcf6a0af8912566f974d3fb34791bfe435770d48b3d0fd4ce87"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1092 complex entry of Hermitian X^(pq)",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M135 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "0a733499390c8dcf6a0af8912566f974d3fb34791bfe435770d48b3d0fd4ce87"
   }
  ],
  "sec:higher-n Z_i": [
@@ -3292,6 +4202,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M187 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "1b68c966f6c0025ecfe32034008d1d23b2975fa4c1d884764ad1280a1a0d4837"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1023 rows identically vanishing on N'",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M155 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "1b68c966f6c0025ecfe32034008d1d23b2975fa4c1d884764ad1280a1a0d4837"
   }
  ],
@@ -3325,6 +4245,38 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "0a7a91788a28600bcbc6829505fb6b7ca0821f0c9961ea3151c0741fa8c66611",
    "words": "bffc77111bcd81285a1fbb1876013288ddc8ef268869d9992e69fcddc5092731"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:198 edges mark nonzero off-diagonal entries",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M107 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
+   "words": "bffc77111bcd81285a1fbb1876013288ddc8ef268869d9992e69fcddc5092731"
+  }
+ ],
+ "sec:higher-n \\Omega": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "669ef7bacae41d7cbab3f6d52fe667447421a89aab015412ff52222d540c5384"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1144 entry formula matches and is skew-Hermitian",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M190 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "669ef7bacae41d7cbab3f6d52fe667447421a89aab015412ff52222d540c5384"
   }
  ],
  "sec:higher-n \\Omega^{A_b}": [
@@ -3337,6 +4289,26 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "fd912eebd82b0f101045aa86e793228becbb471d56435d28bcd3155bce26c80f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:1033 uses Omega^{A_b}_{ji} as a scalar entry equal to -k(s_j-s_i) conj(U_bj) U_bi, but this alias is typed as a matrix with no entry meaning; add that entry formula or give the entry its own row.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M180 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "fd912eebd82b0f101045aa86e793228becbb471d56435d28bcd3155bce26c80f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1033 entry formula matches; k odd gives skewness",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M21 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "602ed695d3874686d12dcb6fcc1ac177e94b475204eae694121e526b5dcd8adc"
   }
  ],
  "sec:higher-n \\alpha": [
@@ -3359,6 +4331,16 @@
    "run": "683bcba8-07d4-407a-981a-771d4df808dd",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "4292808a777bfddec7047c06a2671ba80b8341c914dd298cefe108f3918b625a"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1088 summation index; figure radius also covered",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M172 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "4292808a777bfddec7047c06a2671ba80b8341c914dd298cefe108f3918b625a"
   }
  ],
  "sec:higher-n \\beta": [
@@ -3371,6 +4353,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "0b4b047724c6203322a2c231fdbd93f9f90ce291b6703e207ed5a2664add77a2"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1088 second index of bilinear sum",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M173 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "0b4b047724c6203322a2c231fdbd93f9f90ce291b6703e207ed5a2664add77a2"
   }
  ],
  "sec:higher-n \\gamma_c": [
@@ -3382,6 +4374,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M68 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "ec6c5e22a2662bd9e489789472b156e662f0ee5b189928f4fd62628e5d50f18a"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:941 qubit curve driven by diagonal Pauli",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M176 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "ec6c5e22a2662bd9e489789472b156e662f0ee5b189928f4fd62628e5d50f18a"
   }
  ],
@@ -3405,6 +4407,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "1d5b7d191148624b6723fbf47b86a04cbdd63e49390931d24d9887b29db7057b"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:906 unit direction of edge Bloch vector",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M133 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "1d5b7d191148624b6723fbf47b86a04cbdd63e49390931d24d9887b29db7057b"
   }
  ],
  "sec:higher-n \\lambda": [
@@ -3417,6 +4429,38 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "8831b5cc797f579f4fb2f5a6f307ed2a77bc2850afd166ae88cc6d69738d8d75"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1014 decreasing order; interval eigenvalues at 975",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M178 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "8831b5cc797f579f4fb2f5a6f307ed2a77bc2850afd166ae88cc6d69738d8d75"
+  }
+ ],
+ "sec:higher-n \\psi_m": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "2e40286c7b1294b734cffe847793b888a0cc0bf87946c7faabf664dce0ca07dc"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1151 top-m sum; convexity at 1158",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M188 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "2e40286c7b1294b734cffe847793b888a0cc0bf87946c7faabf664dce0ca07dc"
   }
  ],
  "sec:higher-n \\rho": [
@@ -3459,6 +4503,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "4bcbb76492773e4d71158ae704a8637245c15e4fdcda8bdd67236f93de9c49bd",
    "words": "b2dc2c59b4ba266538e28563f0ada2a578d6b7e69f83d1d68c90ba9e38b13498"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:889 faithful state, matching definition at 65",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M106 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "efc820779cf9b433b1bd3e049fd0d43b7c5466de46fe297975bf68a369091b1d",
+   "words": "b2dc2c59b4ba266538e28563f0ada2a578d6b7e69f83d1d68c90ba9e38b13498"
   }
  ],
  "sec:higher-n \\rho_{aa}": [
@@ -3470,6 +4524,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M156 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "95ad6e6aabca1a5985d30501c5b74a0913b052ca8b4a10589f9a8fa8c7583b78"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:920 equals 1/n at determinant maximizer",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M124 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "95ad6e6aabca1a5985d30501c5b74a0913b052ca8b4a10589f9a8fa8c7583b78"
   }
  ],
@@ -3483,6 +4547,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "70c1efba752c3196618e3c34d9facc04ce68c3317ea393086436bdf936f01151"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:916 population at first edge endpoint",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M122 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "70c1efba752c3196618e3c34d9facc04ce68c3317ea393086436bdf936f01151"
   }
  ],
  "sec:higher-n \\rho_{jj}": [
@@ -3494,6 +4568,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M155 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "976f462313d609612fe4414daa63e9cc3d414463536b3e00d11f1c875c9af8c9"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:916 population at second edge endpoint",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M123 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "976f462313d609612fe4414daa63e9cc3d414463536b3e00d11f1c875c9af8c9"
   }
  ],
@@ -3517,6 +4601,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "d9a3f19f2de0cd892d5f21a12bb2cf913cc3f27d22305c3ed31a68c5e7c0181d",
    "words": "71829e47c74587ec1eff30db4a95e55afd2213e70c407dc64a6ca00ed6b0b151"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:999 state ranging over the leaf L",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M121 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "a49d5a408a9ac46d5d5985ba5d79c19869dfca8ea974991c31f3e4304beda0dc",
+   "words": "71829e47c74587ec1eff30db4a95e55afd2213e70c407dc64a6ca00ed6b0b151"
   }
  ],
  "sec:higher-n \\sigma_0": [
@@ -3538,6 +4632,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M184 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "29b368a4993f2f8ef5f04565ebaf4bb34013b1137c8e5af12d1f340cba6c7ecf"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:970 maximizes distinct eigenvalue count on V",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M152 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "29b368a4993f2f8ef5f04565ebaf4bb34013b1137c8e5af12d1f340cba6c7ecf"
   }
  ],
@@ -3571,6 +4675,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "f461099c294e50e69f0420297eaa5a3a74211248e975605f099ad02af5e30b6f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:892 block divided by its trace",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M147 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "f461099c294e50e69f0420297eaa5a3a74211248e975605f099ad02af5e30b6f"
   }
  ],
  "sec:higher-n a": [
@@ -3593,6 +4707,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "16cccb26ed780bba96aa0b8d89206d94bc2db033a668d2f1d302c63feb72e9c8"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1089 traceless vector; row index at 992",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M138 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "16cccb26ed780bba96aa0b8d89206d94bc2db033a668d2f1d302c63feb72e9c8"
   }
  ],
  "sec:higher-n a_\\alpha": [
@@ -3605,6 +4729,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "c5cb2f0e958425637489ba929300bdefc738291eacdc45196bc3dad5bb6d2136"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1088 coefficient of A in bilinear sum",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M186 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "c5cb2f0e958425637489ba929300bdefc738291eacdc45196bc3dad5bb6d2136"
   }
  ],
  "sec:higher-n a_c": [
@@ -3616,6 +4750,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M76 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "f6cc7aa9ba4a05f3a93cdbdae1a75b66072478606e60afcfb028e5c3ffe7068e"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:939 scalar multiplying the component identity",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M184 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "f6cc7aa9ba4a05f3a93cdbdae1a75b66072478606e60afcfb028e5c3ffe7068e"
   }
  ],
@@ -3639,6 +4783,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "ecdbdd52777fa0029490aabe0eb0e042aa3701eecdbca8c1b23c1ea6558d60ba"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1089 traceless vector; row index at 1024",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M139 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "ecdbdd52777fa0029490aabe0eb0e042aa3701eecdbca8c1b23c1ea6558d60ba"
   }
  ],
  "sec:higher-n b_\\beta": [
@@ -3650,6 +4804,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M79 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "81707625a641b5ed9f8454c50314d65d3d2ce9cd25e95172f1b239cbaf5d4324"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1088 coefficient of B in bilinear sum",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M187 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "81707625a641b5ed9f8454c50314d65d3d2ce9cd25e95172f1b239cbaf5d4324"
   }
  ],
@@ -3673,6 +4837,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "afad617ab399c9648eb82d6065f93e27090fd6051295ad176ddd7c299a9a1ffd"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:891 component label; figure maximizer also covered",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M144 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "afad617ab399c9648eb82d6065f93e27090fd6051295ad176ddd7c299a9a1ffd"
   }
  ],
  "sec:higher-n c^{(pq)}_l": [
@@ -3694,6 +4868,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M194 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "e75be0fc42cb69ef493d058df3809d175f16fb071491d0edf560cde841eacbfc"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1077 shifted kernel coefficient for other columns",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M162 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "e75be0fc42cb69ef493d058df3809d175f16fb071491d0edf560cde841eacbfc"
   }
  ],
@@ -3717,6 +4901,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "43275e7795a185a6e29843d8abb578437b97d4d30e607f42c1d8b4d69a9357ac"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:910 transverse vector; multiplicity at 977",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M149 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "43275e7795a185a6e29843d8abb578437b97d4d30e607f42c1d8b4d69a9357ac"
   }
  ],
  "sec:higher-n e_a": [
@@ -3728,6 +4922,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M66 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "aca102a8886879f56b0175f0827a27a37f71a05bebad57011f595631387cf342"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1029 coordinate vectors; e_r,e_s at 1097",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M174 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "aca102a8886879f56b0175f0827a27a37f71a05bebad57011f595631387cf342"
   }
  ],
@@ -3761,6 +4965,38 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "0a7a91788a28600bcbc6829505fb6b7ca0821f0c9961ea3151c0741fa8c66611",
    "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:70 normalization and symmetry both match",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M100 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
+   "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
+  }
+ ],
+ "sec:higher-n f_1": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
+   "words": "118abbe85f0608001b911ff70b8ac6fd4f730909ed9d11745c16b46db1e1d1f7"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1180 names SLD function; formula at 110",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M101 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
+   "words": "118abbe85f0608001b911ff70b8ac6fd4f730909ed9d11745c16b46db1e1d1f7"
   }
  ],
  "sec:higher-n f_q": [
@@ -3802,6 +5038,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M53 at 62a3ccf2f0ecdb77d3ba7d7f0f035925a4b8da11",
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "4bcbb76492773e4d71158ae704a8637245c15e4fdcda8bdd67236f93de9c49bd",
+   "words": "3cf959747958bbe3d84385e1e26044e18c5516b873b21896e5682dd2cc776993"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:104 formula, range and BKM limit match",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M103 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "efc820779cf9b433b1bd3e049fd0d43b7c5466de46fe297975bf68a369091b1d",
    "words": "3cf959747958bbe3d84385e1e26044e18c5516b873b21896e5682dd2cc776993"
   }
  ],
@@ -3845,6 +5091,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "4bcbb76492773e4d71158ae704a8637245c15e4fdcda8bdd67236f93de9c49bd",
    "words": "debf6de4250ea315c0752bc7582476ce14418e42b13c10db7d1dd955dfd61e63"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:960 same normalized symmetric Petz metric",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M102 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "efc820779cf9b433b1bd3e049fd0d43b7c5466de46fe297975bf68a369091b1d",
+   "words": "debf6de4250ea315c0752bc7582476ce14418e42b13c10db7d1dd955dfd61e63"
   }
  ],
  "sec:higher-n h": [
@@ -3876,6 +5132,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M147 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "ee97c170c78e336a50db6262ea05f0776cfe29890d5d9ef793811b233582f4f4",
+   "words": "d7c2d04fdfe6da09ac15c97207280a3a8415cd1d33731128cfc27e0cc7a6dfe3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1077 uses curvature h defined at 413",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M115 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "499761c9e5c662353a73a036f66100a60532c7070d56ae9be018b79c8384f600",
    "words": "d7c2d04fdfe6da09ac15c97207280a3a8415cd1d33731128cfc27e0cc7a6dfe3"
   }
  ],
@@ -3909,6 +5175,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "0a7a91788a28600bcbc6829505fb6b7ca0821f0c9961ea3151c0741fa8c66611",
    "words": "63d56452e1228c456aaa6816e4c8d38416be2335c70974d60b70ad2a0f7507a7"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1021 column and eigenvalue label; edge endpoint 918",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M112 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
+   "words": "63d56452e1228c456aaa6816e4c8d38416be2335c70974d60b70ad2a0f7507a7"
   }
  ],
  "sec:higher-n j": [
@@ -3941,6 +5217,36 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "0a7a91788a28600bcbc6829505fb6b7ca0821f0c9961ea3151c0741fa8c66611",
    "words": "9f43f6141a90f61cf46fbc230b3bd470f94c8f8b10834724a7de961ee14e67a4"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:930 uses j as a component label in sum_j p_j Tr(sigma_j A_j), and main.tex:1174 uses it as the sequence index of t_j; add both meanings to the matrix-column and eigenvalue index.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M113 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "60aecf8d6fc7cb01b679ffc0882a13471dd1041337bf36e2076c6447af1fd55b",
+   "words": "9f43f6141a90f61cf46fbc230b3bd470f94c8f8b10834724a7de961ee14e67a4"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "ad2ad90b5dd126ddc277ae69f57f9db15ab161d59f7e1520850dd486640a9f8d"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:930 component; 1041 column; 1171 time sequence",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M12 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "ad2ad90b5dd126ddc277ae69f57f9db15ab161d59f7e1520850dd486640a9f8d"
   }
  ],
  "sec:higher-n k": [
@@ -3973,6 +5279,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "15c7f4e3ff03d75dc6335c87990de645335598c0c6a39570a5885232a27106f7"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:971 eigenvalue count; spectral kernel at 908",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M140 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "15c7f4e3ff03d75dc6335c87990de645335598c0c6a39570a5885232a27106f7"
   }
  ],
  "sec:higher-n k_0": [
@@ -3994,6 +5310,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M185 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "93355a51a937f01150b777fcf91ecf416c4e6d77e202c789322b25732d75ec42"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:971 maximal count at most n-1",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M153 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "93355a51a937f01150b777fcf91ecf416c4e6d77e202c789322b25732d75ec42"
   }
  ],
@@ -4027,6 +5353,58 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "ee97c170c78e336a50db6262ea05f0776cfe29890d5d9ef793811b233582f4f4",
    "words": "bbf6ce2980787b9940575453d09514905f67926207e463361ecc3c16fb7d651c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1146 intermediate column summation index",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M119 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "499761c9e5c662353a73a036f66100a60532c7070d56ae9be018b79c8384f600",
+   "words": "bbf6ce2980787b9940575453d09514905f67926207e463361ecc3c16fb7d651c"
+  }
+ ],
+ "sec:higher-n m": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "2e4149e52a8e0150d4d9fc2a80b4199d8869497043fdae0856bb55910c6373cd"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:1079 also uses m as a second column index in c^(pq)_l-c^(pq)_m with l different from m, which the entry omits; add a column index in {1,...,n} excluding p and q.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M192 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "2e4149e52a8e0150d4d9fc2a80b4199d8869497043fdae0856bb55910c6373cd"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "8ef902eaa4f234da3d84071d08b2c9320083721a9cb356a6f906261d37acca12"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1151 counts largest s_i; 1079 second column index",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M23 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "8ef902eaa4f234da3d84071d08b2c9320083721a9cb356a6f906261d37acca12"
   }
  ],
  "sec:higher-n m_r": [
@@ -4049,6 +5427,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "519f43b56ae0d467ad37b99174278979336f3bb2ee537aae6eff15ff6f4204fc"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:977 repeated multiplicity of lambda_r at sigma_0",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M167 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "519f43b56ae0d467ad37b99174278979336f3bb2ee537aae6eff15ff6f4204fc"
   }
  ],
  "sec:higher-n m_s": [
@@ -4060,6 +5448,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M74 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "673bde2cfdcf9368012a8a665a3cd9c8748bfedcc78c6dc79d363460f8fe9e5b"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:975 constant multiplicity on neighborhood U",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M182 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "673bde2cfdcf9368012a8a665a3cd9c8748bfedcc78c6dc79d363460f8fe9e5b"
   }
  ],
@@ -4103,6 +5501,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "4bcbb76492773e4d71158ae704a8637245c15e4fdcda8bdd67236f93de9c49bd",
    "words": "39849857c94238e0b9d1aa9dc1088db6a068c0ff3ccbb293b03a19879434eb2f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:36 dimension of density matrices, unchanged in section",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M99 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "efc820779cf9b433b1bd3e049fd0d43b7c5466de46fe297975bf68a369091b1d",
+   "words": "39849857c94238e0b9d1aa9dc1088db6a068c0ff3ccbb293b03a19879434eb2f"
   }
  ],
  "sec:higher-n n_c": [
@@ -4125,6 +5533,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "ae88b9cf5e2bc6ea1b45c1b65c6b8eb5bbd581de365a41c83a9ec216649cb27f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:933 component size giving rank n_c-1",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M128 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "ae88b9cf5e2bc6ea1b45c1b65c6b8eb5bbd581de365a41c83a9ec216649cb27f"
   }
  ],
  "sec:higher-n p": [
@@ -4146,6 +5564,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M193 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "a4d38e6bb98dc1aa2fd415a9de02237bceee217ff6f44ef79451440b6cabf399"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1076 first member of distinct column pair",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M161 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "a4d38e6bb98dc1aa2fd415a9de02237bceee217ff6f44ef79451440b6cabf399"
   }
  ],
@@ -4179,6 +5607,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "281284f7ec759a33b499946c6a3e7298fd8ccd9c0151ef2924e3045a6e7a150d"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:891 block trace; edge mass at 947",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M146 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "281284f7ec759a33b499946c6a3e7298fd8ccd9c0151ef2924e3045a6e7a150d"
   }
  ],
  "sec:higher-n q": [
@@ -4200,6 +5638,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M168 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "31062e0a38655248cc7eca4ae3723755fe9bfdbd17522bab0d456bc5b2404669"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1076 column index; exponent at 898",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M136 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "31062e0a38655248cc7eca4ae3723755fe9bfdbd17522bab0d456bc5b2404669"
   }
  ],
@@ -4223,6 +5671,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "d0f2d97b1e33461a9cdafc8623987da0b409665d25f5ff2f083d3db7c82e8bc8"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1078 log gap; block index at 1106",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M141 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "d0f2d97b1e33461a9cdafc8623987da0b409665d25f5ff2f083d3db7c82e8bc8"
   }
  ],
  "sec:higher-n r_c": [
@@ -4234,6 +5692,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M69 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "e29312af7e6c8ba88606f34cfe2e52fa9da2b6894bbd5f8131ed713498f2cbd3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:949 edge gap in determinant factor",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M177 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "e29312af7e6c8ba88606f34cfe2e52fa9da2b6894bbd5f8131ed713498f2cbd3"
   }
  ],
@@ -4266,6 +5734,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M158 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "5ad9c529a902c443bf1cdca04d1493e7179e87d312634b32b6bdc93d1ffd1a14"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:908 integration variable; interval index 975",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M126 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "5ad9c529a902c443bf1cdca04d1493e7179e87d312634b32b6bdc93d1ffd1a14"
   }
  ],
@@ -4309,6 +5787,36 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "ee97c170c78e336a50db6262ea05f0776cfe29890d5d9ef793811b233582f4f4",
    "words": "fcb9cb4441bf6cc061c5029af755e713f606be4e59c3d043a26de109a192430a"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:1142 applies a common shift to the s_i so that s_i'=A_ii, so in that proof they are not log lambda_i itself; add that s_i is taken up to a common additive shift in Theorem thm:matching-converse.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M120 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "499761c9e5c662353a73a036f66100a60532c7070d56ae9be018b79c8384f600",
+   "words": "fcb9cb4441bf6cc061c5029af755e713f606be4e59c3d043a26de109a192430a"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "0dabf203ccfa07601c0c41c9b790e6d061ab42145cce7daf10bb0317661bca69"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1142 common shift preserves gaps; logs elsewhere",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M13 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "0dabf203ccfa07601c0c41c9b790e6d061ab42145cce7daf10bb0317661bca69"
   }
  ],
  "sec:higher-n s_p": [
@@ -4330,6 +5838,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M163 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "66c3043e4332ab0ea1b8e7f00769455f4518481d17f2a7305ed7e792a6f0bf62"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1077 unshifted log eigenvalue in column p",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M131 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "66c3043e4332ab0ea1b8e7f00769455f4518481d17f2a7305ed7e792a6f0bf62"
   }
  ],
@@ -4353,6 +5871,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "564f6c3448af83a446f77b10d99affeb28c3b03042ace8e0f4d76ee2c4baab87"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1079 subtracted log eigenvalue defining y_l",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M132 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "564f6c3448af83a446f77b10d99affeb28c3b03042ace8e0f4d76ee2c4baab87"
   }
  ],
  "sec:higher-n t": [
@@ -4375,6 +5903,38 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "709f0798007973de7820b7992210ea1d075496c3c1dfb5e61000abd468e3e359"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1123 argument of f; flow time 1141",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M125 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "709f0798007973de7820b7992210ea1d075496c3c1dfb5e61000abd468e3e359"
+  }
+ ],
+ "sec:higher-n t_j": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "ea647656873fc3bc178a7d766c61790b25d13de92452c29f5fda84806660bf47"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1171 divergent times avoiding crossings",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M193 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "ea647656873fc3bc178a7d766c61790b25d13de92452c29f5fda84806660bf47"
   }
  ],
  "sec:higher-n u_i": [
@@ -4407,6 +5967,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "0a6ddb38d2680bbee50ccf2a869bbc93e4369661738f0ebd43e164ca790b6c6b"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1027 column u_i; u_p,u_q at 1095",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M129 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "0a6ddb38d2680bbee50ccf2a869bbc93e4369661738f0ebd43e164ca790b6c6b"
   }
  ],
  "sec:higher-n u_j": [
@@ -4428,6 +5998,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M162 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "da170ed4696727369e6ccac9d421dab49c8e6679f70ad77f08286f2bab66a77d"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1041 columns u_j in kernel-weighted sum",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M130 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "da170ed4696727369e6ccac9d421dab49c8e6679f70ad77f08286f2bab66a77d"
   }
  ],
@@ -4451,6 +6031,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
    "words": "d702e68dded9654b087a27434ece2eb085c71c73edd7fa67235dad70d8c2e1b1"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1085 eigencolumn in the weighted sum",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M168 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
+   "words": "d702e68dded9654b087a27434ece2eb085c71c73edd7fa67235dad70d8c2e1b1"
   }
  ],
  "sec:higher-n y_l": [
@@ -4462,6 +6052,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M67 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "a71164433e601395f9e0cb008c47cf316c261bb5d721d875565f5975100046c9",
+   "words": "6fb86ad7c18eba0d7c2806a0ebf7c83e9d14973bd4d5ab7106e4a8b658406e27"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1079 difference s_l-s_q used for differentiation",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M175 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "71a5b6c765b49c35457b018c5d245bbccf8d001df4c2abb5ce1216b2542bf7d2",
    "words": "6fb86ad7c18eba0d7c2806a0ebf7c83e9d14973bd4d5ab7106e4a8b658406e27"
   }
  ],
@@ -4495,6 +6095,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "1f884f117f5679ffb5b3927b125c5c41fed6f1f3f1c5af7b68f360b25a9c0453"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:83 any Hermitian matrix, defines u_A",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M34 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "1f884f117f5679ffb5b3927b125c5c41fed6f1f3f1c5af7b68f360b25a9c0453"
   }
  ],
  "sec:intro A_1": [
@@ -4526,6 +6136,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M51 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "7343db321a920b10c4fd42ebcced77e26fb1f7a8f0116e7719abf21241558ff9"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:116 first element of basis of P",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M40 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "7343db321a920b10c4fd42ebcced77e26fb1f7a8f0116e7719abf21241558ff9"
   }
  ],
@@ -4559,6 +6179,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "0c91c4e7c9256760d8232abc394b2e2578585b52a476b1e55a4e63890391054c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:116 last element of basis of P",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M42 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "0c91c4e7c9256760d8232abc394b2e2578585b52a476b1e55a4e63890391054c"
   }
  ],
  "sec:intro A_i": [
@@ -4590,6 +6220,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M52 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "f49c13ee8cb0118ea0284cb645b025da0bbbcb1e16775502f47e1eab00190e52"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:116 general basis element inside u",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M41 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "f49c13ee8cb0118ea0284cb645b025da0bbbcb1e16775502f47e1eab00190e52"
   }
  ],
@@ -4623,6 +6263,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "6295f473ae7edafc74d925c36110a5af537a218c93f8020e347b5912a1b1b1ba"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:91 bracket convention DY X minus DX Y",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M33 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "6295f473ae7edafc74d925c36110a5af537a218c93f8020e347b5912a1b1b1ba"
   }
  ],
  "sec:intro E_{11}": [
@@ -4654,6 +6304,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M23 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "7dea57340f7982c7362196dd6a15b9ab8ac166a8d03f21326c579d811094b596"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:154 traceless projection, matches modulo-scalars reading",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M10 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "7dea57340f7982c7362196dd6a15b9ab8ac166a8d03f21326c579d811094b596"
   }
  ],
@@ -4687,6 +6347,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "c9ee34c344832365e43a0eae36c69f6dfd8c0b256b5e597c4b254d320f393ce3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:154 second unit, likewise modulo scalars",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M11 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "c9ee34c344832365e43a0eae36c69f6dfd8c0b256b5e597c4b254d320f393ce3"
   }
  ],
  "sec:intro E_{aa}": [
@@ -4718,6 +6388,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M63 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "d6dfc08a51c42e9a21c6695470bdfe49ceeb188951808f4242218c9488634f95"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:153 a-th diagonal matrix unit",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M52 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "d6dfc08a51c42e9a21c6695470bdfe49ceeb188951808f4242218c9488634f95"
   }
  ],
@@ -4761,6 +6441,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "65576be94f8fe6ba1068768a2947131772ce45c7ffb3f00006f43934ca96bf10"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:86 gradient formula matches exactly",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M13 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "65576be94f8fe6ba1068768a2947131772ce45c7ffb3f00006f43934ca96bf10"
   }
  ],
  "sec:intro F_B": [
@@ -4792,6 +6482,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M46 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "e8adbd8e0053b2c93cfb014391cc4275b565d351c143e4a999c06a6eee95315e"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:91 gradient field for second score B",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M35 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "e8adbd8e0053b2c93cfb014391cc4275b565d351c143e4a999c06a6eee95315e"
   }
  ],
@@ -4835,6 +6535,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "59066c5de14384c2342caded42d21d84bf77aa80362c9d7499ccd02403c32624",
    "words": "d39b170bd6c93df059609d305c94d62fb00007ca84b94906ac5021b329ff00b1"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:93 F_P collects F_A for A in P",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M4 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "be4402463016398e08da5b856d13fb7f92310657aa45f00916962b93a7fe1acb",
+   "words": "d39b170bd6c93df059609d305c94d62fb00007ca84b94906ac5021b329ff00b1"
   }
  ],
  "sec:intro G": [
@@ -4876,6 +6586,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M60 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "220eda6228f2a7ffad845311f03c74c9c0f015432c3684964e3eb90ca89575e8"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:145 Gram inverse; G-dual group at 259",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M49 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "220eda6228f2a7ffad845311f03c74c9c0f015432c3684964e3eb90ca89575e8"
   }
  ],
@@ -4919,6 +6639,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "2a231622aece284b3f38d5ef86a695aafd93a3d1e6fb64cbe4ec8519758836bb"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:90 identity; I/n used at 289",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M15 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "2a231622aece284b3f38d5ef86a695aafd93a3d1e6fb64cbe4ec8519758836bb"
   }
  ],
  "sec:intro J_\\rho": [
@@ -4950,6 +6680,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M30 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "7831bbe91bb2b7f22e7d1e74c6e8a04e5273d3cc789fd869a1ce6347d80a5052"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:73 entry multiplier lambda_j f(lambda_i/lambda_j) agrees",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M19 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "7831bbe91bb2b7f22e7d1e74c6e8a04e5273d3cc789fd869a1ce6347d80a5052"
   }
  ],
@@ -4993,6 +6733,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "59066c5de14384c2342caded42d21d84bf77aa80362c9d7499ccd02403c32624",
    "words": "dbd46597e290a39a8774e06623dfaaf0d388547cd1e1ace0692b0b62cb1188e8"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:92 real subspace of traceless Hermitian matrices",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M3 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "be4402463016398e08da5b856d13fb7f92310657aa45f00916962b93a7fe1acb",
+   "words": "dbd46597e290a39a8774e06623dfaaf0d388547cd1e1ace0692b0b62cb1188e8"
   }
  ],
  "sec:intro T^{(f)}": [
@@ -5024,6 +6774,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M48 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "c1ba53d5be7a436cef2f21be3099e19f4e9103d1d0987c9e63ea81678a019a04"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:91 torsion sign matches bracket convention",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M37 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "c1ba53d5be7a436cef2f21be3099e19f4e9103d1d0987c9e63ea81678a019a04"
   }
  ],
@@ -5057,6 +6817,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "c6b4014820c2772196ae9a66f34416736a6f5459c20198972d1526cb02b3cb15"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:75 traceless Hermitian tangent vectors at rho",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M27 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "c6b4014820c2772196ae9a66f34416736a6f5459c20198972d1526cb02b3cb15"
   }
  ],
  "sec:intro U": [
@@ -5088,6 +6858,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M36 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "814d6c003f5864d90221f95671b7a7ae9e64ff4330a5de04b085dae105c29de3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:75 tangent vector; frame U at 173",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M25 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "814d6c003f5864d90221f95671b7a7ae9e64ff4330a5de04b085dae105c29de3"
   }
  ],
@@ -5121,6 +6901,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "a4704541dd24985ff5777de541dbf3513f7c67d65ba1909a141450f83f69283d"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:75 second traceless Hermitian tangent vector",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M26 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "a4704541dd24985ff5777de541dbf3513f7c67d65ba1909a141450f83f69283d"
   }
  ],
  "sec:intro X": [
@@ -5152,6 +6942,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M41 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "7130bf0e339832f2f8d0250f1f2f7f6d8e815781cde010b894943c85d3942740"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:81 differentiating field in duality identity",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M30 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "7130bf0e339832f2f8d0250f1f2f7f6d8e815781cde010b894943c85d3942740"
   }
  ],
@@ -5185,6 +6985,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "9343d727eca429cb87aa1f7da3ae70fb9e5c64f3bd30653010f90d15e68d8aa5"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:145 lift X_v; formula at 312",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M48 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "9343d727eca429cb87aa1f7da3ae70fb9e5c64f3bd30653010f90d15e68d8aa5"
   }
  ],
  "sec:intro Y": [
@@ -5216,6 +7026,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M42 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "7130bf0e339832f2f8d0250f1f2f7f6d8e815781cde010b894943c85d3942740"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:81 field differentiated by dual connection",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M31 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "7130bf0e339832f2f8d0250f1f2f7f6d8e815781cde010b894943c85d3942740"
   }
  ],
@@ -5249,6 +7069,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "7130bf0e339832f2f8d0250f1f2f7f6d8e815781cde010b894943c85d3942740"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:81 field differentiated by mixture connection",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M32 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "7130bf0e339832f2f8d0250f1f2f7f6d8e815781cde010b894943c85d3942740"
   }
  ],
  "sec:intro \\Gamma": [
@@ -5281,6 +7111,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "4932ec1dcbdf3584bf0a3d4e36e7c5a3863db97c6e31798b308f7adf3b6a1ce4"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:198 edge exactly when rho_ab nonzero",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M54 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "4932ec1dcbdf3584bf0a3d4e36e7c5a3863db97c6e31798b308f7adf3b6a1ce4"
   }
  ],
  "sec:intro \\alpha": [
@@ -5292,6 +7132,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M3 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "c206637bbf07aa0df732e4d468a437f4656021a3d238f00ef2fbd202d2128652"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:247 names the alpha-divergence metrics",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M57 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "c206637bbf07aa0df732e4d468a437f4656021a3d238f00ef2fbd202d2128652"
   }
  ],
@@ -5325,6 +7175,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "12abca35ce376dce2551cb85296b65985b9f578aab93d96a9732afa5f68475e5"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:72 first listed eigenvalue, positive",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M17 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "12abca35ce376dce2551cb85296b65985b9f578aab93d96a9732afa5f68475e5"
   }
  ],
  "sec:intro \\lambda_i": [
@@ -5356,6 +7216,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M31 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "26532fd9aa7d355529bf8462a3cd9c6c739e8d57eafb6d95c004c09bad7e615d"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:73 numerator eigenvalue in the multiplier",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M20 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "26532fd9aa7d355529bf8462a3cd9c6c739e8d57eafb6d95c004c09bad7e615d"
   }
  ],
@@ -5389,6 +7259,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "85c47c3164c5df74ca2411cbfc00eb5cb5d5341110c7adf8b6669a3511acaf7d"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:73 denominator eigenvalue and prefactor",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M21 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "85c47c3164c5df74ca2411cbfc00eb5cb5d5341110c7adf8b6669a3511acaf7d"
   }
  ],
  "sec:intro \\lambda_n": [
@@ -5420,6 +7300,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M29 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "e59c684d2bb727922854ad4c5a9520f03d72bba86f62353f1a83c590c03c53cc"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:72 last listed eigenvalue, positive",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M18 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "e59c684d2bb727922854ad4c5a9520f03d72bba86f62353f1a83c590c03c53cc"
   }
  ],
@@ -5453,6 +7343,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "027180302588b8d3f54c7fd70d7ccc9728cd7166782019f7c27a63771d0bc6f1"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:116 real field in target R^d",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M45 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "027180302588b8d3f54c7fd70d7ccc9728cd7166782019f7c27a63771d0bc6f1"
   }
  ],
  "sec:intro \\mathbf{1}": [
@@ -5485,6 +7385,26 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "c6f1aa5b0134da8a798604799165b2cf66ce240d0210c4779cc1bf2807407c8e"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:153 defines \\mathbf{1}=(1,1,1)^T in \\mathbb{R}^3, not \\mathbb{R}^n, and main.tex:173 needs n=3 for U to be orthogonal; give the type as column vector in \\mathbb{R}^3.",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M51 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "c6f1aa5b0134da8a798604799165b2cf66ce240d0210c4779cc1bf2807407c8e"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:153 defines the all-ones column in R^3",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M3 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "c44f9791054e9df3d380ac3f60941a26ccc07cdaa37384fef0a2c2f0fe51ff1a"
   }
  ],
  "sec:intro \\mathcal{B}": [
@@ -5516,6 +7436,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M57 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "898a2a21723d8ce59bc988eef7265a028b0c94555131327973c7a1a9009ef422"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:117 defined as u^{-1}(0) inside S_n",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M46 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "898a2a21723d8ce59bc988eef7265a028b0c94555131327973c7a1a9009ef422"
   }
  ],
@@ -5559,6 +7489,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "59066c5de14384c2342caded42d21d84bf77aa80362c9d7499ccd02403c32624",
    "words": "2f74f3651c1daa702764e1b3ca096b7a14da14cb9d1d73ab775a1c7c0509f516"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:65 real-analytic manifold of faithful states",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M9 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "be4402463016398e08da5b856d13fb7f92310657aa45f00916962b93a7fe1acb",
+   "words": "2f74f3651c1daa702764e1b3ca096b7a14da14cb9d1d73ab775a1c7c0509f516"
   }
  ],
  "sec:intro \\nabla^{(f)}": [
@@ -5600,6 +7540,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M2 at d0959981567bfc83e2f29c325a9c8c9db914f950",
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "682e2d50476a790ac2fe46734afec73b0c119fc7473e3b4dedfb4cb755dc7d09"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:78 dual connection; F_A parallel at 89",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M29 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "682e2d50476a790ac2fe46734afec73b0c119fc7473e3b4dedfb4cb755dc7d09"
   }
  ],
@@ -5643,6 +7593,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "1aea1925aa6610c170433459fd046966ad1799e2161fcfb354810069518af044"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:77 flat, ordinary affine differentiation",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M28 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "1aea1925aa6610c170433459fd046966ad1799e2161fcfb354810069518af044"
   }
  ],
  "sec:intro \\rho": [
@@ -5685,6 +7645,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "59066c5de14384c2342caded42d21d84bf77aa80362c9d7499ccd02403c32624",
    "words": "b2dc2c59b4ba266538e28563f0ada2a578d6b7e69f83d1d68c90ba9e38b13498"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:66 positive definite Hermitian, trace one",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M5 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "be4402463016398e08da5b856d13fb7f92310657aa45f00916962b93a7fe1acb",
+   "words": "b2dc2c59b4ba266538e28563f0ada2a578d6b7e69f83d1d68c90ba9e38b13498"
   }
  ],
  "sec:intro \\rho_*": [
@@ -5716,6 +7686,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M64 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "d4dd2845bfa4892c1cb34708fce4c0f9d5154877c4f0dc3c651d53406757d88a"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:171 spectrum 4,2,1 over 7, same U",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M53 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "d4dd2845bfa4892c1cb34708fce4c0f9d5154877c4f0dc3c651d53406757d88a"
   }
  ],
@@ -5749,6 +7729,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "6bf7aa07842af757f8a12104f9a1d2c83fbb1516b7b81aa2a6c5cdefdcde865f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:199 entry for distinct a,b",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M55 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "6bf7aa07842af757f8a12104f9a1d2c83fbb1516b7b81aa2a6c5cdefdcde865f"
   }
  ],
  "sec:intro a": [
@@ -5781,6 +7771,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "47c09b6659ec1ea7fe4092e1d39d30885248812ff484384f94c145adc71c0783"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:153 diagonal unit index; graph vertex at 199",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M24 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "47c09b6659ec1ea7fe4092e1d39d30885248812ff484384f94c145adc71c0783"
   }
  ],
  "sec:intro b": [
@@ -5812,6 +7812,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M58 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "49bbe7be6e983eb9d4789f1e587355e0a2ec5b737d854fc0fdfd63e2d06ceda3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:126 point of B; vertex at 199",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M47 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "49bbe7be6e983eb9d4789f1e587355e0a2ec5b737d854fc0fdfd63e2d06ceda3"
   }
  ],
@@ -5855,6 +7865,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "cf6f3d6861797fa20736c67916a7ab3261ad9018c0da33fa01d7b7e2dc2a3f51"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:124 retraction onto B, determinant maximum there",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M14 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "cf6f3d6861797fa20736c67916a7ab3261ad9018c0da33fa01d7b7e2dc2a3f51"
   }
  ],
  "sec:intro d": [
@@ -5887,6 +7907,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "5b4815a01e1f7aa1be5077f6d9cab4e0dc12e17b8fc16be3223c27b2b07206c2"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:116 basis runs to d; line 88 differential",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M1 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "a3a32b1ea3ef5cac316f88cf0ee72a83a20db5b597275cb999bac18cc1d0b1ac"
   }
  ],
  "sec:intro f": [
@@ -5918,6 +7948,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M25 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "0990c20c754f7f2161ee6469a3029909d1f6548e72667354fef9ec55ec5bbbec"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:70 normalization and symmetry conditions both present",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M12 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "0990c20c754f7f2161ee6469a3029909d1f6548e72667354fef9ec55ec5bbbec"
   }
  ],
@@ -5961,6 +8001,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "59066c5de14384c2342caded42d21d84bf77aa80362c9d7499ccd02403c32624",
    "words": "862b9fa71dbe72f72f210e513b4760c03d562c227d3d8e0f2d989796146e7800"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:106 BKM function matches displayed f_0",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M6 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "be4402463016398e08da5b856d13fb7f92310657aa45f00916962b93a7fe1acb",
+   "words": "862b9fa71dbe72f72f210e513b4760c03d562c227d3d8e0f2d989796146e7800"
   }
  ],
  "sec:intro f_1": [
@@ -5992,6 +8042,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M50 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "be4199842fdcf1ed61726d0aa5f42514c4f15cc240599a1b8f79598fca7d9257"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:110 SLD function (t+1)/2",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M39 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "be4199842fdcf1ed61726d0aa5f42514c4f15cc240599a1b8f79598fca7d9257"
   }
  ],
@@ -6035,6 +8095,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "59066c5de14384c2342caded42d21d84bf77aa80362c9d7499ccd02403c32624",
    "words": "3cf959747958bbe3d84385e1e26044e18c5516b873b21896e5682dd2cc776993"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:104 formula and range 0<q<=1 match",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M7 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "be4402463016398e08da5b856d13fb7f92310657aa45f00916962b93a7fe1acb",
+   "words": "3cf959747958bbe3d84385e1e26044e18c5516b873b21896e5682dd2cc776993"
   }
  ],
  "sec:intro f_{1/2}": [
@@ -6066,6 +8136,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M49 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "6f711bacd35fe51fc8b71aa6d5a6739edcf8cf9f1e4db7b472ba06eda609ae5b"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:109 Wigner-Yanase member at one half",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M38 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "6f711bacd35fe51fc8b71aa6d5a6739edcf8cf9f1e4db7b472ba06eda609ae5b"
   }
  ],
@@ -6109,6 +8189,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "59066c5de14384c2342caded42d21d84bf77aa80362c9d7499ccd02403c32624",
    "words": "debf6de4250ea315c0752bc7582476ce14418e42b13c10db7d1dd955dfd61e63"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:69 normalized symmetric monotone metric determined by f",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M2 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "be4402463016398e08da5b856d13fb7f92310657aa45f00916962b93a7fe1acb",
+   "words": "debf6de4250ea315c0752bc7582476ce14418e42b13c10db7d1dd955dfd61e63"
   }
  ],
  "sec:intro i": [
@@ -6140,6 +8230,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M33 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "c1065c8e0df4cbd44788ac50e8a866e9fead5fdbe12f7f644a81b6831a75a67a"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:116 indexes basis scores; matrix entries at 73",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M22 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "c1065c8e0df4cbd44788ac50e8a866e9fead5fdbe12f7f644a81b6831a75a67a"
   }
  ],
@@ -6173,6 +8273,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "4b85330bd58b802a17b5cdac34b4f29be73b61649cfb3d893ddc16e38c28a768"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:73 column index of matrix entry",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M23 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "4b85330bd58b802a17b5cdac34b4f29be73b61649cfb3d893ddc16e38c28a768"
   }
  ],
  "sec:intro m": [
@@ -6204,6 +8314,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M67 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "ebc2a5920ff6049cd85f0ca5460ebe455966a518a8eb7ec0d85f9bbd8cdea941"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:230 escape length m+2 at least two",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M56 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "ebc2a5920ff6049cd85f0ca5460ebe455966a518a8eb7ec0d85f9bbd8cdea941"
   }
  ],
@@ -6247,6 +8367,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "59066c5de14384c2342caded42d21d84bf77aa80362c9d7499ccd02403c32624",
    "words": "39849857c94238e0b9d1aa9dc1088db6a068c0ff3ccbb293b03a19879434eb2f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:65 matrix size n of density matrices",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M1 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "be4402463016398e08da5b856d13fb7f92310657aa45f00916962b93a7fe1acb",
+   "words": "39849857c94238e0b9d1aa9dc1088db6a068c0ff3ccbb293b03a19879434eb2f"
   }
  ],
  "sec:intro q": [
@@ -6289,6 +8419,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "59066c5de14384c2342caded42d21d84bf77aa80362c9d7499ccd02403c32624",
    "words": "94341f24f5f5a5e542b5284ab17b65f9d0555cc2a4f948b185fd5701eaa64b88"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:102 endpoints and q=1/2 names agree",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M8 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "be4402463016398e08da5b856d13fb7f92310657aa45f00916962b93a7fe1acb",
+   "words": "94341f24f5f5a5e542b5284ab17b65f9d0555cc2a4f948b185fd5701eaa64b88"
   }
  ],
  "sec:intro t": [
@@ -6320,6 +8460,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M27 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "b771be38833d392d953874f60eef5e3b5a96e960a97701e451d5fd7eebc2c11e"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:71 argument of f, ratio at 73",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M16 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "b771be38833d392d953874f60eef5e3b5a96e960a97701e451d5fd7eebc2c11e"
   }
  ],
@@ -6353,6 +8503,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "46f6ed941120c1f7402d2925f324ea41a9c917f221dc082f1903d1997640019d"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:116 vector of basis expectations into R^d",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M43 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "46f6ed941120c1f7402d2925f324ea41a9c917f221dc082f1903d1997640019d"
   }
  ],
  "sec:intro u_A": [
@@ -6384,6 +8544,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M47 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
+   "words": "4822493163ce8e07374023b36ca28bee2720ad3cb51074e7457a8712a7cad518"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:84 trace functional as stated",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M36 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
    "words": "4822493163ce8e07374023b36ca28bee2720ad3cb51074e7457a8712a7cad518"
   }
  ],
@@ -6417,6 +8587,26 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "88b45feb94188beae1862716f38f30e867531847b7ca832ae6313154e681a94f",
    "words": "f5e8a8dc2d183f53ad6bb704933f3133e20f44d576283f4805ee2270bf10fef1"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:145 constant expectation velocity of X_v",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M50 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "f5e8a8dc2d183f53ad6bb704933f3133e20f44d576283f4805ee2270bf10fef1"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:145 v is the velocity indexing X_v",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M2 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "1c844c7b5a4850b3b8318b0b01fd8fc204b105cee00a71c971e7827ced761e87",
+   "words": "58fcb841c19c4090464ae8c60520183bcfcf192044128809a66725efd4ee3a87"
   }
  ],
  "sec:noncommuting A": [
@@ -6468,6 +8658,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M11 at 6197bc3c093ed8f2bbd31b665106c42343d11b64",
    "run": "f77519ec-bf5d-413d-84eb-931c9ec736d8",
    "text": "2016d9be426cd50a3b0b8344939bf647f0327faaf08e7f8f6d8e82ea1e9255be",
+   "words": "9cfaff3f77374456bc29df37fee850665ad5f36f9d80ce4c586d302ef90a7b53"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1505 basis, sequence and control values are scores",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M197 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "d5216ee31fb4beaccc126c4b6398a3ac3aece47691fe2f7273b7ea40d2889b11",
    "words": "9cfaff3f77374456bc29df37fee850665ad5f36f9d80ce4c586d302ef90a7b53"
   }
  ],
@@ -6731,6 +8931,16 @@
    "run": "f77519ec-bf5d-413d-84eb-931c9ec736d8",
    "text": "2016d9be426cd50a3b0b8344939bf647f0327faaf08e7f8f6d8e82ea1e9255be",
    "words": "e1207623041c9ee7a1b02c68e256771a14a12423b510062791aa585a60591de8"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1208 score taken modulo the identity",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M196 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "d5216ee31fb4beaccc126c4b6398a3ac3aece47691fe2f7273b7ea40d2889b11",
+   "words": "e1207623041c9ee7a1b02c68e256771a14a12423b510062791aa585a60591de8"
   }
  ],
  "sec:noncommuting E_{12}": [
@@ -6869,6 +9079,16 @@
    "run": "f77519ec-bf5d-413d-84eb-931c9ec736d8",
    "text": "2016d9be426cd50a3b0b8344939bf647f0327faaf08e7f8f6d8e82ea1e9255be",
    "words": "5e739a2fe06f21ea4c5189c0be8bdd5f7485d540e2a27025d603ef81e9af2e85"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1213 gradients F_H,F_A; controlled field at 1337",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M195 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "d5216ee31fb4beaccc126c4b6398a3ac3aece47691fe2f7273b7ea40d2889b11",
+   "words": "5e739a2fe06f21ea4c5189c0be8bdd5f7485d540e2a27025d603ef81e9af2e85"
   }
  ],
  "sec:noncommuting F_B": [
@@ -6900,6 +9120,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M12 at 6197bc3c093ed8f2bbd31b665106c42343d11b64",
    "run": "f77519ec-bf5d-413d-84eb-931c9ec736d8",
    "text": "2016d9be426cd50a3b0b8344939bf647f0327faaf08e7f8f6d8e82ea1e9255be",
+   "words": "98e6e9a4814c68788f4b68553aef2eece37c5e5e11905a9b9d2a652e7e52a747"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1285 flows pair F_B with score B",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M198 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "d5216ee31fb4beaccc126c4b6398a3ac3aece47691fe2f7273b7ea40d2889b11",
    "words": "98e6e9a4814c68788f4b68553aef2eece37c5e5e11905a9b9d2a652e7e52a747"
   }
  ],
@@ -7302,6 +9532,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M14 at 6197bc3c093ed8f2bbd31b665106c42343d11b64",
    "run": "f77519ec-bf5d-413d-84eb-931c9ec736d8",
    "text": "2016d9be426cd50a3b0b8344939bf647f0327faaf08e7f8f6d8e82ea1e9255be",
+   "words": "9de6239e6d1a92e8551e5403bb29f94788d7a587ccc9025cabf513670dfc7083"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1338 I/n is the maximally mixed start",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M199 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "d5216ee31fb4beaccc126c4b6398a3ac3aece47691fe2f7273b7ea40d2889b11",
    "words": "9de6239e6d1a92e8551e5403bb29f94788d7a587ccc9025cabf513670dfc7083"
   }
  ],
@@ -7852,6 +10092,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M100 at 6197bc3c093ed8f2bbd31b665106c42343d11b64",
    "run": "f77519ec-bf5d-413d-84eb-931c9ec736d8",
    "text": "2016d9be426cd50a3b0b8344939bf647f0327faaf08e7f8f6d8e82ea1e9255be",
+   "words": "d5c035463ae68191e6f63f9fc5aafdcd5ae4ac293ffaabc5453c1b071af014a4"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1202 normal torsion computed from bracket [X,Y]",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M203 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "d5216ee31fb4beaccc126c4b6398a3ac3aece47691fe2f7273b7ea40d2889b11",
    "words": "d5c035463ae68191e6f63f9fc5aafdcd5ae4ac293ffaabc5453c1b071af014a4"
   }
  ],
@@ -8614,6 +10864,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M18 at 6197bc3c093ed8f2bbd31b665106c42343d11b64",
    "run": "f77519ec-bf5d-413d-84eb-931c9ec736d8",
    "text": "2016d9be426cd50a3b0b8344939bf647f0327faaf08e7f8f6d8e82ea1e9255be",
+   "words": "c394bf045facb9e8a4a97406638d9a6fe46cbed1e12e622efcb373d03d89fb06"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1223 flatness restated; BKM case is f_0",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M202 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "d5216ee31fb4beaccc126c4b6398a3ac3aece47691fe2f7273b7ea40d2889b11",
    "words": "c394bf045facb9e8a4a97406638d9a6fe46cbed1e12e622efcb373d03d89fb06"
   }
  ],
@@ -9473,6 +11733,16 @@
    "run": "f77519ec-bf5d-413d-84eb-931c9ec736d8",
    "text": "2016d9be426cd50a3b0b8344939bf647f0327faaf08e7f8f6d8e82ea1e9255be",
    "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1200 same normalized symmetric function class",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M194 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "d5216ee31fb4beaccc126c4b6398a3ac3aece47691fe2f7273b7ea40d2889b11",
+   "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
   }
  ],
  "sec:noncommuting f_0": [
@@ -9693,6 +11963,16 @@
    "run": "f77519ec-bf5d-413d-84eb-931c9ec736d8",
    "text": "2016d9be426cd50a3b0b8344939bf647f0327faaf08e7f8f6d8e82ea1e9255be",
    "words": "63d56452e1228c456aaa6816e4c8d38416be2335c70974d60b70ad2a0f7507a7"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1364 indexes eigenvalues; line 1505 indexes basis scores",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M200 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "d5216ee31fb4beaccc126c4b6398a3ac3aece47691fe2f7273b7ea40d2889b11",
+   "words": "63d56452e1228c456aaa6816e4c8d38416be2335c70974d60b70ad2a0f7507a7"
   }
  ],
  "sec:noncommuting j": [
@@ -9735,6 +12015,36 @@
    "run": "f77519ec-bf5d-413d-84eb-931c9ec736d8",
    "text": "2016d9be426cd50a3b0b8344939bf647f0327faaf08e7f8f6d8e82ea1e9255be",
    "words": "9f43f6141a90f61cf46fbc230b3bd470f94c8f8b10834724a7de961ee14e67a4"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:1307-1322 uses j as the first (row) index in B_{jk}, E_{jk}, X_{jk} and a_j-a_k with j<k, so \"Second index labeling matrix columns\" is wrong here; say \"Index labeling matrix rows, columns or eigenvalues\".",
+   "report": "monotone-quantum-exponential-families/decisions-3.tsv#M201 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "ad9a2533f274bc4fa",
+   "text": "d5216ee31fb4beaccc126c4b6398a3ac3aece47691fe2f7273b7ea40d2889b11",
+   "words": "9f43f6141a90f61cf46fbc230b3bd470f94c8f8b10834724a7de961ee14e67a4"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "73f6beb1ab6ce254e7b1d778df0456df31c8b285fca1bdf4523cbe2977d94e61",
+   "words": "579f2159c6ba3d15c31fb6ba9b9e3dfec1d455a5e86af9ea9190a4000d78b60c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1307 matrix index; line 1364 eigenvalue index",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M24 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "73f6beb1ab6ce254e7b1d778df0456df31c8b285fca1bdf4523cbe2977d94e61",
+   "words": "579f2159c6ba3d15c31fb6ba9b9e3dfec1d455a5e86af9ea9190a4000d78b60c"
   }
  ],
  "sec:noncommuting k": [
@@ -10859,6 +13169,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "4f61c2df489c16660477746d1e99b6166bc1ad23076fb8b5806e2cd0cc7c45ff",
    "words": "e429189212929a0ecabe00a7bbedf9598cd8687513bf5d1406e86f36dfb6810f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:663 first diagonal score; nonscalar at 740",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M91 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "536fb37d5d0922d0cc697deba756d5ff39c71d89d42a15e14e23135e1cbdadaa",
+   "words": "e1207623041c9ee7a1b02c68e256771a14a12423b510062791aa585a60591de8"
   }
  ],
  "sec:qutrit E_{22}": [
@@ -10890,6 +13210,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M124 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "4f61c2df489c16660477746d1e99b6166bc1ad23076fb8b5806e2cd0cc7c45ff",
+   "words": "7e62fd34324899a057e89ecd8be0b6500b10ba82b4f34fe863be48400421affe"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:663 second diagonal score in the minor",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M92 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "536fb37d5d0922d0cc697deba756d5ff39c71d89d42a15e14e23135e1cbdadaa",
    "words": "7e62fd34324899a057e89ecd8be0b6500b10ba82b4f34fe863be48400421affe"
   }
  ],
@@ -10944,6 +13274,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M47 at 62a3ccf2f0ecdb77d3ba7d7f0f035925a4b8da11",
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "4f61c2df489c16660477746d1e99b6166bc1ad23076fb8b5806e2cd0cc7c45ff",
+   "words": "2e689abf8bc3825ab394267afc5946cf4f0dbc6df07391494fd4403bda9656c4"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:687 spectral differentials evaluated on F_A",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M90 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "536fb37d5d0922d0cc697deba756d5ff39c71d89d42a15e14e23135e1cbdadaa",
    "words": "2e689abf8bc3825ab394267afc5946cf4f0dbc6df07391494fd4403bda9656c4"
   }
  ],
@@ -11117,6 +13457,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "4f61c2df489c16660477746d1e99b6166bc1ad23076fb8b5806e2cd0cc7c45ff",
    "words": "76c141afe5943df0925691626476ef24c36967ed2e0c39f1fa29a73d77926486"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:680 inverse Gram matrix in expectation coordinates",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M94 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "536fb37d5d0922d0cc697deba756d5ff39c71d89d42a15e14e23135e1cbdadaa",
+   "words": "76c141afe5943df0925691626476ef24c36967ed2e0c39f1fa29a73d77926486"
   }
  ],
  "sec:qutrit G_j": [
@@ -11192,6 +13542,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M49 at 62a3ccf2f0ecdb77d3ba7d7f0f035925a4b8da11",
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "4f61c2df489c16660477746d1e99b6166bc1ad23076fb8b5806e2cd0cc7c45ff",
+   "words": "9de6239e6d1a92e8551e5403bb29f94788d7a587ccc9025cabf513670dfc7083"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:677 three-level identity; I/3 at 693",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M93 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "536fb37d5d0922d0cc697deba756d5ff39c71d89d42a15e14e23135e1cbdadaa",
    "words": "9de6239e6d1a92e8551e5403bb29f94788d7a587ccc9025cabf513670dfc7083"
   }
  ],
@@ -11655,6 +14015,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "4f61c2df489c16660477746d1e99b6166bc1ad23076fb8b5806e2cd0cc7c45ff",
    "words": "a0d5292f9b01361114ee4548013b35730c584f189345c6608d7976370a43af1d"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:836 fixed witness of eq:witness-state",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M95 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "536fb37d5d0922d0cc697deba756d5ff39c71d89d42a15e14e23135e1cbdadaa",
+   "words": "a0d5292f9b01361114ee4548013b35730c584f189345c6608d7976370a43af1d"
   }
  ],
  "sec:qutrit \\sigma": [
@@ -11770,6 +14140,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M116 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "4f61c2df489c16660477746d1e99b6166bc1ad23076fb8b5806e2cd0cc7c45ff",
+   "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:754 same f, outside power family",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M89 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "536fb37d5d0922d0cc697deba756d5ff39c71d89d42a15e14e23135e1cbdadaa",
    "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
   }
  ],
@@ -11957,6 +14337,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "4f61c2df489c16660477746d1e99b6166bc1ad23076fb8b5806e2cd0cc7c45ff",
    "words": "63d56452e1228c456aaa6816e4c8d38416be2335c70974d60b70ad2a0f7507a7"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:659 eigenvector column index; eigenvalue at 713",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M96 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "536fb37d5d0922d0cc697deba756d5ff39c71d89d42a15e14e23135e1cbdadaa",
+   "words": "63d56452e1228c456aaa6816e4c8d38416be2335c70974d60b70ad2a0f7507a7"
   }
  ],
  "sec:qutrit j": [
@@ -12068,6 +14458,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M130 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "4f61c2df489c16660477746d1e99b6166bc1ad23076fb8b5806e2cd0cc7c45ff",
+   "words": "2b1fffdd7a77f13db2aac14004349094ef5d97dc108e7754f150d42a442b9171"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:837 length m+2; minimum order at 786",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M97 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "536fb37d5d0922d0cc697deba756d5ff39c71d89d42a15e14e23135e1cbdadaa",
    "words": "2b1fffdd7a77f13db2aac14004349094ef5d97dc108e7754f150d42a442b9171"
   }
  ],
@@ -12505,6 +14905,36 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
    "words": "6b3440e0c92b4927941763143a2c07e29fb9887bf6c01fdb99455379723aa85c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:452-453 rebinds A to its moving-frame matrix V^*AV, which is what A_{il} means in main.tex:457 and A_{ij} in main.tex:479, while main.tex:461 uses the original A; add to the entry that in moving-frame formulas A also denotes V^*AV.",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M80 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
+   "words": "6b3440e0c92b4927941763143a2c07e29fb9887bf6c01fdb99455379723aa85c"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "1602b4544af7cb0d88f58680d83c912d943e5e49b3c6c3c35e4ed48153fda05d",
+   "words": "f26fa4f94d850f7e20c5e6656abb5b64007e479c39ff78103a6d5845ba635d26"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:453 A also denotes moving-frame matrix V*AV",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M7 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "1602b4544af7cb0d88f58680d83c912d943e5e49b3c6c3c35e4ed48153fda05d",
+   "words": "f26fa4f94d850f7e20c5e6656abb5b64007e479c39ff78103a6d5845ba635d26"
   }
  ],
  "sec:two-gap A_{ij}": [
@@ -12667,6 +15097,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
    "words": "e1207623041c9ee7a1b02c68e256771a14a12423b510062791aa585a60591de8"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:521 spans witness plane P with E_22",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M77 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
+   "words": "e1207623041c9ee7a1b02c68e256771a14a12423b510062791aa585a60591de8"
   }
  ],
  "sec:two-gap E_{22}": [
@@ -12698,6 +15138,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M101 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
+   "words": "7e62fd34324899a057e89ecd8be0b6500b10ba82b4f34fe863be48400421affe"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:521 second generator of witness plane",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M78 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
    "words": "7e62fd34324899a057e89ecd8be0b6500b10ba82b4f34fe863be48400421affe"
   }
  ],
@@ -12815,6 +15265,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
    "words": "da4787d1a55c0a8a9fb320d9c55f27d68231bf8f05b3ce47a7a9498f593a1810"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:554 C in P; Pauli scores at 588",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M76 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
+   "words": "da4787d1a55c0a8a9fb320d9c55f27d68231bf8f05b3ce47a7a9498f593a1810"
   }
  ],
  "sec:two-gap F_B": [
@@ -12846,6 +15306,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M105 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
+   "words": "98e6e9a4814c68788f4b68553aef2eece37c5e5e11905a9b9d2a652e7e52a747"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:481 second field in the bracket",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M81 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
    "words": "98e6e9a4814c68788f4b68553aef2eece37c5e5e11905a9b9d2a652e7e52a747"
   }
  ],
@@ -13029,6 +15499,16 @@
    "run": "20db9d5c-971b-4a06-9080-1c63372a7cf3",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
    "words": "9de6239e6d1a92e8551e5403bb29f94788d7a587ccc9025cabf513670dfc7083"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:524 identity; I/2 at 544",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M82 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
+   "words": "9de6239e6d1a92e8551e5403bb29f94788d7a587ccc9025cabf513670dfc7083"
   }
  ],
  "sec:two-gap J_\\rho": [
@@ -13060,6 +15540,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M103 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
+   "words": "a18831326fa38f649e1385425a9d66d1f3c801b0237714104964340ef9dee816"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:562 inverting J divides by cross-block mean",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M79 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
    "words": "a18831326fa38f649e1385425a9d66d1f3c801b0237714104964340ef9dee816"
   }
  ],
@@ -13563,6 +16053,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
    "words": "38f054d0eeaa839f4904c1c098bfb98e9a1902ed61d82108a10e48405a85394f"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:407 eigenvalue inside s_i=log lambda_i",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M84 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
+   "words": "38f054d0eeaa839f4904c1c098bfb98e9a1902ed61d82108a10e48405a85394f"
   }
  ],
  "sec:two-gap \\lambda_j": [
@@ -13595,6 +16095,16 @@
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
    "words": "f8d5f4675fbb4761b4a809253a80a18056f80826b08de6033c390cdf075d6889"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:496 factor lambda_j minus lambda_i",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M85 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
+   "words": "f8d5f4675fbb4761b4a809253a80a18056f80826b08de6033c390cdf075d6889"
   }
  ],
  "sec:two-gap \\mathbb{R}": [
@@ -13626,6 +16136,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M113 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
+   "words": "74c13f45642081af17f15dac0f5c99c2531c56e27c6367401bb1c916afe683ca"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:418 real line domain of h",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M87 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
    "words": "74c13f45642081af17f15dac0f5c99c2531c56e27c6367401bb1c916afe683ca"
   }
  ],
@@ -13733,6 +16253,16 @@
    "run": "b12939fb-76e0-4291-aaa1-086aa9572d4e",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
    "words": "c394bf045facb9e8a4a97406638d9a6fe46cbed1e12e622efcb373d03d89fb06"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:624 geodesics of the dual connection",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M88 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
+   "words": "c394bf045facb9e8a4a97406638d9a6fe46cbed1e12e622efcb373d03d89fb06"
   }
  ],
  "sec:two-gap \\rho": [
@@ -13806,6 +16336,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M112 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
+   "words": "a0d5292f9b01361114ee4548013b35730c584f189345c6608d7976370a43af1d"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:522 refers back to displayed witness state",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M86 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
    "words": "a0d5292f9b01361114ee4548013b35730c584f189345c6608d7976370a43af1d"
   }
  ],
@@ -13992,6 +16532,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M92 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
+   "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:408 normalized symmetric operator monotone f restated",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M75 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
    "words": "05cb5fabcab536d7074d17312d8dd2361cdd77e761a403f8b6f95c57cf22e5e3"
   }
  ],
@@ -14206,6 +16756,16 @@
    "report": "monotone-quantum-exponential-families/decisions-1.tsv#M108 at dc17a8918c88a91e93932878680dda4d9c2cad13",
    "run": "79e5b864-2909-4c9c-a337-749ef829c64d",
    "text": "e83d9a1ab53d262ea31961f497ff5905acd2f054ecede7c1d977f223f962348c",
+   "words": "63d56452e1228c456aaa6816e4c8d38416be2335c70974d60b70ad2a0f7507a7"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:407 eigenvalue index; matrix entry at 455",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M83 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "a9549ac5b13a9549d",
+   "text": "3b7b8c33a6938207cba40f37095651824b9ab7359de2d296f2b51010a586cbfd",
    "words": "63d56452e1228c456aaa6816e4c8d38416be2335c70974d60b70ad2a0f7507a7"
   }
  ],
@@ -14679,6 +17239,38 @@
    "run": "2440feba-0aa6-4559-9a95-e0a2a3e755bd",
    "text": "f11ed952bb67529875269bba1577374b69a721578ef7ad3b6fc109ca31f5f40b",
    "words": "b09cd773cf5d7e66c670b32300c4e978a738dc5ec86c157b82d7562496f5fdc1"
+  }
+ ],
+ "thm:matching-converse": [
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "written",
+   "note": "",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
+   "run": "ba6edbc5-b222-4ba4-af9d-ab3b227e56e3",
+   "text": "175a3fa0ae1e1953235c27558796bf21651789cb8a4538b8fa63b4ee47e7085a",
+   "words": "5b028b2651544b63bfc9d6bcdf10eea54c91dfe6084fa9a35c346588cc64aa08"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "fault",
+   "note": "main.tex:1121 states the hypothesis with {f_q:0<=q<=1}, but the statement list omits eq:power-family, and Brockett91 appears only as an analogy at main.tex:1185-1187, not in the statement or proof; add eq:power-family and drop Brockett91 or label it as context.",
+   "report": "monotone-quantum-exponential-families/decisions-2.tsv#M98 at 407f4dedc37cbd1abe7ef68a6c0247efdf817b6d",
+   "run": "aff8325571541d96b",
+   "text": "175a3fa0ae1e1953235c27558796bf21651789cb8a4538b8fa63b4ee47e7085a",
+   "words": "5b028b2651544b63bfc9d6bcdf10eea54c91dfe6084fa9a35c346588cc64aa08"
+  },
+  {
+   "by": "claude-opus-5-6",
+   "date": "2026-12-22",
+   "event": "read",
+   "note": "main.tex:1131 proof invokes all six; Omega from two-gap lemma",
+   "report": "monotone-quantum-exponential-families/decisions-1.tsv#M8 at 010021562e9765a6b55da8e4f0a850f3f47a13fb",
+   "run": "a43e59ddd949b0b8f",
+   "text": "175a3fa0ae1e1953235c27558796bf21651789cb8a4538b8fa63b4ee47e7085a",
+   "words": "9e18f7c4e8c9992cc60aa4795be9e4a879f1506a5eaf07aeafc5a45374b9ebb1"
   }
  ],
  "thm:matching-leaves": [

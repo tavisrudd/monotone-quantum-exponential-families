@@ -183,8 +183,8 @@
   {Restriction to $\mathcal{S}_n$ of the linear map $\rho\mapsto(\operatorname{Tr}(\rho A_i))_{i=1}^d$ for a basis of $P$.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{d}
-  {Dimension of score space}{Nonnegative integer}
-  {Real dimension $\dim P$ of the score subspace (allowing $P=\{0\}$ with $d=0$).}
+  {Dimension of score space, or differential}{Nonnegative integer, or differential operator}
+  {Real dimension $\dim P$ of the score subspace (allowing $P=\{0\}$ with $d=0$). Directly before a function or map, as in $du_A$ or $d\log\det$, $d$ is its differential; in $dt$ or $\frac{d}{ds}$ it marks integration or differentiation.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{\mathbb{R}}
   {Real numbers}{Field}
@@ -207,12 +207,12 @@
   {Jacobian $du\,F$ with entries $g_f(F_{A_i},F_{A_j})$, or Lie group in $G$-dual teleparallel connections.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{v}
-  {Expectation velocity}{Vector in $\mathbb{R}^d$}
-  {Constant velocity vector in expectation coordinates.}
+  {Expectation velocity or score coefficients}{Vector in $\mathbb{R}^d$}
+  {Constant velocity vector in expectation coordinates in $X_v$, or coefficient vector of the score $A(v)=\sum_i v_iA_i$.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{\mathbf{1}}
-  {All-ones vector}{Column vector in $\mathbb{R}^n$}
-  {Vector with every entry equal to $1$.}
+  {All-ones vector}{Column vector in $\mathbb{R}^3$}
+  {Vector $(1,1,1)^T$ with every entry equal to $1$.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{E_{aa}}
   {Diagonal matrix unit}{$n\times n$ matrix}
@@ -251,7 +251,10 @@
 \ReaderUse{sec:global}{sec:intro}{c}
 \ReaderUse{sec:global}{paper-start}{\mathcal{S}_n}
 \ReaderUse{sec:global}{sec:intro}{J_\rho}
-\ReaderUse{sec:global}{sec:intro}{A}
+\ReaderSymbol{sec:global}{A}
+  {Score, or score parametrization}{Hermitian matrix, or linear map $\mathbb{R}^d\to P$}
+  {As $A(v)=\sum_i v_iA_i$, the linear parametrization of $P$ by the fixed basis $A_1,\ldots,A_d$; with no argument, a traceless Hermitian score in $P$.}
+  {}{sec:global}
 \ReaderUse{sec:global}{sec:intro}{A_1}
 \ReaderUse{sec:global}{sec:intro}{A_i}
 \ReaderUse{sec:global}{sec:intro}{A_d}
@@ -406,7 +409,10 @@
 \ReaderUse{sec:two-gap}{sec:intro}{E_{22}}
 \ReaderUse{sec:two-gap}{paper-start}{\mathcal{S}_n}
 \ReaderUse{sec:two-gap}{sec:intro}{J_\rho}
-\ReaderUse{sec:two-gap}{sec:intro}{A}
+\ReaderSymbol{sec:two-gap}{A}
+  {Hermitian score}{Hermitian matrix}
+  {Observable defining $F_A$. In moving-frame formulas $A$ also denotes its matrix $V^*AV$ in the eigenframe $V$, with entries $A_{ij}$.}
+  {}{sec:two-gap}
 \ReaderUse{sec:two-gap}{sec:intro}{F_B}
 \ReaderSymbol{sec:two-gap}{G}
   {Composed radial function}{Real-valued function on $\mathbb{R}$}
@@ -919,6 +925,7 @@
 % sec:higher-n
 \ReaderUse{sec:higher-n}{paper-start}{n}
 \ReaderUse{sec:higher-n}{sec:intro}{f}
+\ReaderUse{sec:higher-n}{sec:intro}{f_1}
 \ReaderUse{sec:higher-n}{paper-start}{g_f}
 \ReaderUse{sec:higher-n}{paper-start}{f_q}
 \ReaderUse{sec:higher-n}{paper-start}{F_P}
@@ -928,16 +935,25 @@
 \ReaderUse{sec:higher-n}{sec:intro}{A}
 \ReaderUse{sec:higher-n}{sec:two-gap}{B}
 \ReaderUse{sec:higher-n}{sec:intro}{F_B}
-\ReaderUse{sec:higher-n}{sec:intro}{I}
+\ReaderSymbol{sec:higher-n}{I}
+  {Identity matrix}{Identity matrix of the indicated size}
+  {The $n\times n$ identity, or the $n_c\times n_c$ identity on component $c$ in $A_c=a_cI$.}
+  {}{sec:higher-n}
 \ReaderUse{sec:higher-n}{sec:intro}{i}
-\ReaderUse{sec:higher-n}{sec:intro}{j}
+\ReaderSymbol{sec:higher-n}{j}
+  {Matrix, component or sequence index}{Positive integer}
+  {Index labeling matrix columns, eigenvalues or vertices; component label in $\sum_jp_j\operatorname{Tr}(\sigma_jA_j)$; or sequence index of the times $t_j$.}
+  {}{sec:higher-n}
 \ReaderUse{sec:higher-n}{sec:intro}{E_{aa}}
 \ReaderUse{sec:higher-n}{sec:two-gap}{h}
 \ReaderUse{sec:higher-n}{sec:two-gap}{C}
 \ReaderUse{sec:higher-n}{sec:two-gap}{M}
 \ReaderUse{sec:higher-n}{sec:two-gap}{M_{ai}}
 \ReaderUse{sec:higher-n}{sec:two-gap}{l}
-\ReaderUse{sec:higher-n}{sec:two-gap}{s_l}
+\ReaderSymbol{sec:higher-n}{s_l}
+  {Log eigenvalue}{Real number}
+  {Natural logarithm $\log\lambda_l$ of the $l$-th eigenvalue; in Theorem~\ref{thm:matching-converse}, up to a common additive shift that leaves all gaps unchanged.}
+  {}{sec:higher-n}
 \ReaderUse{sec:higher-n}{sec:qutrit}{\sigma}
 \ReaderSymbol{sec:higher-n}{\rho_{ii}}
   {First edge diagonal population}{Positive real number}
@@ -989,7 +1005,7 @@
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{V}
   {Open subset of integral leaf}{Open subset of $L$}
-  {Connected open subset of $L$ on which maximal eigenvalue splitting is analyzed in Lemma~\ref{lem:simple-spectrum}.}
+  {Nonempty open subset of $L$ on which the characteristic-polynomial discriminant is assumed to vanish in Lemma~\ref{lem:simple-spectrum}.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{X^{(pq)}_{ab}}
   {Weighted projector entry}{Complex number}
@@ -1021,7 +1037,7 @@
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{L}
   {Local integral manifold}{Submanifold of $\mathcal{S}_n$}
-  {Local or connected integral manifold of $F_P$ in $\mathcal{S}_n$ for general $n\ge 3$.}
+  {Local or connected integral manifold of $F_P$ in $\mathcal{S}_n$, for every $n\ge 2$ unless a result assumes $n\ge 3$.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{U}
   {Unitary eigenframe or open neighborhood}{Unitary $n\times n$ matrix or open subset of $V$}
@@ -1085,7 +1101,7 @@
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{W^{(i)}}
   {Kernel-weighted spectral matrix}{Hermitian $n\times n$ matrix}
-  {Matrix $\sum_{j\neq i} k(s_j-s_i)\,u_j u_j^*$ shown to be block-diagonal on $Z_i\sqcup S_i$ in Lemma~\ref{lem:zero-free-dense}.}
+  {Matrix $\sum_{j\neq i} k(s_j-s_i)\,u_j u_j^*$ shown to be block-diagonal on $Z_i\sqcup S_i$ in Lemma~\ref{lem:zero-free-dense}; $W^{(i)}_{ab}$ is its complex $(a,b)$ entry.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{A_b}
   {Centered diagonal projector}{Traceless diagonal matrix in $P$}
@@ -1111,13 +1127,14 @@
   {Bracket kernel matrix}{Complex skew-symmetric $n\times n$ matrix}
   {Matrix whose $(a,b)$ entry is $\overline{U_{ap}}U_{bq}X^{(pq)}_{ab}-\overline{U_{bp}}U_{aq}\overline{X^{(pq)}_{ab}}$.}
   {}{sec:higher-n}
+\ReaderAlias{sec:higher-n}{K^{(pq)}}{K^{(pq)}_{ab},K^{(pq)}_{rs},K^{(pq)}_{\alpha\beta}}
 \ReaderSymbol{sec:higher-n}{B_r}
   {Ratio equivalence class}{Nonempty subset of $\{1,\ldots,n\}$}
-  {Block of rows sharing the same projective ratio $[M_{ai}:M_{aj}]\in\mathbb{P}^1$.}
+  {Block of rows sharing the same positive ratio $M_{ai}/M_{aj}\in(0,\infty)$.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{K}
   {Number of ratio blocks}{Positive integer}
-  {Number of equivalence classes $B_1,\ldots,B_K$ of $[M_{ai}:M_{aj}]$.}
+  {Number of equivalence classes $B_1,\ldots,B_K$ of rows under the ratio $M_{ai}/M_{aj}$.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{m_r}
   {Eigenvalue multiplicity}{Positive integer}
@@ -1143,8 +1160,15 @@
 \ReaderAlias{sec:higher-n}{p_c}{p_j,p_e}
 \ReaderAlias{sec:higher-n}{\sigma_c}{\sigma_j}
 \ReaderAlias{sec:higher-n}{A_c}{A_j}
-\ReaderAlias{sec:higher-n}{F_A}{F_{A_c},F_{A_b}}
-\ReaderAlias{sec:higher-n}{F_P}{F_{P_c}}
+\ReaderAlias{sec:higher-n}{F_A}{F_{A_b}}
+\ReaderSymbol{sec:higher-n}{F_{A_c}}
+  {Block gradient field}{Vector field on $\mathcal{S}_{n_c}$}
+  {Expectation gradient of the block score $A_c$ on the $n_c$-level state space, evaluated at $\sigma_c$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{F_{P_c}}
+  {Block score distribution}{Smooth distribution on $\mathcal{S}_{n_c}$}
+  {Span of the gradient fields of the diagonal scores $P_c$ on component $c$, taken on the $n_c$-level state space through $\sigma_c$.}
+  {}{sec:higher-n}
 \ReaderAlias{sec:higher-n}{E_{aa}}{E_{bb}}
 \ReaderAlias{sec:higher-n}{u_i}{u_q,u_p}
 \ReaderSymbol{sec:higher-n}{N}
@@ -1189,7 +1213,7 @@
 \ReaderAlias{sec:higher-n}{U_{ai}}{U_{bq},U_{aq},U_{bj},U_{bi},U_{aj},U_{ap},U_{bp}}
 \ReaderSymbol{sec:higher-n}{\Omega^{A_b}}
   {Moving-frame angular velocity}{Skew-Hermitian matrix}
-  {Eigenframe angular velocity matrix for $A_b=E_{bb}-\frac{1}{n}I$ in Lemma~\ref{lem:zero-free-dense}.}
+  {Eigenframe angular velocity matrix for $A_b=E_{bb}-\frac{1}{n}I$ in Lemma~\ref{lem:zero-free-dense}; its complex $(j,i)$ entry is $\Omega^{A_b}_{ji}=-k(s_j-s_i)\overline{U_{bj}}U_{bi}$ for $j\ne i$.}
   {}{sec:higher-n}
 \ReaderAlias{sec:higher-n}{\Omega^{A_b}}{\Omega^{A_b}_{ji}}
 \ReaderSymbol{sec:higher-n}{W}
@@ -1201,8 +1225,8 @@
   {Constant multiplicity of the $s$-th distinct eigenvalue $\lambda_s(\sigma)$ on $U\subset V$.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{J}
-  {Spectral mean operator}{Positive superoperator}
-  {Petz spectral mean operator $J_\rho$ (or block restriction $J_{B_c}$, $J_{\sigma_0}$).}
+  {Spectral mean operator}{Positive-definite self-adjoint linear operator on matrices, for the Hilbert--Schmidt inner product}
+  {Petz spectral mean operator $J_\rho$, its value $J_{\sigma_0}$ at the state $\sigma_0$, or the block operator $J_{B_c}$ on component $c$.}
   {}{sec:higher-n}
 \ReaderAlias{sec:higher-n}{J}{J_{B_c},J_{\sigma_0}}
 \ReaderSymbol{sec:higher-n}{a_c}
@@ -1222,6 +1246,33 @@
   {The $\beta$-th diagonal entry of $B=\operatorname{diag}(b)$ in Theorem~\ref{thm:higher-n-regular}.}
   {}{sec:higher-n}
 
+\ReaderSymbol{sec:higher-n}{\psi_m}
+  {Top log-eigenvalue sum}{Convex function of $t\ge 0$}
+  {Sum of the $m$ largest shifted log eigenvalues $s_i(t)$ along the $F_A$ flow in Theorem~\ref{thm:matching-converse}.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{A_{ij}}
+  {Moving-frame score entry}{Complex number}
+  {Entry $(i,j)$ of $U^*AU$ for $A=\operatorname{diag}(a)$ in the eigenframe $U$ along the $F_A$ flow (Theorem~\ref{thm:matching-converse}).}
+  {}{sec:higher-n}
+\ReaderAlias{sec:higher-n}{A_{ij}}{A_{ii},A_{il}}
+\ReaderSymbol{sec:higher-n}{\Omega}
+  {Eigenframe angular velocity}{Skew-Hermitian matrix}
+  {Matrix with $U'=U\Omega$ along the $F_A$ flow and entries $\Omega_{ij}=-k(s_i-s_j)A_{ij}$ for $i\ne j$ (Theorem~\ref{thm:matching-converse}).}
+  {}{sec:higher-n}
+\ReaderAlias{sec:higher-n}{\Omega}{\Omega_{ij}}
+\ReaderSymbol{sec:higher-n}{R}
+  {Initial gap bound}{Positive real number}
+  {Constant for which every log-eigenvalue gap is at most $R+2\|A\|t$ along the $F_A$ flow (Theorem~\ref{thm:matching-converse}).}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{m}
+  {Number of leading eigenvalues, or column index}{Integer in $\{1,\ldots,n\}$}
+  {Number of largest log eigenvalues summed in $\psi_m$, with $1\le m\le n-1$ (Theorem~\ref{thm:matching-converse}), or a second column index different from $l,p,q$ in $c^{(pq)}_l-c^{(pq)}_m$ (Theorem~\ref{thm:higher-n-regular}).}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{t_j}
+  {Alignment times}{Sequence tending to infinity}
+  {Times, avoiding eigenvalue crossings, along which $U^*AU$ becomes diagonal (Theorem~\ref{thm:matching-converse}).}
+  {}{sec:higher-n}
+
 % sec:noncommuting
 \ReaderUse{sec:noncommuting}{paper-start}{n}
 \ReaderUse{sec:noncommuting}{sec:intro}{f}
@@ -1238,7 +1289,10 @@
 \ReaderUse{sec:noncommuting}{sec:intro}{I}
 \ReaderUse{sec:noncommuting}{paper-start}{f_0}
 \ReaderUse{sec:noncommuting}{sec:intro}{i}
-\ReaderUse{sec:noncommuting}{sec:intro}{j}
+\ReaderSymbol{sec:noncommuting}{j}
+  {Matrix index}{Integer}
+  {Index labeling matrix rows, columns or eigenvalues.}
+  {}{sec:noncommuting}
 \ReaderUse{sec:noncommuting}{sec:intro}{\nabla^{(f)}}
 \ReaderUse{sec:noncommuting}{sec:two-gap}{r}
 \ReaderUse{sec:noncommuting}{sec:two-gap}{s_i}
@@ -1639,6 +1693,7 @@
 % sec:conclusion
 \ReaderUse{sec:conclusion}{paper-start}{n}
 \ReaderUse{sec:conclusion}{sec:intro}{f}
+\ReaderUse{sec:conclusion}{sec:intro}{t}
 \ReaderUse{sec:conclusion}{paper-start}{f_q}
 \ReaderUse{sec:conclusion}{paper-start}{q}
 \ReaderUse{sec:conclusion}{paper-start}{P}

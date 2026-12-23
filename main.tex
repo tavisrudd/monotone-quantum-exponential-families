@@ -275,7 +275,10 @@ spectrum is open and dense on every diagonal-score leaf for all $n\ge 2$
 eigenframes are open and dense on every connected-coherence leaf
 (Lemma~\ref{lem:zero-free-dense}), and deduce an unconditional regular
 connected-coherence obstruction for all $n\ge 3$
-(Theorem~\ref{thm:higher-n-regular}). Section~\ref{sec:noncommuting} develops
+(Theorem~\ref{thm:higher-n-regular}). When $\int_0^1 f(t)\,dt/t$ diverges, in
+particular when $f(0^+)>0$, this closes the classification in every dimension:
+outside the power family, diagonal scores integrate exactly at the states whose
+coherence graph is a matching (Theorem~\ref{thm:matching-converse}). Section~\ref{sec:noncommuting} develops
 the noncommuting and power-metric theory: a single noncommuting qutrit plane
 isolating BKM together with its exact rectangular holonomy, 3D block-slice
 controllability dichotomy, and metric tomography inversion; generic
@@ -1108,6 +1111,81 @@ vanishes on $\{1,\ldots,n\}\setminus B_r$, contradicting that $U$ is zero-free.
 \end{proof}
 \proves{thm:higher-n-regular}\uses{lem:zero-free-dense,lem:two-gap-bracket,thm:single-witness,eq:power-family}
 
+For a large class of metrics every leaf does contain a regular point. The
+reason is dynamical: following one expectation gradient forever aligns the
+eigenframe with the score basis, unless the kernel $k$ decays fast enough to
+stop the rotation first.
+
+\begin{theorem}[Matching converse for divergent boundary integral]\label{thm:matching-converse}
+\uses{thm:higher-n-regular,thm:matching-leaves,eq:H-radial,eq:power-family}
+Let $n\ge 3$, let $f$ lie outside $\{f_q:0\le q\le 1\}$, and suppose
+\begin{equation}\label{eq:divergent-integral}
+ \int_0^1\frac{f(t)}{t}\,dt=\infty,
+\end{equation}
+equivalently $H(\infty)=\infty$ in~\eqref{eq:H-radial}. This holds in
+particular when $f(0^+)>0$. Then $F_P$ admits a local integral manifold through
+a faithful state $\rho$ if and only if every connected component of
+$\Gamma(\rho)$ has at most two vertices.
+\end{theorem}
+
+\begin{proof}
+Theorem~\ref{thm:matching-leaves} gives existence when all components have at
+most two vertices. For the converse, the block projection in the proof of that
+theorem reduces a component with at least three vertices to the case where
+$\Gamma(\rho)$ is connected. Suppose a leaf exists in this case, and let $L$ be
+the maximal connected one. By Theorem~\ref{thm:global-det-retraction} it is
+relatively closed in $\mathcal{S}_n$. By Lemma~\ref{lem:simple-spectrum} we may
+start at a point of $L$ with simple spectrum.
+
+Let $A=\operatorname{diag}(a)$ have distinct entries and follow $F_A$ for
+$t\ge 0$. In a moving eigenframe $U$ write $A_{ij}$ for the entries of
+$U^*AU$. After a common shift of the log eigenvalues $s_i$, which leaves their
+gaps unchanged, $s_i'=A_{ii}$. Since $U'=U\Omega$ with
+$\Omega_{ij}=-k(s_i-s_j)A_{ij}$ for $i\ne j$, differentiating $U^*AU$ gives
+\begin{equation}\label{eq:log-eigenvalue-acceleration}
+ s_i''=2\sum_{l\ne i}k(s_i-s_l)|A_{il}|^2 .
+\end{equation}
+The bound $|s_i'|\le\|A\|$ shows that the flow exists for all $t\ge 0$ in
+$\mathcal{S}_n$, and hence stays in $L$. The curve is real analytic and starts at
+simple spectrum, so its eigenvalues have analytic branches with isolated
+crossings. Let $\psi_m(t)$ be the sum of the $m$ largest $s_i(t)$. Away from
+crossings, with eigenvalues in decreasing order, oddness of $k$ cancels the
+pairs inside the top $m$ and leaves
+\[
+ \psi_m''=2\sum_{i\le m<l}k(s_i-s_l)|A_{il}|^2\ge 0 .
+\]
+As a maximum of sums of analytic branches, $\psi_m$ can only increase its slope
+at a crossing. It is therefore convex, and $|\psi_m'|\le m\|A\|$, so
+$\int_0^\infty\psi_m''\,dt<\infty$ away from crossings. Summing over
+$m=1,\ldots,n-1$ yields
+\begin{equation}\label{eq:finite-rotation}
+ \int_0^\infty\sum_{i<l}k(s_i-s_l)\,|A_{il}|^2\,dt<\infty .
+\end{equation}
+
+Every gap is at most $R+2\|A\|t$ for some constant $R>0$. Since $k$ is decreasing
+on $(0,\infty)$ (Lemma~\ref{lem:k-decreasing}), each kernel value
+in~\eqref{eq:finite-rotation} is at least $k(R+2\|A\|t)$. Writing the
+integration variable of~\eqref{eq:divergent-integral} as $e^{-r}$ and using
+$k(r)=f(e^{-r})/(1-e^{-r})$ shows that $\int_1^\infty k(r)\,dr=\infty$. Hence
+$\sum_{i<l}|A_{il}|^2$ cannot stay bounded away from zero, and there are times
+$t_j\to\infty$, avoiding crossings, along which $U^*AU$ becomes diagonal. After
+passing to a subsequence, $U$ converges to a unitary matrix that diagonalizes
+$A$. Because the entries of $a$ are distinct, this limit is a permutation matrix
+up to phases, so $M$ converges to a permutation matrix. For large $j$ the state
+at time $t_j$ thus lies in $L$, has simple spectrum, and has $\det M\ne 0$. It is
+a regular point, contradicting Theorem~\ref{thm:higher-n-regular}.
+\end{proof}
+\proves{thm:matching-converse}\uses{thm:higher-n-regular,thm:matching-leaves,thm:global-det-retraction,lem:simple-spectrum,lem:k-decreasing,lem:two-gap-bracket}
+
+For example, the average of the SLD function $f_1$ and the harmonic mean
+$2t/(1+t)$ lies outside the power family and has $f(0^+)=\frac14$, so
+Theorem~\ref{thm:matching-converse} applies to it in every dimension. The
+harmonic mean itself has a convergent integral. There the eigenframe can freeze
+before it aligns with the score basis, and the argument gives no regular point.
+Equation~\eqref{eq:log-eigenvalue-acceleration} is the analogue for monotone
+metrics of the monotonicity behind Brockett's diagonalizing
+flows~\cite{Brockett91}.
+
 \section{Noncommuting theory, power leaves, and operator-mean boundaries}\label{sec:noncommuting}
 \ReaderFocus{prop:bkm-noncommuting}
 We now develop the noncommuting qutrit holonomy and controllability dichotomy,
@@ -1649,11 +1727,12 @@ qutrit holonomy and Kubo--Ando boundary formulas
 
 Three concrete problems remain open:
 \begin{enumerate}
-\item \emph{Arbitrary-$n$ matching converse.} For $n\ge 4$ and $f$ outside
-      $\{f_q:0\le q\le 1\}$, does every connected coherence component of size
-      at least $4$ obstruct local integrability of diagonal scores $F_P$?
-      Theorem~\ref{thm:higher-n-regular} reduces this to a single explicit
-      boundary: ruling out a connected leaf on which $\det M\equiv 0$
+\item \emph{Matching converse for convergent boundary integral.} For $n\ge 4$
+      and $f$ outside $\{f_q:0\le q\le 1\}$ with $\int_0^1 f(t)\,dt/t<\infty$,
+      such as the harmonic mean, does every connected coherence component of
+      size at least $4$ obstruct local integrability of diagonal scores $F_P$?
+      Theorem~\ref{thm:matching-converse} settles the divergent case, and
+      Theorem~\ref{thm:higher-n-regular} reduces the rest to ruling out a connected leaf on which $\det M\equiv 0$
       everywhere on the simple-spectrum locus
       ($1\le\operatorname{rank}(ds|_L)\le n-2$, for $n\ge 4$).
 \item \emph{Detection length at singular frames.} Theorem~\ref{thm:exact-length}
