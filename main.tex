@@ -63,9 +63,13 @@ prove that every power-metric leaf covers the full interior of the quantum
 convex support with an explicit score-magnitude bound. We also establish
 matching-graph global leaves, an unconditional higher-dimensional regular
 obstruction for all $n\ge 3$, an exact qutrit holonomy and 3D block-slice
-controllability dichotomy (with metric tomography inversion), two-exponent
-rigidity across power metrics, and a Kubo--Ando logarithmic-moment formula and
-pointwise inclusion ordering for accessible expectation boundaries.
+controllability dichotomy (with metric tomography inversion), generic
+two-observable global controllability on $\mathcal{S}_n$ ($n\ge 3$) for all
+positive power metrics with a singular $\Omega(q^{-2/3})$ ($\Omega(q^{-2})$ on
+compact subsets) control-cost transition at BKM, universal metric-independent
+exponential families through $I/n$, two-exponent rigidity across power metrics,
+and a Kubo--Ando logarithmic-moment formula and pointwise inclusion ordering
+for accessible expectation boundaries.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -286,13 +290,16 @@ connected-coherence obstruction for all $n\ge 3$
 (Theorem~\ref{thm:higher-n-regular}). Section~\ref{sec:noncommuting} develops
 the noncommuting and power-metric theory: a single noncommuting qutrit plane
 isolating BKM together with its exact rectangular holonomy, 3D block-slice
-controllability dichotomy, and metric tomography inversion; an
-arbitrary-dimensional finite classification of power-metric leaves and
-$q$-independent determinant-maximizing centres; full convex expectation coverage
-with an explicit score-magnitude bound; two-exponent rigidity across power
-metrics; and the exact qubit expectation boundary together with its
-Kubo--Ando logarithmic-moment formula and pointwise metric ordering.
-Section~\ref{sec:conclusion} states three remaining open problems.
+controllability dichotomy, and metric tomography inversion; generic
+two-observable global controllability on $\mathcal{S}_n$ ($n\ge 3$) across the
+power family with its singular $\Omega(q^{-2/3})$ ($\Omega(q^{-2})$ on compact
+subsets) control-cost transition at BKM; an arbitrary-dimensional finite
+classification of power-metric leaves, $q$-independent determinant-maximizing
+centres, and universal metric-independent leaves through $I/n$; full convex
+expectation coverage with an explicit score-magnitude bound; two-exponent
+rigidity across power metrics; and the exact qubit expectation boundary
+together with its Kubo--Ando logarithmic-moment formula and pointwise metric
+ordering. Section~\ref{sec:conclusion} states three remaining open problems.
 
 \section{Ambient determinant retraction and global leaves}\label{sec:global}
 \ReaderFocus{thm:global-det-retraction}
@@ -960,14 +967,16 @@ results hold in arbitrary dimension.
 \begin{lemma}[Open-dense simple spectrum]\label{lem:simple-spectrum}
 \uses{eq:score-field}
 For every $n\ge 2$ and every normalized symmetric Petz monotone metric $g_f$,
-the simple-spectrum locus is open and dense in any local integral manifold $L$
-of $F_P$.
+let $P$ be the $(n-1)$-dimensional space of all real diagonal $n\times n$
+scores modulo scalars. Then the simple-spectrum locus is open and dense in any
+local integral manifold $L$ of $F_P$.
 \end{lemma}
 
 \begin{proof}
 \uses{eq:score-field}
-Suppose the discriminant of the characteristic polynomial vanishes on a
-nonempty open subset $V\subset L$. Choose $\sigma_0\in V$ maximizing the number
+The simple-spectrum locus is open as the non-vanishing set of the
+characteristic-polynomial discriminant. For density, suppose the discriminant
+vanishes on a nonempty open subset $V\subset L$. Choose $\sigma_0\in V$ maximizing the number
 $k(\sigma)$ of distinct eigenvalues, so $k_0=k(\sigma_0)\le n-1$. Choosing
 pairwise disjoint open intervals around the $k_0$ distinct eigenvalues of
 $\sigma_0$, continuity of eigenvalues produces a nonempty open neighborhood
@@ -1196,6 +1205,114 @@ of~\eqref{eq:holonomy} at $r_1\to 0^+$ determines $b(r)$ for all $r>0$, hence
 $f(e^r)=(e^r-1)/b(r)$ on $(1,\infty)$ and on $(0,1]$ by $t f(1/t)=f(t)$.
 \end{proof}
 
+Within the power family $f_q$ ($0<q\le 1$), the three-dimensional block-slice
+controllability of Corollary~\ref{cor:holonomy-tomography} upgrades to global
+controllability of the entire faithful state manifold $\mathcal{S}_n$ ($n\ge 3$)
+by just two generic observables, accompanied by a sharp singular transition in
+control cost as $q\to 0^+$ toward BKM.
+
+\begin{theorem}[Generic two-observable global controllability]\label{thm:two-observable-controllability}
+\uses{eq:power-family,eq:power-bracket}
+Fix $n\ge 3$. There exists a nonempty Zariski-open dense subset of score pairs
+$(A,B)\in\mathrm{Herm}_0(n)^2$ such that, for every power metric $f_q$
+($0<q\le 1$), finite compositions of signed expectation-gradient flows
+$\pm F_A,\pm F_B$ reach every faithful state in $\mathcal{S}_n$ from every
+other. Under BKM ($f_0$), the identical controls remain confined to a
+two-dimensional exponential family. (For $n=2$, every pair $(A,B)$ remains
+confined to a two-dimensional integral surface for every $f_q$.)
+\end{theorem}
+
+\begin{proof}
+\uses{eq:power-family,eq:power-bracket,thm:single-witness}
+Let $\mathcal{P}_n$ denote the cone of positive definite $n\times n$ Hermitian
+matrices. Under the ray lift $\rho\mapsto[S]=[\rho^q]\in\mathbb{P}(\mathcal{P}_n)$,
+$F_A$ pushes forward to $\frac{q}{2}\xi_A([S])$, where $\xi_X(S)=XS+SX^*$ is
+the fundamental field of the left congruence action $g\cdot[S]=[gSg^*]$ of
+$GL(n,\mathbb{C})$ (so $\xi_A(S)=\{A,S\}$ has flow
+$[S]\mapsto[e^{qtA/2}Se^{qtA/2}]$). The reachable set of signed flows
+$\pm F_A,\pm F_B$ is therefore the orbit of the connected subgroup
+$H_{A,B}=\langle\exp(\mathbb{R}A),\exp(\mathbb{R}B)\rangle\subseteq SL(n,\mathbb{C})$,
+whose Lie algebra is $\operatorname{Lie}_{\mathbb{R}}(A,B)$. Since
+$SL(n,\mathbb{C})$ acts transitively on $\mathbb{P}(\mathcal{P}_n)$ via
+$[S]=[gIg^*]$ ($g=S^{1/2}/(\det S)^{1/(2n)}$), global controllability holds
+whenever $\operatorname{Lie}_{\mathbb{R}}(A,B)=\mathfrak{sl}(n,\mathbb{C})$.
+
+For an explicit witness, take $A=\operatorname{diag}(a_1,\ldots,a_n)\in\mathrm{Herm}_0(n)$
+with all $\binom{n}{2}$ pairwise gaps $|a_j-a_k|$ ($j<k$) strictly positive and
+pairwise distinct, and take $B\in\mathrm{Herm}_0(n)$ with $B_{jj}=0$,
+$B_{12}=\mathrm{i}$, $B_{21}=-\mathrm{i}$, and $B_{jk}=1$ for all other
+$j\neq k$. Because $(\operatorname{ad}_A^2(B))_{jk}=(a_j-a_k)^2 B_{jk}$ and the
+squared gaps $(a_j-a_k)^2$ are pairwise distinct and positive, polynomial
+interpolation in $\operatorname{ad}_A^2$ applied to $B$ isolates
+$X_{jk}=E_{jk}+E_{kj}$ for all $\{j,k\}\neq\{1,2\}$ and
+$Y_{12}=\mathrm{i}(E_{12}-E_{21})$. Bracketing with $A$ produces
+$S_{jk}=E_{jk}-E_{kj}$ ($\{j,k\}\neq\{1,2\}$) and $\mathrm{i}X_{12}$. Using
+$n\ge 3$, fix any $k\ge 3$: then $[X_{1k},X_{k2}]=S_{12}$ and
+$[A,S_{12}]\propto X_{12}$ recover the real $(1,2)$ pair;
+$[Y_{12},X_{2k}]=\mathrm{i}X_{1k}$ and $[A,\mathrm{i}X_{1k}]\propto Y_{1k}$
+(and symmetrically for index $2$, then $[\mathrm{i}X_{1j},X_{1k}]=Y_{jk}$ and
+$[A,Y_{jk}]\propto\mathrm{i}X_{jk}$ for distinct $j,k\ge 3$) recover all
+remaining imaginary off-diagonal generators; and
+$[X_{jk},S_{jk}]=2(E_{kk}-E_{jj})$, $[X_{jk},Y_{jk}]=2\mathrm{i}(E_{kk}-E_{jj})$
+recover all traceless real and imaginary diagonals. Thus
+$\operatorname{Lie}_{\mathbb{R}}(A,B)=\mathfrak{sl}(n,\mathbb{C})$. Since
+spanning $\mathfrak{sl}(n,\mathbb{C})$ is witnessed by the non-vanishing of a
+polynomial determinant of $2(n^2-1)$ iterated bracket words, it holds on a
+Zariski-open dense subset of $\mathrm{Herm}_0(n)^2$ (where $A,B$ are linearly
+independent). By Theorem~\ref{thm:single-witness}, the plane
+$\mathrm{span}\{A,B\}$ integrates at every state for BKM (all $n$) and for
+every $f_q$ when $n=2$, confining those trajectories to a two-dimensional leaf.
+\end{proof}
+
+\begin{proposition}[Singular control-cost transition near BKM]\label{prop:control-cost-transition}
+\uses{eq:power-family,rem:prior-corollaries}
+Fix a score subspace $P\subset\mathrm{Herm}_0(n)$, $0<q\le 1$, and a
+piecewise-continuous control $A:[0,\tau]\to P$ driving the controlled power-metric
+trajectory $\dot{\rho}=F_{A(t)}(\rho)$ from the maximally mixed state
+$\rho(0)=I/n$. Write $L=\log\rho-\frac{\operatorname{Tr}\log\rho}{n}I$ and
+define the control cost $\ell=\int_0^\tau\|A(t)\|_F\,dt$. Then
+\begin{equation}\label{eq:control-cost}
+ \operatorname{dist}_F(L(\tau),P) \le \frac{q^2\ell^3}{18},
+ \qquad\text{so}\qquad
+ \ell \ge \left(\frac{18\,\operatorname{dist}_F(L(\tau),P)}{q^2}\right)^{1/3}
+ = \Omega(q^{-2/3}).
+\end{equation}
+If in addition $\|L(t)\|_F\le R$ for all $t\in[0,\tau]$ (a fixed compact subset
+of $\mathcal{S}_n$), then
+$\operatorname{dist}_F(L(\tau),P)\le\frac{q^2 R^2}{6}\ell$, so
+$\ell\ge\frac{6\,\operatorname{dist}_F(L(\tau),P)}{R^2 q^2}=\Omega(q^{-2})$.
+\end{proposition}
+
+\begin{proof}
+\uses{eq:control-cost,rem:prior-corollaries}
+By the log-coordinate formula in Remark~\ref{rem:prior-corollaries}(3) with
+$g(r)=r k(r)=\frac{qr}{2}\coth(qr/2)$, the traceless log state obeys
+$\dot{L}=\psi(q\operatorname{ad}_L)A(t)$, where $\psi(z)=\frac{z}{2}\coth\frac{z}{2}$
+(automatically Hermitian and traceless since $\psi$ is even,
+$\operatorname{Tr}(\operatorname{ad}_L(\cdot))=0$, and
+$\operatorname{Tr}(A(t))=0$). For every $z\in\mathbb{R}$,
+\[
+ 0 \le \psi(z)-1 = \sum_{m=1}^\infty \frac{2z^2}{z^2+4\pi^2 m^2}
+ \le \sum_{m=1}^\infty \frac{2z^2}{4\pi^2 m^2} = \frac{z^2}{12}.
+\]
+In an eigenbasis of $L$ with eigenvalues $\ell_1,\ldots,\ell_n$, for $i\neq j$
+we have $(\ell_i-\ell_j)^2\le 2(\ell_i^2+\ell_j^2)\le 2\|L\|_F^2$ (and $0$ for
+$i=j$), so $\|\dot{L}-A\|_F\le\frac{q^2}{6}\|L\|_F^2\|A\|_F$. Moreover, since $\psi(0)=1$,
+the diagonal of $\dot{L}$ in the eigenbasis of $L$ equals that of $A$, giving
+the exact radial identity
+$\frac{d}{dt}\bigl(\frac{1}{2}\|L\|_F^2\bigr)=\operatorname{Tr}(L\dot{L})=\operatorname{Tr}(LA)\le\|L\|_F\|A\|_F$.
+Hence $\|L(t)\|_F\le s(t):=\int_0^t\|A(u)\|_F\,du$ (starting from $L(0)=0$).
+Projecting orthogonally onto $P^\perp$ gives
+\[
+ \operatorname{dist}_F(L(\tau),P)
+ \le \int_0^\tau \|\dot{L}(t)-A(t)\|_F\,dt
+ \le \frac{q^2}{6}\int_0^\tau s(t)^2 s'(t)\,dt
+ = \frac{q^2\ell^3}{18},
+\]
+proving~\eqref{eq:control-cost}; replacing $s(t)^2$ by $R^2$ yields the compact
+bound.
+\end{proof}
+
 We next classify all power-metric exponential families of arbitrary dimension
 and determine their exact expectation images. For $P\subset\mathrm{Herm}_0(n)$,
 set $K=\mathrm{span}_{\mathbb{R}}[P,P]\subset\mathfrak{su}(n)$. The group-action
@@ -1283,6 +1400,28 @@ $P\xrightarrow{\sim}G/K_0$, and the $G$-equivariant orbit map
 $G/K_0\to G\cdot[B]=L_q$ is a smooth bijection of constant rank
 $\dim P=\dim L_q$, so~\eqref{eq:power-exp-map} is a global diffeomorphism
 $P\xrightarrow{\sim}L_q$.
+\end{proof}
+
+\begin{corollary}[Universal metric-independent exponential families]\label{cor:universal-leaves}
+\uses{thm:power-classification,eq:power-exp-map}
+If $P\subset\mathrm{Herm}_0(n)$ is a Lie triple system ($[[P,P],P]\subseteq P$),
+then for $b=I/n$ (and more generally for any $b\in\mathcal{C}_{\mathrm{ctr}}(P)$
+commuting with $P$), the maximal integral leaf $L_q=c_q^{-1}(b)$ is identical
+for every power metric and BKM ($0\le q\le 1$):
+\[
+ L_q = \left\{\frac{b\,e^A}{\operatorname{Tr}(b\,e^A)} : A\in P\right\}
+ \qquad (0\le q\le 1),
+\]
+reducing at $b=I/n$ to $\{e^A/\operatorname{Tr}(e^A):A\in P\}$.
+\end{corollary}
+
+\begin{proof}
+\uses{thm:power-classification,eq:power-exp-map}
+Since $P\subset\mathrm{Herm}_0(n)$ is traceless, $u(I/n)=0$ and $[I/n,K]=0$, so
+$I/n\in\mathcal{C}_{\mathrm{ctr}}(P)$. For any $b\in\mathcal{C}_{\mathrm{ctr}}(P)$
+commuting with $P$, commuting $b^q$ past $e^{qA/2}$ in~\eqref{eq:power-exp-map}
+yields $(e^{qA/2}b^q e^{qA/2})^{1/q}=b\,e^A$ for every $0<q\le 1$; at $q=0$,
+$[b,A]=0$ gives $\exp(\log b+A)=b\,e^A$, so the BKM leaf coincides with $L_q$.
 \end{proof}
 
 Define the quantum convex support

@@ -39,6 +39,10 @@
   {Power exponent}{Real parameter in $[0,1]$}
   {Parameter indexing the power monotone metrics $f_q$, with $q=0$ giving BKM, $q=1/2$ Wigner--Yanase, and $q=1$ SLD.}
   {}{paper-start}
+\ReaderSymbol{paper-start}{I}
+  {Identity matrix}{Matrix in $\mathrm{Herm}(n)$}
+  {The $n\times n$ identity matrix; $I/n$ is the maximally mixed state.}
+  {}{paper-start}
 
 % sec:intro
 \ReaderUse{sec:intro}{paper-start}{n}
@@ -51,6 +55,7 @@
 \ReaderUse{sec:intro}{paper-start}{f_0}
 \ReaderUse{sec:intro}{paper-start}{f_q}
 \ReaderUse{sec:intro}{paper-start}{q}
+\ReaderUse{sec:intro}{paper-start}{I}
 \ReaderSymbol{sec:intro}{E_{11}}
   {First diagonal projector}{Matrix unit}
   {Diagonal matrix unit with $1$ in entry $(1,1)$ (taken modulo scalars as a score).}
@@ -151,10 +156,6 @@
   {Expectation functional}{Smooth function $\mathcal{S}_n\to\mathbb{R}$}
   {Linear expectation value $\rho\mapsto\operatorname{Tr}(\rho A)$.}
   {}{sec:intro}
-\ReaderSymbol{sec:intro}{I}
-  {Identity matrix}{$n\times n$ matrix}
-  {Multiplicative identity matrix.}
-  {}{sec:intro}
 \ReaderSymbol{sec:intro}{T^{(f)}}
   {Torsion tensor}{Tensor field on $\mathcal{S}_n$}
   {Torsion of $\nabla^{(f)}$, given on parallel fields by $T^{(f)}(F_A,F_B)=-[F_A,F_B]$.}
@@ -250,7 +251,7 @@
 \ReaderUse{sec:global}{sec:intro}{A_1}
 \ReaderUse{sec:global}{sec:intro}{A_i}
 \ReaderUse{sec:global}{sec:intro}{A_d}
-\ReaderUse{sec:global}{sec:intro}{I}
+\ReaderUse{sec:global}{paper-start}{I}
 \ReaderUse{sec:global}{sec:intro}{i}
 \ReaderUse{sec:global}{sec:intro}{j}
 \ReaderUse{sec:global}{sec:intro}{u}
@@ -368,7 +369,7 @@
   {Composed radial function}{Real-valued function on $\mathbb{R}$}
   {Scalar function $G(t)=g(2\sqrt{1+t^2})$ arising in the noncommuting qubit example.}
   {}{sec:two-gap}
-\ReaderUse{sec:two-gap}{sec:intro}{I}
+\ReaderUse{sec:two-gap}{paper-start}{I}
 \ReaderUse{sec:two-gap}{paper-start}{f_0}
 \ReaderUse{sec:two-gap}{sec:intro}{i}
 \ReaderUse{sec:two-gap}{sec:intro}{a}
@@ -581,7 +582,7 @@
 \ReaderUse{sec:qutrit}{paper-start}{\rho}
 \ReaderUse{sec:qutrit}{sec:intro}{E_{11}}
 \ReaderUse{sec:qutrit}{sec:intro}{E_{22}}
-\ReaderUse{sec:qutrit}{sec:intro}{I}
+\ReaderUse{sec:qutrit}{paper-start}{I}
 \ReaderSymbol{sec:qutrit}{G}
   {Metric Gram matrix}{Positive definite $d\times d$ matrix}
   {Jacobian $du\,F$ with entries $g_f(F_{A_i},F_{A_j})$.}
@@ -786,7 +787,7 @@
 \ReaderUse{sec:higher-n}{sec:intro}{A}
 \ReaderUse{sec:higher-n}{sec:two-gap}{B}
 \ReaderUse{sec:higher-n}{sec:intro}{F_B}
-\ReaderUse{sec:higher-n}{sec:intro}{I}
+\ReaderUse{sec:higher-n}{paper-start}{I}
 \ReaderUse{sec:higher-n}{sec:intro}{i}
 \ReaderUse{sec:higher-n}{sec:intro}{j}
 \ReaderUse{sec:higher-n}{sec:intro}{E_{aa}}
@@ -797,6 +798,18 @@
 \ReaderUse{sec:higher-n}{sec:two-gap}{l}
 \ReaderUse{sec:higher-n}{sec:two-gap}{s_l}
 \ReaderUse{sec:higher-n}{sec:qutrit}{\sigma}
+\ReaderSymbol{sec:higher-n}{\rho_{ii}}
+  {First edge diagonal population}{Positive real number}
+  {Diagonal entry $(i,i)$ of $\rho$ at the first endpoint of an edge $ij$ of the coherence graph $\Gamma(\rho)$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{\rho_{jj}}
+  {Second edge diagonal population}{Positive real number}
+  {Diagonal entry $(j,j)$ of $\rho$ at the second endpoint of an edge $ij$ of the coherence graph $\Gamma(\rho)$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{\rho_{aa}}
+  {Diagonal state population}{Positive real number}
+  {Diagonal entry $(a,a)$ of $\rho$; equals $1/n$ for all $a$ at the unique determinant maximizer of a matching-graph leaf.}
+  {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{t}
   {Spectral ratio or parameter}{Real number}
   {Spectral ratio argument of $f$, or real parameter along a path in $L$.}
@@ -993,7 +1006,9 @@
 \ReaderUse{sec:noncommuting}{paper-start}{\rho}
 \ReaderUse{sec:noncommuting}{sec:intro}{E_{11}}
 \ReaderUse{sec:noncommuting}{sec:intro}{A}
-\ReaderUse{sec:noncommuting}{sec:intro}{I}
+\ReaderUse{sec:noncommuting}{sec:intro}{F_B}
+\ReaderUse{sec:noncommuting}{sec:two-gap}{h}
+\ReaderUse{sec:noncommuting}{paper-start}{I}
 \ReaderUse{sec:noncommuting}{paper-start}{f_0}
 \ReaderUse{sec:noncommuting}{sec:intro}{i}
 \ReaderUse{sec:noncommuting}{sec:intro}{j}
@@ -1038,8 +1053,8 @@
   {Unit direction vector $\hat{n}=x/r$ of the log-Bloch vector in Proposition~\ref{prop:qubit-boundary}.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{k}
-  {Spectral kernel or compact subgroup element}{Odd function or matrix in $K_0$}
-  {Odd spectral kernel $k(r)=f(e^r)/(e^r-1)$, or element $k\in K_0=\langle\exp(K)\rangle\subset SU(n)$ in Theorem~\ref{thm:power-classification}.}
+  {Spectral kernel, subgroup element, or index}{Odd function, matrix in $K_0$, or integer}
+  {Odd spectral kernel $k(r)=f(e^r)/(e^r-1)$, matrix index $k\in\{1,\ldots,n\}$ (Theorem~\ref{thm:two-observable-controllability}), or element $k\in K_0=\langle\exp(K)\rangle\subset SU(n)$ (Theorem~\ref{thm:power-classification}).}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{g}
   {Log-coordinate multiplier or group element}{Even function or matrix in $GL(n,\mathbb{C})$}
@@ -1055,7 +1070,7 @@
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{B}
   {Second score, active block, powered centre, or ball}{Matrix or Euclidean ball}
-  {Active $2\times 2$ block $B$ (Corollary~\ref{cor:holonomy-tomography}), powered centre $B=b^q$ (Theorem~\ref{thm:power-classification}), Euclidean ball $\overline{B}(u_*,\delta)$ (Theorem~\ref{thm:power-coverage}), or second orthonormal score $B\in P$ (Proposition~\ref{prop:two-exponents}).}
+  {Active $2\times 2$ block $B$ (Corollary~\ref{cor:holonomy-tomography}), second traceless Hermitian score $B\in\mathrm{Herm}_0(n)$ (Theorem~\ref{thm:two-observable-controllability}) or $B\in P$ (Proposition~\ref{prop:two-exponents}), powered centre $B=b^q$ (Theorem~\ref{thm:power-classification}), or Euclidean ball $\overline{B}(u_*,\delta)$ (Theorem~\ref{thm:power-coverage}).}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{V}
   {Fixed tangent plane}{Two-dimensional subspace of $T_\rho\mathcal{S}_3$}
@@ -1074,8 +1089,8 @@
   {Second diagonal eigenvalue, or radial image $y=H(r)\hat{n}$ on $\mathcal{S}_2$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{z}
-  {Third diagonal eigenvalue}{Positive real number}
-  {Spectator eigenvalue of $\rho=\operatorname{diag}(x,y,z)$.}
+  {Third eigenvalue or real argument}{Real number}
+  {Spectator eigenvalue of $\rho=\operatorname{diag}(x,y,z)$ (Proposition~\ref{prop:bkm-noncommuting}), or real argument $z\in\mathbb{R}$ of $\psi(z)=\frac{z}{2}\coth\frac{z}{2}$ (Proposition~\ref{prop:control-cost-transition}).}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{t}
   {Log-ratio, orbit parameter, or function argument}{Real number}
@@ -1090,8 +1105,8 @@
   {Score-space dimension $d=\dim P$ (Theorems~\ref{thm:power-classification}--\ref{thm:power-coverage}), norm $\|D\|^2$ (Proposition~\ref{prop:two-exponents}), transverse offset $y_\perp=d$ (Proposition~\ref{prop:qubit-boundary}), or exterior differential $d$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{L}
-  {Integral leaf, matrix logarithm, or ray field}{Submanifold, Hermitian matrix, or vector field}
-  {Maximal integral leaf $L$ (Theorem~\ref{thm:power-coverage}), matrix $\log\rho$ (Proposition~\ref{prop:two-exponents}), or with subscript $A$, the ray vector field $L_A([S])=\frac{q}{2}\{A,S\}$.}
+  {Integral leaf, log state, or ray field}{Submanifold, Hermitian matrix, or vector field}
+  {Traceless log state $L=\log\rho-\frac{\operatorname{Tr}\log\rho}{n}I$ (Proposition~\ref{prop:control-cost-transition}), maximal integral leaf $L$ (Theorem~\ref{thm:power-coverage}), raw matrix logarithm $\log\rho$ (Proposition~\ref{prop:two-exponents}), or with subscript $A$, the ray vector field $L_A([S])=\frac{q}{2}\{A,S\}$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{H_q}
   {Hyperbolic commutator filter}{Hermitian matrix}
@@ -1134,8 +1149,12 @@
   {Coefficient vector of the qubit score $\frac{1}{2}a\cdot\sigma$.}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{s}
-  {Integration variable}{Positive real number}
-  {Dummy integration variable in $H(r)$, the Kubo--Ando representation, and the divergence test.}
+  {Cumulative cost, integration variable, or log eigenvalue}{Real number or function}
+  {Cumulative control cost $s(t)=\int_0^t\|A(u)\|_F\,du$ (Proposition~\ref{prop:control-cost-transition}), log eigenvalue $s_i=\log\lambda_i$ (Proposition~\ref{prop:two-exponents}), or integration variable in $H(r)$, the Kubo--Ando representation ($s\in[0,1]$), and the divergence test.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{u}
+  {Expectation map or integration time}{Vector in $\mathbb{R}^d$ or nonnegative real}
+  {Expectation coordinate map $u(\rho)=(\operatorname{Tr}(\rho A_i))_{i=1}^d$ (Theorems~\ref{thm:power-classification}--\ref{thm:power-coverage}), or dummy time variable $u\in[0,t]$ in $s(t)=\int_0^t\|A(u)\|_F\,du$ (Proposition~\ref{prop:control-cost-transition}).}
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{\mathcal{M}_3}
   {Real block qutrit slice}{Three-dimensional manifold}
@@ -1248,6 +1267,74 @@
 \ReaderSymbol{sec:noncommuting}{r_0}
   {Initial log gap}{Nonnegative real number}
   {Active-block log eigenvalue gap of the shared initial state $\rho_0$ in Corollary~\ref{cor:kubo-ando-boundary}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{v}
+  {Score coordinate vector}{Vector in $\mathbb{R}^d$}
+  {Coordinate vector $v\in\mathbb{R}^d$ parametrizing $A(v)=\sum_{i=1}^d v_i A_i\in P$ in Theorem~\ref{thm:power-coverage}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{M}
+  {Congruence orbit or positive matrix}{Submanifold or positive definite matrix}
+  {Group orbit $M=G\cdot[S]$ (Theorem~\ref{thm:power-classification}), or positive matrix $M=e^{-qH/2}b^q e^{-qH/2}$ (Theorem~\ref{thm:power-coverage}).}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\lambda}
+  {Maximum score eigenvalue}{Real number}
+  {Largest eigenvalue $\lambda=\lambda_{\max}(A)$ of $A\in P$ in Theorem~\ref{thm:power-coverage}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{w}
+  {Top eigenvector of score}{Unit vector in $\mathbb{C}^n$}
+  {Unit eigenvector of $A$ with eigenvalue $\lambda=\lambda_{\max}(A)$ in Theorem~\ref{thm:power-coverage}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{R}
+  {Radius bound}{Positive real number}
+  {Score-ball radius in Theorem~\ref{thm:power-coverage}, or Frobenius log-norm bound $\|L(t)\|_F\le R$ in Proposition~\ref{prop:control-cost-transition}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\tau}
+  {Control horizon}{Positive real number}
+  {Final time $\tau>0$ of the controlled power-metric trajectory in Proposition~\ref{prop:control-cost-transition}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\ell}
+  {Integrated control cost}{Nonnegative real number}
+  {Total $L^1$ Frobenius control cost $\ell=\int_0^\tau \|A(t)\|_F\,dt$ in Proposition~\ref{prop:control-cost-transition}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{\psi}
+  {Hyperbolic log multiplier}{Even real-analytic function}
+  {Function $\psi(z)=\frac{z}{2}\coth\frac{z}{2}$ governing $\dot{L}=\psi(q\operatorname{ad}_L)A(t)$ in Proposition~\ref{prop:control-cost-transition}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{H_{A,B}}
+  {Two-generator control subgroup}{Connected subgroup of $SL(n,\mathbb{C})$}
+  {Subgroup $\langle\exp(\mathbb{R}A),\exp(\mathbb{R}B)\rangle\subseteq SL(n,\mathbb{C})$ in Theorem~\ref{thm:two-observable-controllability}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{X_{jk}}
+  {Real symmetric off-diagonal unit}{Traceless Hermitian matrix}
+  {Symmetric matrix unit $E_{jk}+E_{kj}$ ($j\neq k$) isolated in Theorem~\ref{thm:two-observable-controllability}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{Y_{12}}
+  {Imaginary off-diagonal unit}{Traceless Hermitian matrix}
+  {Hermitian generator $\mathrm{i}(E_{12}-E_{21})$ isolated in Theorem~\ref{thm:two-observable-controllability}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{Y_{jk}}
+  {Imaginary off-diagonal generator}{Traceless Hermitian matrix}
+  {Hermitian generator $\mathrm{i}(E_{jk}-E_{kj})$ ($j\neq k$) in Theorem~\ref{thm:two-observable-controllability}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{S_{jk}}
+  {Real skew-symmetric unit}{Skew-Hermitian matrix}
+  {Skew-Hermitian generator $E_{jk}-E_{kj}$ ($j\neq k$) in Theorem~\ref{thm:two-observable-controllability}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{E_{12}}
+  {Upper off-diagonal unit}{Matrix unit}
+  {Matrix unit with $1$ in entry $(1,2)$ used in Proposition~\ref{prop:bkm-noncommuting} and Theorem~\ref{thm:two-observable-controllability}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{E_{21}}
+  {Lower off-diagonal unit}{Matrix unit}
+  {Matrix unit with $1$ in entry $(2,1)$ used in Proposition~\ref{prop:bkm-noncommuting} and Theorem~\ref{thm:two-observable-controllability}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{H_{\tilde{f}}}
+  {Dominant radial coordinate}{Function $[0,\infty)\to[0,\infty)$}
+  {Radial coordinate $H(r)$ for the dominant operator monotone function $\tilde{f}\ge f$ in Corollary~\ref{cor:kubo-ando-boundary}.}
+  {}{sec:noncommuting}
+\ReaderSymbol{sec:noncommuting}{k_{\tilde{f}}}
+  {Dominant angular kernel}{Function $(0,\infty)\to(0,\infty)$}
+  {Angular kernel $k(r)=\tilde{f}(e^{-r})/(1-e^{-r})$ for the dominant function $\tilde{f}\ge f$ in Corollary~\ref{cor:kubo-ando-boundary}.}
   {}{sec:noncommuting}
 
 % sec:conclusion
