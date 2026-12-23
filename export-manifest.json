@@ -1,5 +1,5 @@
 {
-  "content_sha256": "00b147248353468b496f95546fbb80b1554af40eea7f286aeacb6a2706cfef5c",
+  "content_sha256": "33d2760be112acf31cb53218f85cd01adc767ec48d79114ba929d741a32be4ae",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "0d0f7f9289a116fce5968eb6eb81fc20fe892e2bce51ceec330555cd01a39cd8",
+      "sha256": "f753a53eed8ac3a560aba908fec324e90a069f69ae8c02bf9ffe805b68d169d8",
       "source_blob": null
     },
     {
@@ -137,13 +137,13 @@
       "source_blob": "426e843ec594bea0b83e37a0e34392464dafa30d"
     },
     {
-      "bytes": 68931,
+      "bytes": 85824,
       "mode": "100644",
       "path": "notation/symbols.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "32cf932a0f7983472a2e7b5d622875b0bf8dfbab9efe5d3a86288c2bad30f1f0",
-      "source_blob": "35a90a9ce2c54d9e39c626b6bd7125b1013ea54a"
+      "sha256": "8b31b45ff926bba171a2371e4719c6a15ff698fdb9cd7b686847363b3539ea80",
+      "source_blob": "69796b68471f4c9a7f4ee6cbf1147859663a6aa1"
     },
     {
       "bytes": 6257,
@@ -164,13 +164,13 @@
       "source_blob": "c796ff84e2b0987f81e6293b1f1af315dfecd30e"
     },
     {
-      "bytes": 530612,
+      "bytes": 590129,
       "mode": "100644",
       "path": "reader-review.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "b0df8ab934b4aeeb6d2ee29bc4c6a1eb8c640a0fd8f25b8c6309c6ba676ffb16",
-      "source_blob": "a9dbf9312fe65e4d08184bbc570151db9f5945e1"
+      "sha256": "0cb70b6815dc5b404b013863e1e2da262976e6d86c75b4fbfae5c995fbd57953",
+      "source_blob": "01653252f140f1f7b34ad211448b928f24cdf3af"
     },
     {
       "bytes": 6152,
@@ -182,13 +182,13 @@
       "source_blob": "590b11ba7b54d6fdae56045c8498a95dffbde250"
     },
     {
-      "bytes": 624,
+      "bytes": 812,
       "mode": "100644",
       "path": "release-history.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "1f12661869031febc5cb752289d958f160aa0ba47640a69b9ce767127a5da53b",
-      "source_blob": "6c187c9719fa75abd1f16d2ce179d4f5abb0bbdb"
+      "sha256": "8393d8573787a1a5821341d89140f29a010c309ce40925462d2e5a53809395ac",
+      "source_blob": "7a13ceb9cb093085f4b8a83743ecfc5a86df0d7d"
     },
     {
       "bytes": 3033,
