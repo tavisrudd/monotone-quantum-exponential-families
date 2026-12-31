@@ -4369,7 +4369,7 @@
    "date": "2026-12-30",
    "event": "written",
    "note": "",
-   "report": "notes/C2107/index.org",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
    "run": "04984ebd-be70-4ae7-af20-3b21eee23d3b",
    "text": "8dc6f87dc927fe03e3b8a709514385abe373b169fd29fc3a257a3e06acdb730c",
    "words": "d81773476e3f124bfc9af89f3fd9cbd8a2a320b7645b728e9be8b9edf5fee4b7"
@@ -5665,7 +5665,7 @@
    "date": "2026-12-30",
    "event": "written",
    "note": "",
-   "report": "notes/C2107/index.org",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
    "run": "04984ebd-be70-4ae7-af20-3b21eee23d3b",
    "text": "cb3ff6fb2aae066f409793b503f54ab723fe3728db1331ca3044f1b6b9b4ae84",
    "words": "a2cd7d525f9176e10af561ea7ed24b54140f87cf45f845e9b08750f7e7265512"
@@ -6967,7 +6967,7 @@
    "date": "2026-12-30",
    "event": "written",
    "note": "",
-   "report": "notes/C2107/index.org",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
    "run": "04984ebd-be70-4ae7-af20-3b21eee23d3b",
    "text": "a2d279796c4c26b268a6d0f9830de8c59d87c8f52ff63fc468617ffd83c489ea",
    "words": "2fd92aa44148816f167e766f6d9c22149d45171d076c00733af4c6759ba72fdf"
@@ -18807,7 +18807,7 @@
    "date": "2026-12-30",
    "event": "written",
    "note": "",
-   "report": "notes/C2107/index.org",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
    "run": "04984ebd-be70-4ae7-af20-3b21eee23d3b",
    "text": "554a69a9bd5aa7e6f5df9a83b8daefabd45780a7f49dd78d674ad82eae73b8a2",
    "words": "11a396084c6185e792666825b8c731baebb33e4a17618aae7647a4dc60b72351"
@@ -32313,7 +32313,7 @@
    "date": "2026-12-30",
    "event": "written",
    "note": "",
-   "report": "notes/C2107/index.org",
+   "report": "monotone-quantum-exponential-families/notation/symbols.tex",
    "run": "04984ebd-be70-4ae7-af20-3b21eee23d3b",
    "text": "0718412036ab4bc69f07d7f9c636ca90282fa84b11781226af4ee35f008a6cc4",
    "words": "92e45dc47451fca7f671cd69ed3aee68d8efa2e1a4831ea86b979cc83d959fbf"
