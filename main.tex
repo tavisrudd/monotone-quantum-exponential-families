@@ -46,7 +46,7 @@ $\{e^A/\operatorname{Tr}\,e^A:A\in P\}$ for all Petz metrics at once. For the
 harmonic mean, where $f(0^+)=0$, other score spaces generate families too. Outside the power family, the space of all
 diagonal scores integrates exactly at the states whose coherence graph has
 components of at most two vertices. We prove this for every such metric in
-dimension three. In every dimension we prove it when $\int_0^1 f(t)\,dt/t$ diverges, and for
+dimensions three and four. In every dimension we prove it when $\int_0^1 f(t)\,dt/t$ diverges, and for
 the harmonic and geometric means and all their mixtures, through a monotonicity condition on $f$. For every
 metric and score space, a local family extends to a unique maximal one with
 global expectation coordinates. The common mechanism is an explicit formula: in logarithmic
@@ -232,12 +232,14 @@ The remaining difficulty is a leaf that avoids such states. Theorem~\ref{thm:glo
 moves it to its determinant center $c(\rho)$, where a third-order computation gives a
 contradiction (Figure~\ref{fig:coherence-graphs}).
 
-In dimension $n\ge4$ the same dichotomy holds for a large class of metrics. If
-$\int_0^1f(t)\,dt/t=\infty$, in particular if $f(0^+)>0$, then outside the power family
+For every metric outside the power family and every $n$, $F_P$ does not integrate at a state whose coherence graph has a component with three or four vertices. So in dimension four it integrates at $\rho$ exactly when every component of
+$\Gamma(\rho)$ has at most two vertices (Theorem~\ref{thm:four-levels}). In every dimension it holds for a large class of metrics. If
+$\int_0^1f(t)\,dt/t=\infty$, in particular if $f(0^+)>0$ as for the Wigner--Yanase--Dyson metrics, then outside the power family
 $F_P$ integrates at $\rho$ exactly when every component of $\Gamma(\rho)$ has at most two
 vertices (Theorem~\ref{thm:matching-converse}). The harmonic and geometric means have convergent
 integrals. For them, and for all their mixtures, the same holds because a function $\Upsilon(x,y)$ of three levels,
-built from $b$, is strictly monotone in one gap (Theorem~\ref{thm:monotone-triple}). The proof works at the center $c(\rho)$ of the leaf, where all brackets vanish (Proposition~\ref{prop:center-bracket}). For every metric, states whose
+built from $b$, is strictly monotone in one gap (Theorem~\ref{thm:monotone-triple}). The proof works at the center $c(\rho)$ of the leaf, where all brackets vanish (Proposition~\ref{prop:center-bracket}).
+In dimension four this center can also be moved along the leaf, and the few symmetric states that survive are excluded by following one symmetric score. For every metric, states whose
 components have at most two vertices carry global
 leaves with explicit convex expectation regions (Theorem~\ref{thm:matching-leaves}). The
 nonexistence can be hard to see locally: at one fixed state, the first iterated bracket that
@@ -973,7 +975,7 @@ component), giving $\rho_{aa}=1/n$ for all $a$.
 \end{proof}
 \proves{thm:matching-leaves}\uses{thm:all-state-qutrit,thm:global-det-retraction,prop:qubit-boundary,prop:block-reduction}
 
-We now probe connected components of size $n\ge 4$. Two general structural
+We now turn to states with connected coherence graph in dimension $n\ge4$. Two general structural
 results hold in arbitrary dimension.
 
 \begin{lemma}[Open-dense simple spectrum]\label{lem:simple-spectrum}
@@ -1468,7 +1470,7 @@ By~\eqref{eq:phase-rule}, and by the same rule for the reversed order of levels,
 If $n\ge5$, then $\eta_1^2=\eta_3^2=\eta_1\eta_2$, so $\eta_1=\eta_2$ for all $a,c$, and again $u_1$ is a multiple of $u_2$. Let $n=4$. Then
 $\eta_2=\pm\eta_1$, and for some pair $a,c$ the sign is negative, since $u_1$ is not a multiple of $u_2$. For this pair $\eta_3^2=\eta_4^2=-\eta_1^2$ and $\eta_3+\eta_4=0$, so
 $\eta_3=\pm\mathrm{i}\eta_1$ and $\eta_4=-\eta_3$. Lemma~\ref{lem:edge-rule} for the pair $(1,3)$ says that the square of
-$c^{(13)}_2\eta_2+c^{(13)}_4\eta_4=-\eta_1\bigl(c^{(13)}_2\pm\mathrm{i}\,c^{(13)}_4\bigr)$ is a nonnegative multiple of $\eta_1\eta_3=\pm\mathrm{i}\eta_1^2$. This forces
+$c^{(13)}_2\eta_2+c^{(13)}_4\eta_4=-\eta_1\bigl(c^{(13)}_2\pm\mathrm{i}\,c^{(13)}_4\bigr)$, which is not zero because $c^{(13)}_4\ne0$, is a nonnegative multiple of $\eta_1\eta_3=\pm\mathrm{i}\eta_1^2$. This forces
 $c^{(13)}_2=c^{(13)}_4$. In the same way the pair $(1,4)$ gives $c^{(14)}_2=c^{(14)}_3$. By~\eqref{eq:weight-triple}, which holds for every third level,
 $\Upsilon[z_1,z_2,z_3]=\Upsilon[z_1,z_3,z_4]=\Upsilon[z_1,z_2,z_4]$. Therefore
 \[
@@ -1498,7 +1500,7 @@ The equivalence of Theorem~\ref{thm:monotone-triple} holds for the following met
  \qquad\text{that is}\qquad
  b(r)=\frac{\sinh(\theta r)}{\theta}.
 \end{equation}
-It is the harmonic mean for $\theta=1$ and the geometric mean $\sqrt t$ for $\theta=\frac12$, and it
+It is the harmonic mean for $\theta=1$, which gives the largest monotone metric, and the geometric mean $\sqrt t$ for $\theta=\frac12$, and it
 tends to $f_0$ as $\theta\to0$.
 \item For $0<w<1$, the mixture $f(t)=w\,\dfrac{2t}{1+t}+(1-w)\sqrt t$ of the harmonic and geometric means.
 \end{enumerate}
@@ -1547,8 +1549,383 @@ For fixed $x$, $c_2$ and $c_3$ increase strictly with $y\ge0$. So $\Upsilon_\tim
 \proves{thm:sinh-family}\uses{thm:monotone-triple,lem:addition-law,eq:triple-function,eq:k-h-def}\ReaderCites{NW15}
 
 The hypothesis of Theorem~\ref{thm:monotone-triple} is not automatic. Let $f(t)=\frac12(t^\theta+t^{1-\theta})$ with
-$0<\theta<\frac12-\sqrt{3/44}$. Then $-h$ has a local minimum at $0$, so by Lemma~\ref{lem:triple-direction} a strictly monotone $\Upsilon(x,\cdot)$ would have to increase. But
-$\Upsilon(x,y)$ tends to $0$ for $y\to\infty$ and is positive for large $y$.
+$0<\theta<\frac12-\sqrt{3/44}$. Here $b(r)=2\sinh(\frac r2)/\cosh((\frac12-\theta)r)$, and the coefficient of $r^2$ in $-h(r)$ is
+$\frac{11}{24}\theta(1-\theta)\bigl((\frac12-\theta)^2-\frac3{44}\bigr)>0$. So $-h$ has a local minimum at $0$, and by Lemma~\ref{lem:triple-direction} a strictly monotone $\Upsilon(x,\cdot)$ would have to increase. But
+$\Upsilon(x,y)$ tends to $0$ for $y\to\infty$ and is positive for large $y$, with leading term $\frac12k(x)(1-e^{-\theta x})e^{-\theta y}$.
+
+\subsection{Three and four vertices for every metric}\label{sec:four-levels}
+For components with at most four vertices no condition on the metric is needed.
+
+\begin{theorem}[No components with three or four vertices]\label{thm:four-levels}
+\uses{thm:matching-leaves,eq:power-family}
+Let $f$ be outside the power family. If $F_P$ admits a local integral manifold through $\rho\in\mathcal{S}_n$, then no connected
+component of $\Gamma(\rho)$ has three or four vertices. In particular, for $n\le4$ there is a local integral manifold through $\rho$ if and only if
+every component has at most two vertices.
+\end{theorem}
+
+As before, a leaf is tested at its center. Without monotonicity some centers satisfy all conditions of
+Proposition~\ref{prop:center-bracket}, so two further steps are needed. First, the center can be moved.
+It is one critical point among those of a family of spectral functions, and brackets vanish at all of them (Lemma~\ref{lem:moving-center}). Along a curve of such points the
+gaps change, and constancy of $h$ on an interval is impossible outside the power family. This leaves a few explicit eigenframes. They are symmetric under a permutation of the
+rows, and the second step follows the flow of the one score with the same symmetry (Lemmas~\ref{lem:confined} to~\ref{lem:symmetric-centers}).
+Table~\ref{tab:four-cases} lists the cases.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\hline
+Eigenvalues at the center & Eigenframe & Excluded by\\
+\hline
+two & split, or two confined levels & Lemma~\ref{lem:symmetric-centers}(1)\\
+three or four, all moduli uniform & split with $c_1=c_2=0$ & Lemma~\ref{lem:symmetric-centers}(2)\\
+four, two confined levels & \eqref{eq:split-frame} with $\alpha_2=0$, or cyclic & Lemma~\ref{lem:confined}\\
+four, at most one confined level & split with $c_1c_2\ne0$ after moving & Lemmas~\ref{lem:split-brackets}(2), \ref{lem:no-constant-triple}\\
+three, moduli not uniform & as in Lemma~\ref{lem:confined}, after moving & Lemmas~\ref{lem:confined}, \ref{lem:no-constant-triple}\\
+\hline
+\end{tabular}
+\caption{Spectral centers of a leaf in $\mathcal{S}_4$ with connected coherence graph. A level is confined if its eigenvector is supported on a set of rows on which every eigenvector has constant modulus.}
+\label{tab:four-cases}
+\end{table}
+
+Throughout this subsection, and in all its lemmas, $n=4$, $f$ is outside the power family, $P$ is the space of real diagonal scores, and $N$ denotes an integral manifold of $F_P$. At a state
+with eigenframe $U$ of $L$ write $A_{ij}$ for the entries of $U^*AU$, $k_{ij}=k(s_i-s_j)$,
+$h_{ij}=h(s_i-s_j)$ and $\Upsilon_{ijl}=\Upsilon[s_i,s_j,s_l]$. For $A,B\in P$ and $s_p\ne s_q$, \eqref{eq:commuting-bracket} and~\eqref{eq:weight-triple} give
+\begin{equation}\label{eq:four-bracket}
+ \beta_{pq}=-\frac1{k_{pq}}\sum_{l\ne p,q}(h_{pq}+\Upsilon_{pql})(A_{pl}B_{lq}-B_{pl}A_{lq}).
+\end{equation}
+The unweighted minors over all $l$ sum to zero. So if $\Upsilon_{pql}=-a$ for all $l\ne p,q$, then
+\begin{equation}\label{eq:four-bracket-equal}
+ \beta_{pq}=\frac{h_{pq}-a}{k_{pq}}\bigl((A_{pp}-A_{qq})B_{pq}-(B_{pp}-B_{qq})A_{pq}\bigr).
+\end{equation}
+On $N$ the matrix $\beta(A,B;L)$ belongs to $P$ and has zero diagonal in every eigenframe. By~\eqref{eq:frame-velocity} the derivative of $A_{ii}$ along $V_B$, at simple spectrum, is
+\begin{equation}\label{eq:Q-form}
+ Q_i(A,B)=2\sum_{j\ne i}k_{ij}\operatorname{Re}(A_{ij}\overline{B_{ij}}).
+\end{equation}
+
+\begin{lemma}[No constant triple]\label{lem:no-constant-triple}
+\uses{eq:triple-function,eq:k-h-def,eq:power-family}
+Let $L(t)$ be an analytic curve with analytic levels, three of which, $s_1,s_2,s_3$, are distinct for all $t$ in an interval. Suppose that for each $t$ and each pair $i<j$ in
+$\{1,2,3\}$ either $h_{ij}=-\Upsilon_{123}$ or $(s_i-s_j)'=0$. Then all three gaps are constant on the interval.
+\end{lemma}
+
+\begin{proof}
+\uses{eq:triple-function,eq:k-h-def,lem:addition-law}
+Let $a=-\Upsilon_{123}(t_0)$. Since $k'=h-k^2$, the derivative of $k_{12}k_{23}+k_{23}k_{31}+k_{31}k_{12}$ is
+\[
+ \sum(k_{jl}+k_{li})(h_{ij}-k_{ij}^2)(s_i-s_j)',
+\]
+where $(i,j,l)$ runs over the cyclic permutations of $(1,2,3)$. At $t_0$ we have $(k_{jl}+k_{li})k_{ij}=-a-k_{jl}k_{li}$, so $(k_{jl}+k_{li})(a-k_{ij}^2)=a(k_{ij}+k_{jl}+k_{li})+k_{ij}k_{jl}k_{li}$ is the same for the
+three pairs. As the gaps $s_i-s_j$ of the cyclic pairs sum to zero, the derivative at $t_0$ is $\sum(k_{jl}+k_{li})(h_{ij}-a)(s_i-s_j)'=0$. So $\Upsilon_{123}$ is
+constant. If some gap is not constant, then $h$ is constant on an interval of its values, and $h$ is analytic, so $f$ is in the power family by Lemma~\ref{lem:addition-law}.
+\end{proof}
+
+\paragraph{Symmetric frames.}
+Put $e_+=(1,1)/\sqrt2$, $e_-=(1,-1)/\sqrt2$, $D=\operatorname{diag}(1,1,-1,-1)$, $B_1=\operatorname{diag}(1,-1,0,0)$ and $B_2=\operatorname{diag}(0,0,1,-1)$, so
+$P=\mathbb{R}D\oplus K$ with $K=\operatorname{span}(B_1,B_2)$. Call a frame \emph{split} if, up to a permutation of the rows and phases of rows and columns, it is
+\begin{equation}\label{eq:split-frame}
+\begin{aligned}
+ u_1&=(\cos\alpha_1\,e_+,\ \sin\alpha_1\,e_+), & u_2&=(-\sin\alpha_1\,e_+,\ \cos\alpha_1\,e_+),\\
+ u_3&=(\cos\alpha_2\,e_-,\ \zeta\sin\alpha_2\,e_-), & u_4&=(-\sin\alpha_2\,e_-,\ \zeta\cos\alpha_2\,e_-),
+\end{aligned}
+\end{equation}
+with $|\zeta|=1$. Put $c_\nu=\cos2\alpha_\nu$. The score $D$ preserves $\operatorname{span}(u_1,u_2)$ and $\operatorname{span}(u_3,u_4)$, and scores in $K$ exchange them. In the frame~\eqref{eq:split-frame}
+\begin{equation}\label{eq:split-D}
+ D_{11}=-D_{22}=c_1,\quad D_{33}=-D_{44}=c_2,\quad D_{12}=-\sin2\alpha_1,\quad D_{34}=-\sin2\alpha_2 .
+\end{equation}
+So the flow of $D$ through a state with split frame consists of states with split frame and the same $\zeta$, and along it
+\begin{equation}\label{eq:split-flow}
+ (s_1-s_2)'=2c_1,\quad (s_3-s_4)'=2c_2,\quad c_1'=2k_{12}(1-c_1^2),\quad c_2'=2k_{34}(1-c_2^2),
+\end{equation}
+while $s_1+s_2-s_3-s_4$ is constant. We call this curve the \emph{$D$-curve}.
+These statements remain true at states where eigenvalues of different planes coincide, provided that $s_1\ne s_2$ and that $s_3\ne s_4$ or $\sin2\alpha_2=0$. In the latter case $u_3$ and $u_4$ are fixed. The decomposition of $\mathbb{C}^4$ into the two planes is preserved by $L$ and $D$, hence by $g(\operatorname{ad}_L)D$, and on each plane $D$ acts as a qubit score with the flow~\eqref{eq:split-flow}. If eigenvalues of
+different planes coincide at a point, we number the levels by the planes. They are then analytic in the parameter, and $s_i'=D_{ii}$ still holds.
+
+\begin{lemma}[Brackets with $D$]\label{lem:split-brackets}
+\uses{eq:four-bracket,eq:split-frame}
+Let $L\in N$ have a split frame, simple spectrum and $c_1\ne0$.
+\begin{enumerate}
+\item If $E\in P$ and $E_{11}=E_{22}=0$, then $E\in K$. In particular $\beta(D,B)\in K$ for $B\in K$.
+\item Suppose that $c_2\ne0$, $\sin2\alpha_1\ne0$, $\Upsilon_{123}=\Upsilon_{124}=-a$, and $\beta(D,B)=0$ at $L$ for all $B\in K$. Then $h_{12}=a$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{eq:four-bracket,eq:four-bracket-equal,eq:Q-form,eq:frame-velocity,lem:k-decreasing,eq:split-D}
+Let $E=\operatorname{diag}(x_1,\ldots,x_4)$ with trace zero. Then $E_{11}=-E_{22}=\frac12c_1(x_1+x_2)$, which proves (1). For (2), let $B\in K$ and let $E$ be the derivative of
+$\beta(D,B;L)$ along $V_B$. As $\beta(D,B)$ vanishes at $L$, the motion of the frame does not contribute to $E$. So $E$ belongs to $P$ and has zero diagonal in the frame at $L$, hence $E\in K$ and $E_{12}=0$. On the other hand, in~\eqref{eq:four-bracket}
+for $p,q=1,2$ all minors vanish at $L$, since $D_{1l}=D_{l2}=0$ for $l=3,4$. So the weights need not be differentiated, and by~\eqref{eq:four-bracket-equal}
+\[
+ 0=E_{12}=\frac{h_{12}-a}{k_{12}}\Bigl(2c_1(B_{12})'-D_{12}\,(Q_1-Q_2)(B,B)\Bigr),\qquad (B_{12})'=\sum_{l=3,4}(k_{1l}+k_{2l})B_{1l}B_{l2}.
+\]
+Let $p_l$ be the weight of $u_l$ on the first two rows, so $p_3=\cos^2\alpha_2$ and $p_4=1-p_3$. For $B=B_1$ we have $B_{1l}B_{l2}=-\frac12\sin(2\alpha_1)p_l$, $|B_{1l}|^2=\cos^2(\alpha_1)p_l$ and
+$|B_{2l}|^2=\sin^2(\alpha_1)p_l$, and the bracket is $\sin(2\alpha_1)\sum_l(k_{1l}-k_{2l})p_l$. For $B=B_2$ it is the same with $p_3$ and $p_4$ exchanged. If $h_{12}\ne a$, both sums vanish. As $p_3^2-p_4^2=c_2\ne0$, this
+gives $k_{13}=k_{23}$, against Lemma~\ref{lem:k-decreasing}.
+\end{proof}
+
+\begin{lemma}[Confined levels]\label{lem:confined}
+\uses{eq:split-frame,eq:four-bracket}
+No integral manifold $N$ contains a state $L$ with an eigenframe of one of the following two forms, up to permutations of the rows and phases, with $\sin2\alpha_1\ne0$.
+\begin{enumerate}
+\item The frame~\eqref{eq:split-frame} with $\alpha_2=0$, so $u_3=(e_-,0)$ and $u_4=(0,\zeta e_-)$, where $s_1\ne s_2$ and the states on the $D$-curve near $L$, other than $L$, have simple spectrum.
+\item $u_1=(\cos\alpha_1,\ \sin\alpha_1\,g_0)$, $u_2=(-\sin\alpha_1,\ \cos\alpha_1\,g_0)$, $u_3=(0,g_1)$, $u_4=(0,g_2)$ with
+      $g_j=(1,\epsilon^j,\epsilon^{2j})/\sqrt3$, $\epsilon=e^{2\pi\mathrm{i}/3}$, where $s_1,s_2,s_3$ are distinct and $s_4\notin\{s_1,s_2\}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:split-brackets,lem:no-constant-triple,eq:Q-form,eq:frame-velocity,lem:k-decreasing,eq:four-bracket,eq:split-flow,lem:two-gap-bracket}
+Suppose that there is such an $N$. In case (2), and only in this proof, $D$ denotes $\operatorname{diag}(3,-1,-1,-1)$ and $K\subset P$ the space of trace-zero diagonal matrices on the last three rows. In both cases the flow of $D$ fixes $u_3$ and $u_4$, which are
+eigenvectors of $D$, and keeps the form of the frame, with $D_{12}\ne0$ and $D_{11}-D_{22}$ a nonzero multiple of $c_1$. By~\eqref{eq:split-flow}, which in case (2) holds for $c_1$ up to positive factors, $c_1$ is not constant. We work at points of the curve near $L$ with $c_1\ne0$ and simple spectrum, except that in case (2) $s_3=s_4$ is allowed. If $s_3=s_4$, the entry $34$ of a bracket score has zero weights, because $\gamma(0,0)=0$, and $\Upsilon_{123}=\Upsilon_{124}$. The sums over $l=3,4$ below then
+do not depend on the basis of the double eigenspace, and a rotation of this basis along a curve drops out because $D_{1l}=D_{l2}=0$ for $l=3,4$.
+
+\emph{Step 1: $\beta(D,B)=0$ for $B\in K$.} In case (1), $B_1$ has only the entries $13,23$ and their conjugates, so by~\eqref{eq:four-bracket} the entries $14,24$ of $\beta(D,B_1)$ vanish. By Lemma~\ref{lem:split-brackets}(1)
+$\beta(D,B_1)=xB_1$ with $x\in\mathbb{R}$. The matrix $\beta(D,B_1;L)$ has zero diagonal in the moving frame. Let $E\in P$ be its derivative along $V_{B_1}$. Its value $xB_1$ need not vanish, so the motion of the frame contributes, and by~\eqref{eq:Q-form} $E_{ii}+x\,Q_i(B_1,B_1)=0$. As
+$Q_4(B_1,B_1)=0$, we get $E_{44}=0$. A trace-zero diagonal matrix $E$ satisfies $E_{33}=-E_{44}$ and $(E_{11},E_{22})=c_1(E_{33},-E_{33})$ in this frame, so all $E_{ii}$ vanish and $xk_{13}\cos^2\alpha_1=0$. Hence $x=0$. The argument for $B_2$ is the same.
+In case (2) $L$ and $D$ are invariant under the cyclic permutation of the last three rows. Extend $\beta$ complex bilinearly. The diagonal of $\beta(D,B)$ vanishes, in particular
+$\beta(D,B)_{33}=0$, so $\beta(D,B)\in K$, and by equivariance $\beta(D,B_+)=zB_+$ for $B_+=\operatorname{diag}(0,1,\epsilon,\epsilon^2)$. This matrix maps $g_0\mapsto g_1\mapsto g_2\mapsto g_0$. The $43$ entry of $B_+$ is $1$, and that of $\beta(D,B_+)$ is zero, because $D_{4l}=D_{l3}=0$ for $l=1,2$.
+So $z=0$, and conjugation gives the same for $\overline{B_+}$.
+
+\emph{Step 2.} For $i\in\{1,2\}$ and $j\in\{3,4\}$ only the third level $l\in\{1,2\}$, $l\ne i$, contributes to $\beta(D,B)_{ij}$ in~\eqref{eq:four-bracket}, with the minor $D_{il}B_{lj}$, which is not zero for a suitable $B\in K$. By Step 1
+\begin{equation}\label{eq:confined-gaps}
+ h_{13}=h_{23}=-\Upsilon_{123},\qquad h_{14}=h_{24}=-\Upsilon_{124}.
+\end{equation}
+
+\emph{Step 3: $h_{12}=-\Upsilon_{123}$.} Let $B,C\in K$ and let $E$ be the derivative of $\beta(D,B;L)$ along $V_C$. By Step 1 it is in $P$ and has zero diagonal in the frame, so it is in $K$ as before, and $E_{12}=0$ because the $12$ entry vanishes on $K$. All minors of the $12$ entry in~\eqref{eq:four-bracket}
+vanish on the curve, so
+\[
+ \sum_{l=3,4}(h_{12}+\Upsilon_{12l})\bigl((D_{1l})'B_{l2}-B_{1l}(D_{l2})'\bigr)=0 .
+\]
+By~\eqref{eq:frame-velocity} $(D_{1l})'=-(D_{11}-D_{ll})k_{1l}C_{1l}-D_{12}k_{2l}C_{2l}$, and $(D_{l2})'$ is similar. In case (1) with $B=C=B_1$ only $l=3$ occurs and the parenthesis is $-\sin(2\alpha_1)(k_{13}-k_{23})\ne0$.
+In case (2) put $b_l(B)=\langle g_0,Bg_{l-2}\rangle$ and $\tilde b_l(B)=\langle g_{l-2},Bg_0\rangle$. The sum becomes
+\[
+ 2\sin(2\alpha_1)\sum_{l=3,4}(h_{12}+\Upsilon_{12l})(k_{2l}-k_{1l})\bigl(\cos^2(\alpha_1)\,b_l(C)\tilde b_l(B)+\sin^2(\alpha_1)\,b_l(B)\tilde b_l(C)\bigr)=0 .
+\]
+If $s_3=s_4$, take $B=C$ real and nonzero. Then the last factor is $|b_l(B)|^2$, these are not both zero, and the claim follows. If $s_3\ne s_4$, take $(B,C)=(B_+,\overline{B_+})$ and then $(\overline{B_+},B_+)$. With $z_l=(h_{12}+\Upsilon_{12l})(k_{2l}-k_{1l})$ this gives
+$\cos^2(\alpha_1)z_3+\sin^2(\alpha_1)z_4=0=\sin^2(\alpha_1)z_3+\cos^2(\alpha_1)z_4$. As $c_1\ne0$, $z_3=0$.
+
+\emph{Conclusion.} On an interval of the curve $h_{12}=h_{13}=h_{23}=-\Upsilon_{123}$. By Lemma~\ref{lem:no-constant-triple} $s_1-s_2$ is constant there, but $(s_1-s_2)'=D_{11}-D_{22}\ne0$.
+\end{proof}
+\proves{lem:confined}
+
+\begin{lemma}[Brackets on a $D$-curve]\label{lem:d-curve}
+\uses{eq:split-frame,eq:four-bracket}
+Let $N$ contain a segment of a $D$-curve of states with split frame, simple spectrum and $c_1c_2\sin2\alpha_1\sin2\alpha_2\ne0$. Then at each point of a dense open subset of the segment $\beta(D,B)\ne0$ for some $B\in K$. Moreover, on the
+whole segment $\Upsilon_{123}=\Upsilon_{124}=:-a_1$ and $\Upsilon_{341}=\Upsilon_{342}=:-a_2$, and with $p_i$ the weight of $u_i$ on the first two rows,
+for $i\in\{1,2\}$ and $j\in\{3,4\}$
+\begin{equation}\label{eq:line-brackets}
+\begin{aligned}
+ \beta(D,B_1)_{ij}&=-\tfrac2{k_{ij}}\bigl((h_{ij}-a_1)(1-p_i)-(h_{ij}-a_2)(1-p_j)\bigr)(B_1)_{ij},\\
+ \beta(D,B_2)_{ij}&=\tfrac2{k_{ij}}\bigl((h_{ij}-a_1)\,p_i-(h_{ij}-a_2)\,p_j\bigr)(B_2)_{ij}.
+\end{aligned}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:split-brackets,lem:no-constant-triple,eq:four-bracket,eq:split-D,eq:split-flow,eq:frame-velocity}
+The matrix $\beta(B_1,B_2)$ is in $P$, and by~\eqref{eq:four-bracket} its entries between $\{1,2\}$ and $\{3,4\}$ vanish. So it commutes with the projector onto $\operatorname{span}(u_1,u_2)$, whose $12$ and $34$ matrix entries in the standard basis are not zero, and it is a multiple of $D$. As $D_{11}=c_1\ne0$ and $\beta$ has zero diagonal,
+$\beta(B_1,B_2)=0$. By~\eqref{eq:four-bracket} its $12$ entry is a nonzero multiple of
+\[
+ (\Upsilon_{123}-\Upsilon_{124})\sin(2\alpha_2)\bigl(\cos^2(\alpha_1)\,\overline\zeta+\sin^2(\alpha_1)\,\zeta\bigr),
+\]
+and the last factor is not zero, since $c_1\ne0$. The $34$ entry gives the statement for $\Upsilon_{341}$ in the same way. In $\beta(D,B)_{ij}$ the third levels are the partner $i^*$ of $i$ in $\{1,2\}$ and the partner $j^*$ of $j$ in $\{3,4\}$, and
+$D_{ii^*}(B_1)_{i^*j}=2(1-p_i)(B_1)_{ij}$, $(B_1)_{ij^*}D_{j^*j}=2(1-p_j)(B_1)_{ij}$, while for $B_2$ the factors are $-2p_i$ and $-2p_j$. This is~\eqref{eq:line-brackets}.
+
+Suppose that $\beta(D,B_1)=\beta(D,B_2)=0$ on an open subsegment. No entry of $B_1$ or $B_2$ between the planes vanishes, so adding the two conditions gives $a_1=a_2=:a$, and then $(h_{ij}-a)(p_i-p_j)=0$. By Lemma~\ref{lem:split-brackets}(2) $h_{12}=a$. If $p_i=p_j$ at some point, then $(s_i-s_j)'=D_{ii}-D_{jj}=0$ there.
+So Lemma~\ref{lem:no-constant-triple} applies to $s_1,s_2,s_3$, and $s_1-s_2$ is constant, against $(s_1-s_2)'=2c_1\ne0$. The bracket scores are analytic along the segment, so the exceptional points are isolated.
+\end{proof}
+\proves{lem:d-curve}
+
+\begin{lemma}[Symmetric centers]\label{lem:symmetric-centers}
+\uses{eq:split-frame}
+No integral manifold $N$ contains a state $L$ with connected coherence graph of one of the following kinds.
+\begin{enumerate}
+\item Two distinct eigenvalues, where the state of $L$ has constant diagonal.
+\item A split frame with $c_1=c_2=0$, where $s_1,s_2,s_3$ are distinct and $s_4\notin\{s_1,s_3\}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:d-curve,lem:confined,lem:split-brackets,eq:Q-form,eq:split-D,eq:split-flow,eq:line-brackets,lem:k-decreasing}
+\emph{Relations on the $D$-curve.} Let $t$ be the parameter of the $D$-curve through a state $L$ with split frame, at $t=0$. For this paragraph suppose that for small $t\ne0$ the spectrum is simple and $c_1c_2\sin2\alpha_1\sin2\alpha_2\ne0$, so that Lemma~\ref{lem:d-curve} applies. We check this in each case below. At all but isolated $t$ there is a fixed $B\in K$ such that the value $E=xB_1+yB_2$ of $\beta(D,B)$ at this point is not zero. It is in $K$ by
+Lemma~\ref{lem:split-brackets}(1). The function $\beta(D,B;\cdot)$ on $N$ takes values in $P$ and has zero diagonal in the moving frame. Let $C\in K$ and let $\dot E\in P$ be its derivative along $V_C$. By~\eqref{eq:Q-form} the derivative of its $i$-th diagonal entry
+in the moving frame is $\dot E_{ii}+Q_i(E,C)=0$. Scores in $K$ have zero diagonal in a split frame, so $\dot E_{ii}=\tau D_{ii}$ with one number $\tau$, and $Q_i(E,C)=-\tau D_{ii}$ for all $i$. Put $\Theta_{ij}=\operatorname{Re}(E_{ij}\overline{C_{ij}})$. By~\eqref{eq:split-D}, $Q_1+Q_2=0$ and $c_2Q_1=c_1Q_3$, that is,
+\begin{align}
+ k_{13}\Theta_{13}+k_{14}\Theta_{14}+k_{23}\Theta_{23}+k_{24}\Theta_{24}&=0,\label{eq:T-relation}\\
+ c_2(k_{13}\Theta_{13}+k_{14}\Theta_{14})+c_1(k_{13}\Theta_{13}+k_{23}\Theta_{23})&=0\label{eq:R-relation}
+\end{align}
+for all $C=\tilde xB_1+\tilde yB_2$. Put $p_1=\cos^2\alpha_1$, $p_3=\cos^2\alpha_2$ and let $\delta$ be the product of
+$\frac14(x\tilde y+\tilde xy)\operatorname{Re}\zeta$ and $\sin(2\alpha_1)\sin(2\alpha_2)$. Then
+\begin{equation}\label{eq:theta-entries}
+\begin{aligned}
+ \Theta_{13}&=x\tilde x\,p_1p_3+y\tilde y\,(1-p_1)(1-p_3)+\delta, & \Theta_{14}&=x\tilde x\,p_1(1-p_3)+y\tilde y\,(1-p_1)p_3-\delta,\\
+ \Theta_{24}&=x\tilde x\,(1-p_1)(1-p_3)+y\tilde y\,p_1p_3+\delta, & \Theta_{23}&=x\tilde x\,(1-p_1)p_3+y\tilde y\,p_1(1-p_3)-\delta.
+\end{aligned}
+\end{equation}
+
+\emph{Two eigenvalues.} The diagonal of the state is constant, so the eigenprojectors have constant diagonal, a multiple of $\frac14$. If one of them has rank one, its range is spanned by a vector which is $(1,1,1,1)/2$ up to phases. Then $L$ has the
+frame of Lemma~\ref{lem:confined}(1) with $c_1=0$ and $\sin2\alpha_1\ne0$, $s_1$ is one eigenvalue and $s_2=s_3=s_4$ the other. Along the $D$-curve $s_2'=0$, $s_3'=1$ and $s_4'=-1$ at $L$, so the spectrum becomes simple, against that lemma.
+
+So both eigenprojectors have rank two, and $L$ is a multiple of $H$ with $H=H^*$, $H^2=I$ and zero diagonal. As the coherence graph is connected, each row of $H$ has at least two nonzero entries, and we may assume that $\eta=H_{12}>0$ with $\eta<1$. Let
+$\sigma=\bigl(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\bigr)$. The first diagonal $2\times2$ block of $H$ is $\eta\sigma$. By $H^2=I$ the upper right block is $\sqrt{1-\eta^2}\,W$ with $W$ unitary, and the lower diagonal block is $-\eta W^*\sigma W$. It has zero diagonal, so after a phase of row $4$ it is $-\eta\sigma$. Then $W$ commutes with
+$\sigma$ and is diagonal in the basis $e_+,e_-$. So $H$ preserves the spaces $\mathbb{C}e_+\oplus\mathbb{C}e_+$ and $\mathbb{C}e_-\oplus\mathbb{C}e_-$, on which it is
+\[
+ \begin{pmatrix}\eta&\sqrt{1-\eta^2}\,w_1\\ \cdot&-\eta\end{pmatrix}\qquad\text{and}\qquad
+ \begin{pmatrix}-\eta&\sqrt{1-\eta^2}\,w_2\\ \cdot&\eta\end{pmatrix},\qquad |w_1|=|w_2|=1 .
+\]
+Thus $L$ has a split frame with $s_1=s_3$, $s_2=s_4$, $c_1=\eta$ and $c_2=-\eta$. Let $r=s_1-s_2\neq0$. On the $D$-curve $(s_1-s_3)'=c_1-c_2=2\eta$ at $L$, so the spectrum is simple for small $t\ne0$, and $c_1$, $c_2$, $\sin2\alpha_1$ and $\sin2\alpha_2$ are not zero because $0<\eta<1$. Moreover $s_1+s_2=s_3+s_4$ throughout. Hence $k_{24}=-k_{13}$ and $k_{23}=-k_{14}$.
+By~\eqref{eq:theta-entries} relation~\eqref{eq:T-relation} becomes
+\[
+ \tfrac12(x\tilde x-y\tilde y)\bigl(k_{13}(c_1+c_2)+k_{14}(c_1-c_2)\bigr)=0 .
+\]
+For suitable $\tilde x,\tilde y$ the first factor is not zero. By~\eqref{eq:split-flow} $c_1+c_2=4k(r)(1-\eta^2)t+O(t^2)$, and $k_{13}=(2\eta t)^{-1}(1+O(t))$. So the second factor tends to
+$2k(r)(1-\eta^2)/\eta+2\eta k(r)=2k(r)/\eta\ne0$, a contradiction.
+
+\emph{Uniform frames.} In case (2) $c_1=2k_{12}t+O(t^2)$ and $c_2=2k_{34}t+O(t^2)$, with $k_{12},k_{34}\ne0$ at $L$, so $c_1c_2\ne0$ for small $t\ne0$, and $\sin2\alpha_1,\sin2\alpha_2$ are close to $\pm1$. If $s_2=s_4$ at $L$, then $(s_2-s_4)'=c_2-c_1$, and $k_{12}\ne k_{32}=k_{34}$ there. So the spectrum is simple for small $t\ne0$ in all cases, and $|k_{24}|\to\infty$ if
+$s_2=s_4$ at $L$. From now on $k_{ij}$ denotes the value at $L$ when a limit $t\to0$ has been taken.
+
+\emph{Uniform frames, $\zeta$ not real.} By~\eqref{eq:line-brackets} the entries of $\beta(D,B_1)$ between the planes are real, and those of $B_2$ are not. So $\beta(D,B_1)=x_1B_1$, and in the same way $\beta(D,B_2)=x_2B_2$. Comparing the factors in~\eqref{eq:line-brackets}, $x_2-x_1=2(a_2-a_1)/k_{ij}$ for all $i,j$, and since $k_{13}\ne k_{14}$, $x_1=x_2$.
+This number is not zero except at isolated $t$. So~\eqref{eq:T-relation} and~\eqref{eq:R-relation} hold for $E=C=B_1$ and for $E=C=B_2$. For $B_1$ we have
+\begin{align*}
+ 4\Theta_{13}&=(1+c_1)(1+c_2), & 4\Theta_{14}&=(1+c_1)(1-c_2),\\
+ 4\Theta_{23}&=(1-c_1)(1+c_2), & 4\Theta_{24}&=(1-c_1)(1-c_2),
+\end{align*}
+and for $B_2$ the signs of $c_1$ and $c_2$ in these four expressions are changed, while the factors $c_1$, $c_2$ in~\eqref{eq:R-relation} stay. If $|k_{24}|\to\infty$, then~\eqref{eq:T-relation} for $B_1$ is impossible, since $\Theta_{24}\to\frac14$ and the other terms are bounded.
+Let $s_2\ne s_4$ at $L$, and put $\kappa_1=k_{13}+k_{14}$, $\kappa_3=k_{13}+k_{23}$ at $L$. Consider~\eqref{eq:T-relation} for $B_1$ and for $B_2$. The sum of the two equations, and their difference divided by $t$, give in the limit
+\[
+ k_{23}+k_{24}=-\kappa_1,\qquad k_{14}+k_{24}=-\kappa_3,\qquad k_{12}\kappa_1+k_{34}\kappa_3=0 .
+\]
+For~\eqref{eq:R-relation} the sum of the two equations divided by $t$, and their difference divided by $t^2$, give
+\[
+ k_{34}\kappa_1+k_{12}\kappa_3=0,\qquad k_{12}k_{34}(\kappa_1+\kappa_3)+k_{34}^2(k_{13}-k_{14})+k_{12}^2(k_{13}-k_{23})=0 .
+\]
+If $\kappa_1=0$, then $\kappa_3=0$, so $s_3+s_4=2s_1$ and $s_1+s_2=2s_3$, and $k_{24}=-k_{14}=k_{13}$ gives $s_2-s_4=s_1-s_3$. Together $s_1=s_3$, which is excluded. So $\kappa_1\ne0$ and $k_{34}=\pm k_{12}$. For the upper sign $\kappa_3=-\kappa_1$, and the last relation is $2k_{13}-k_{14}-k_{23}=0$, while $\kappa_1+\kappa_3=0$ is $2k_{13}+k_{14}+k_{23}=0$. So $k_{13}=0$, which is impossible.
+For the lower sign $\kappa_3=\kappa_1$, so $k_{14}=k_{23}$, and the last relation is $-4k_{14}=0$, again impossible.
+
+\emph{Uniform frames, $\zeta=\pm1$.} Normalize $x^2+y^2=1$ and let $E$ converge along a sequence $t\to0$, with limit given by $(x_0,y_0)$. All entries $E_{ij}$, $C_{ij}$ are real, and in the limit
+\begin{equation}\label{eq:uniform-limit}
+ E_{13}=E_{24}=\tfrac12(x_0+\zeta y_0),\qquad -E_{14}=-E_{23}=\tfrac12(x_0-\zeta y_0).
+\end{equation}
+Let $s_2\ne s_4$ at $L$. If $x_0+\zeta y_0\neq0$, take $C=B_1+\zeta B_2$, for which $C_{14}$ and $C_{23}$ tend to $0$. Relation~\eqref{eq:T-relation}, and~\eqref{eq:R-relation} divided by $t$, give $k_{13}+k_{24}=0$ and $(k_{34}+k_{12})k_{13}=0$. So $s_1-s_3=s_4-s_2$ and $s_1-s_2=s_4-s_3$, hence $s_1=s_4$, which is excluded. If
+$x_0-\zeta y_0\ne0$, then $C=B_1-\zeta B_2$ gives in the same way $k_{14}+k_{23}=0$ and $k_{34}k_{14}+k_{12}k_{23}=0$, so $s_1-s_4=s_3-s_2$ and $s_1-s_2=s_3-s_4$, hence $s_2=s_4$, which is excluded.
+
+Finally let $s_2=s_4$ at $L$. For $C=B_1+\zeta B_2$ the entry $C_{24}$ tends to $1$ and $C_{14},C_{23}$ tend to $0$, so by~\eqref{eq:T-relation} $k_{24}E_{24}$ is bounded. Hence $x_0+\zeta y_0=0$, and then $E_{13}\to0$ and $k_{24}E_{24}\to0$. For $C=B_1-\zeta B_2$ the entries
+$C_{13},C_{24}$ tend to $0$, and~\eqref{eq:T-relation} gives $k_{14}+k_{23}=0$ in the limit. As $s_4=s_2$, this is $k(s_1-s_2)=k(s_3-s_2)$ and $s_1=s_3$, a contradiction.
+\end{proof}
+\proves{lem:symmetric-centers}
+
+\paragraph{Moving the center.}
+For a leaf $\Lambda$ of $F_P$ call a point $\omega\in\Lambda$ a \emph{spectral center} if there is an analytic function $\Phi$ with $\Phi''>0$ on an open interval containing the spectrum of $L_\omega$ such that
+$\Phi'(L_\omega)$ has constant diagonal. By Proposition~\ref{prop:block-reduction}(2) $\omega$ is then a critical point of $\operatorname{Tr}\Phi(L)$ on $\Lambda$. The determinant maximizer is a spectral center for $\Phi=\exp$.
+
+\begin{lemma}[Spectral centers]\label{lem:moving-center}
+\uses{prop:block-reduction,prop:center-bracket}
+Let $\omega$ be a spectral center of a maximal leaf $\Lambda$ with $\Gamma(\omega)$ connected, let $\ell_1>\cdots>\ell_m$ be the distinct eigenvalues of $L_\omega$, and let $\Pi_i$ be the eigenprojectors, of rank $m_i$.
+\begin{enumerate}
+\item $\beta(A,B;L_\omega)=0$ for all $A,B\in P$.
+\item There are real vectors $v=(v_r)$ and $\mu=(\mu_i)$ with $\sum_rv_r=\sum_i\mu_i=0$ and
+\begin{equation}\label{eq:rank-one-moduli}
+ (\Pi_i)_{rr}=\tfrac{m_i}4+v_r\mu_i,\qquad \sum_i\Phi'(\ell_i)\mu_i=0 .
+\end{equation}
+      Here we take $v=0$ and $\mu=0$ if all $(\Pi_i)_{rr}=m_i/4$. Otherwise $v$ and $\mu$ are not zero and are determined up to inverse factors.
+\item If $v\ne0$ and $\mu\ne0$, there is an analytic curve of spectral centers $\omega_t$ in $\Lambda$ with $\omega_0=\omega$ whose velocity at $t=0$ is $V_C$ with $C=\operatorname{diag}(\delta_1,\ldots,\delta_4)\in P$ and $\sum_rv_r\delta_r\ne0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\uses{prop:block-reduction,lem:log-velocity,thm:higher-n-regular,lem:simple-spectrum,prop:center-bracket}
+Let $\psi=\operatorname{Tr}\Phi(L)$ on $\Lambda$ near $\omega$. By Proposition~\ref{prop:block-reduction}(2) $V_A\psi=\operatorname{Tr}(\Phi'(L)A)$, so by~\eqref{eq:log-velocity} the Hessian at $\omega$ is
+\begin{equation}\label{eq:spectral-hessian}
+ V_CV_A\psi=\sum_{i,j}\Phi'[s_i,s_j]\,g(s_i-s_j)\,C_{ij}A_{ji},
+\end{equation}
+where $\Phi'[\cdot,\cdot]$ is the divided difference. It is positive, so the Hessian is positive definite.
+
+(1) As $\beta=\beta(A,B;L)$ has zero diagonal in an eigenbasis of $L$, $\operatorname{Tr}(\Phi'(L)\beta)=0$ on $\Lambda$. The proof of Proposition~\ref{prop:center-bracket} applies with $\psi$ in place of $\log\det$.
+
+(2) Near $\omega$ the mean $\sigma_i$ of the $m_i$ eigenvalues close to $\ell_i$ is an analytic function on $\Lambda$, and $V_A\sigma_i=\operatorname{Tr}(\Pi_iA)/m_i$ at $\omega$. We claim that $\sigma=(\sigma_i)$ has rank at most one at $\omega$. On the dense set of simple spectrum the
+squared-modulus matrix $M$ is singular by Theorem~\ref{thm:higher-n-regular}. The derivative of the ordered spectrum along $V_A$ is $M^T$ applied to the diagonal of $A$, so the spectrum has rank at most two there, and $\sigma$, a function of the spectrum, has rank at most two near $\omega$. If $\sigma$ had rank two at $\omega$, it would have constant rank two near $\omega$, and at points of simple spectrum $d\psi$ would be a combination of the $d\sigma_i$. By continuity this holds near $\omega$. So $\psi$ is constant on the fiber of $\sigma$ through
+$\omega$, a curve, although $\omega$ is a nondegenerate critical point. This proves the claim. It says that the vectors $((\Pi_i)_{rr})_r$ span, modulo $(1,1,1,1)$, a space of dimension at most one. Summing over $r$, and over $i$, gives the
+first statement and the sums, and the last equation holds because $\Phi'(L_\omega)$ has constant diagonal.
+
+(3) Let $\varphi$ be a polynomial with $\sum_i\varphi'(\ell_i)\mu_i\ne0$ and $\Phi_t=\Phi+t\varphi$. By the implicit function theorem $\operatorname{Tr}\Phi_t(L)$ has a critical point $\omega_t$ near $\omega$ that depends analytically on $t$. Then $\Phi_t'(L_{\omega_t})$ is orthogonal to $P$, so $\omega_t$ is a spectral center for small $t$, because $\Phi_t''>0$ on an open interval containing the spectrum. If
+$V_C$ is the velocity at $t=0$, then the form~\eqref{eq:spectral-hessian} satisfies $V_CV_A\psi=-\operatorname{Tr}(\varphi'(L_\omega)A)=-\sum_i\varphi'(\ell_i)\mu_i\sum_rv_rd_r$ for $A=\operatorname{diag}(d_r)\in P$. It is not zero for all $A$, so $C\ne0$, and for $A=C$ it is positive. Hence $\sum_rv_r\delta_r\ne0$.
+\end{proof}
+
+\begin{proposition}[Uniform centers]\label{prop:uniform-centers}
+\uses{lem:moving-center}
+Let $\omega$ be a spectral center of a maximal leaf with $\Gamma(\omega)$ connected. Then $\omega$ has at least three distinct eigenvalues, and $v\neq0$, $\mu\ne0$ in~\eqref{eq:rank-one-moduli}.
+\end{proposition}
+
+\begin{proof}
+\uses{lem:symmetric-centers,lem:moving-center,eq:split-frame,eq:rank-one-moduli}
+The case $m=1$ is $\omega=I/4$. For $m=2$, $\mu_1+\mu_2=0$ and $\Phi'(\ell_1)\mu_1+\Phi'(\ell_2)\mu_2=0$ give $\mu=0$, so $\omega$ has constant diagonal, against Lemma~\ref{lem:symmetric-centers}(1). Let $m\ge3$ and suppose that all $(\Pi_i)_{rr}=m_i/4$.
+At least two levels are simple, and their eigenvectors have entries of modulus $\frac12$. For two orthogonal vectors of this kind the four entrywise ratios have modulus one and sum zero, so they form two antipodal pairs. After phases and a permutation of the rows the two eigenvectors are $(e_+,e_+)/\sqrt2$ and $(e_-,\zeta e_-)/\sqrt2$, that is, $u_1$ and $u_3$ of~\eqref{eq:split-frame} with $c_1=c_2=0$.
+The orthogonal complement is spanned by the corresponding $u_2=(-e_+,e_+)/\sqrt2$ and $u_4=(-e_-,\zeta e_-)/\sqrt2$. If $m=3$ this is an eigenspace, so $L_\omega$ is as in Lemma~\ref{lem:symmetric-centers}(2) with $s_2=s_4$. Let $m=4$. If the ratio $\zeta$ is not real for some pair of eigenvectors, a combination $xu_2+yu_4$ with entries of
+modulus $\frac12$ satisfies $\operatorname{Re}(x\overline y)=\operatorname{Re}(x\overline y\,\overline\zeta)=0$, so $xy=0$ and the other two eigenvectors are $u_2$ and $u_4$. If all ratios are real, all four eigenvectors are real after phases of the rows, and orthogonality gives the frame~\eqref{eq:split-frame} with $\zeta=\pm1$. Both cases are excluded by
+Lemma~\ref{lem:symmetric-centers}(2).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:four-levels}]
+By Proposition~\ref{prop:block-reduction}(3) each block of $\rho$ given by a component of $\Gamma(\rho)$ carries a leaf for its diagonal scores. Components with three vertices are excluded by Theorem~\ref{thm:matching-leaves}, which also gives the existence. It remains to exclude a leaf through a state in $\mathcal{S}_4$ with connected coherence graph. Let
+$\Lambda$ be the maximal leaf. By Lemma~\ref{lem:zero-free-dense} all its states have connected graph. We study its spectral centers $\omega$, for which~\eqref{eq:rank-one-moduli} holds with $v,\mu\ne0$ by Proposition~\ref{prop:uniform-centers}. We write $v(A)=\sum_rv_rd_r$ for $A=\operatorname{diag}(d_1,\ldots,d_4)\in P$, so $\operatorname{Tr}(\Pi_iA)=\mu_iv(A)$, and use the following remarks.
+
+(a) An eigenframe $U$ of $\omega$ has no zero block with $i$ rows and $4-i$ columns, for $i=1,2,3$. Otherwise these $i$ rows are an orthonormal basis for the other $i$ columns, and $\omega$ is block-diagonal. So each row and each column of $U$ has at most two zeros.
+
+(b) $\mu$ has at least three nonzero entries, because the numbers $\Phi'(\ell_i)$ are distinct and both sums $\sum\mu_i$ and $\sum\Phi'(\ell_i)\mu_i$ vanish.
+
+(c) Let $\omega_t$ be the curve of Lemma~\ref{lem:moving-center}(3), and suppose that the number of distinct eigenvalues is constant along it. Then so are the multiplicities. With $v$, $\mu$ taken at $\omega_t$ and $V_C$ the velocity there, level $i$ has derivative $\mu_iv(C)/m_i$. The products $\mu_iv(C)=\operatorname{Tr}(\Pi_iC)$ are
+continuous in $t$, so $v(C)\ne0$ for small $t$.
+
+\emph{Four distinct eigenvalues.} Suppose that some spectral center has simple spectrum. Then so have all nearby ones. Call a level $j$ \emph{confined} if $u_j$ is supported in a set of rows on which $v$ is constant. Then $|u_j|$ is constant on this set by~\eqref{eq:rank-one-moduli} and zero elsewhere, so $v$ takes exactly two values. By (a) the set has two or three rows. Two confined levels on the same two rows, or three on the same three rows, would give a zero block that (a) excludes. So there are at most two confined levels, on complementary pairs of rows or on
+the same three rows. If there are two, the frame has, after phases and permutations, the form of Lemma~\ref{lem:confined}(1) or~(2), because on each of the sets of rows all eigenvectors have constant moduli, and a unitary $3\times3$ matrix with entries of constant modulus is the Fourier matrix up to phases and permutations. This is excluded. So there is at most one confined level.
+
+We show that $\Upsilon$ takes one value on the four triples of levels. Fix a pair $p,q$, let $l,l'$ be the other levels, put $w_l=-(h_{pq}+\Upsilon_{pql})/k_{pq}$ and $X=w_l\Pi_l+w_{l'}\Pi_{l'}$. By Lemma~\ref{lem:moving-center}(1), applied to $A=E_{rr}$ and $B=E_{ss}$ modulo $I$,
+\[
+ \overline{U_{rp}}\,X_{rs}\,U_{sq}=\overline{U_{sp}}\,X_{sr}\,U_{rq}\qquad\text{for all }r,s .
+\]
+Taking moduli and using~\eqref{eq:rank-one-moduli}, $X_{rs}=0$ unless
+\[
+ 0=|U_{rp}|^2|U_{sq}|^2-|U_{sp}|^2|U_{rq}|^2=\tfrac14(v_r-v_s)(\mu_p-\mu_q).
+\]
+So if $\mu_p\ne\mu_q$ and $w_l\ne w_{l'}$, then $X$ is block-diagonal for the sets on which $v$ is constant, and a level $j\in\{l,l'\}$ with $w_j\ne0$ is confined. Hence $\Upsilon_{pql}=\Upsilon_{pql'}$ whenever $\mu_p\ne\mu_q$ and neither $l$ nor $l'$ is confined. If one level is confined, say $4$, then $\mu_4\ne\mu_j$ for $j\le3$, since a level with
+the same $\mu$ would be confined too, and the three triples that contain $4$ have the same value. If no level is confined, consider the pairs $p,q$ with $\mu_p\ne\mu_q$. If three of the $\mu_i$ agree, we obtain again that three triples have the same value, and otherwise all four values agree: in the graph on the levels that joins $l$ and $l'$ when the other two levels have different $\mu$, all levels are connected if the $\mu_i$ are distinct, if exactly two agree, or if they agree in two pairs. If three triples have the same value $-a$, so has the fourth: let
+$\Upsilon_{ij4}=-a$ for $i,j\le3$ and put $x_i=k_{i4}$, which are distinct. Then $k_{ij}=(x_ix_j-a)/(x_j-x_i)$, and inserting this into $k_{12}k_{23}+k_{23}k_{31}+k_{31}k_{12}$ gives $-a$ identically.
+
+Consider now the curve $\omega_t$. By (c) and Lemma~\ref{lem:no-constant-triple} there are a $t$, arbitrarily small, and a pair with $\mu_p\ne\mu_q$ and $h_{pq}\ne a$ at $\omega_t$. Indeed, otherwise the hypothesis of that lemma holds for all triples of levels, although some gap is not constant. At this center~\eqref{eq:four-bracket-equal} gives $v(A)B_{pq}=v(B)A_{pq}$ for all $A,B\in P$,
+that is, $\overline{U_{rp}}U_{rq}=\xi v_r$ for all $r$ with a constant $\xi$. If $\xi=0$, then $u_p$ and $u_q$ have complementary supports of two rows each by (a). By~\eqref{eq:rank-one-moduli} $v$ is constant where one of them vanishes, and both levels are confined, which is excluded. So $\xi\ne0$ and
+\[
+ (\tfrac14+\mu_pv_r)(\tfrac14+\mu_qv_r)=|\xi|^2v_r^2\qquad\text{for all }r .
+\]
+Therefore $v_r\ne0$ and $v$ takes exactly two values, and on the two sets of rows $U_{rq}/U_{rp}$ is constant. So $\operatorname{span}(u_p,u_q)$ is spanned by vectors supported on the two sets. If one set is a single row, the other two levels vanish there and are confined, which is excluded. So both sets have two rows, $v$ is a multiple of
+$(1,1,-1,-1)$, and all moduli are constant on each of the two sets. Hence $\omega_t$ has a split frame with $\{p,q\}=\{1,2\}$. By~\eqref{eq:split-D} $c_1$ and $c_2$ are equal to $\mu_1=-\mu_2$ and $\mu_3=-\mu_4$ up to a common nonzero factor. By (b) neither is zero, and $\sin2\alpha_1\ne0$ because $\xi\ne0$. All bracket scores vanish at
+$\omega_t$, so Lemma~\ref{lem:split-brackets}(2) gives $h_{pq}=a$, a contradiction.
+
+\emph{Three distinct eigenvalues.} So every spectral center of $\Lambda$ has exactly three distinct eigenvalues. In this part let $z_1$ be the double eigenvalue of $L$ and $z_2$, $z_3$ the simple ones, in any order of size, with eigenprojector $\Pi_1$ and eigenvectors $u$ and $y$. Put
+$\hat h_{ij}=h(z_i-z_j)$ and $a=-\Upsilon[z_1,z_2,z_3]$. The columns of a split frame keep their numbers, and we say each time which eigenvalues they carry. By (c) $z_1,z_2,z_3$ move along $\omega_t$ with velocities proportional to $\frac12\mu_1$, $\mu_2$, $\mu_3$, which are
+not all equal. The conditions $\beta=0$ are, by~\eqref{eq:four-bracket}, \eqref{eq:four-bracket-equal} and $\Upsilon(x,0)=-h(x)$, for all $A,B\in P$,
+\begin{align}
+ (\hat h_{23}-a)(\mu_2-\mu_3)\bigl(v(A)\,u^*By-v(B)\,u^*Ay\bigr)&=0,\label{eq:three-23}\\
+ (\hat h_{12}-a)\bigl(\Pi_1Ay\cdot y^*Bu-\Pi_1By\cdot y^*Au\bigr)&=0,\label{eq:three-12}
+\end{align}
+and~\eqref{eq:three-12} with $(z_2,u)$ and $(z_3,y)$ exchanged.
+
+Suppose first that $\hat h_{12}\ne a$ at some $\omega_t$, and hence on an interval of $t$. If $u$ and $y$ have disjoint supports, then these consist of two rows each, $v$ is constant on each of them, both vectors have constant modulus there, and $\omega_t$ is block-diagonal. So $\overline{y_s}u_s\ne0$ for some $s$, and~\eqref{eq:three-12} with $B=E_{ss}$, $A=E_{rr}$ gives a vector $\xi'$ with
+$\Pi_1e_r\,y_r=\overline{y_r}u_r\,\xi'$ for all $r$. So the vectors $\Pi_1e_r$ with $y_r\ne0$ are proportional. As $\Pi_1$ has rank two, the range of $\Pi_1$ contains a unit vector $u_3$ supported on $R=\{r:y_r=0\}$, and by (a) $R$ has two rows. The range of $\Pi_1$ is spanned by $u_3$ and a unit vector $u_1$ orthogonal to it. On $R$ the vectors $u_1$ and $u$ are orthogonal to
+$u_3$, and on the complement $R'$ they are orthogonal to $y$. So with unit vectors $\tilde e$ on $R$ and $\tilde y$ on $R'$ orthogonal to $u_3$ and $y$, and after phases,
+\[
+ u_1=\cos\alpha\,\tilde e+\sin\alpha\,\tilde y,\qquad u=-\sin\alpha\,\tilde e+\cos\alpha\,\tilde y ,
+\]
+with $\sin2\alpha\ne0$ because $\Gamma(\omega_t)$ is connected. Since $v$ is constant on $R$, so is $|u_r|$, and $\tilde e$ and $u_3$ have constant modulus. If $v$ is constant on $R'$ too, the same holds for $y$ and $\tilde y$, and $\omega_t$ has the frame $(u_1,u,u_3,y)$ of Lemma~\ref{lem:confined}(1) with
+$s_1=s_3=z_1$, $s_2=z_2$ and $s_4=z_3$. On its $D$-curve $(s_3-s_1)'=1-\cos2\alpha\ne0$, so the spectrum becomes simple, against that lemma. If $v$ is not constant on $R'$, then for $r\in R'$
+\[
+ \tfrac14+v_r\mu_2=\cos^2\alpha\,|\tilde y_r|^2=\cos^2\alpha\,(1-|y_r|^2)=\cos^2\alpha\,(\tfrac34-v_r\mu_3)
+\]
+gives $\cos^2\alpha=\frac13$ and $\mu_2=-\frac13\mu_3$, hence $\frac12\mu_1=\mu_2$, and $z_1-z_2$ has derivative zero. In this situation $\hat h_{13}=a$, because the exchanged form of~\eqref{eq:three-12} with $A=E_{rr}$, $r\in R$, and $B=E_{ss}$, $s\in R'$, has the nonzero factor $\Pi_1e_r\,u_r\cdot\overline{u_s}y_s$. Here $u_s$ and $y_s$ are not zero on $R'$, since $y$ is not a basis vector.
+Also $\hat h_{23}=a$. Otherwise~\eqref{eq:three-23}, where $\mu_2\ne\mu_3$, gives $\overline{u_r}y_r=\xi v_r$. For $r\in R$ the left side vanishes and $v_r\mu_3=-\frac14\ne0$, so $\xi=0$, but the left side does not vanish on $R'$. The same alternatives apply at every nearby $t$, since $\hat h_{12}\ne a$ there and the first alternative is excluded. So on an interval $\hat h_{13}=\hat h_{23}=a$ and $(z_1-z_2)'=0$, and Lemma~\ref{lem:no-constant-triple} makes all gaps constant, against (c).
+
+So $\hat h_{12}=a$ for all $t$, and by symmetry $\hat h_{13}=a$. If $\hat h_{23}=a$ or $\mu_2=\mu_3$ for all small $t$, Lemma~\ref{lem:no-constant-triple} gives the same contradiction. So at some $\omega_t$ we have $\overline{u_r}y_r=\xi v_r$. If $\xi=0$, the supports of $u$ and $y$ are disjoint, which was excluded. So $\xi\ne0$, and as above $v$ takes two nonzero values and $\operatorname{span}(u,y)$ is spanned by vectors supported on
+the two sets of rows, of constant modulus there. If the sets have two rows each, $\omega_t$ has the frame of Lemma~\ref{lem:confined}(1), where $u$, $y$ are the columns $u_1$, $u_2$ and $s_3=s_4=z_1$. On its $D$-curve $(s_3-s_4)'=2$, so the spectrum becomes simple. If one set is a single row, $\omega_t$ has the frame of Lemma~\ref{lem:confined}(2), again with $u$, $y$ as the first two columns and $s_3=s_4=z_1$. Both are excluded.
+\end{proof}
+\proves{thm:four-levels}\uses{thm:global-det-retraction,prop:block-reduction,thm:matching-leaves,lem:zero-free-dense,lem:moving-center,prop:uniform-centers,lem:confined,lem:split-brackets,lem:no-constant-triple,eq:rank-one-moduli,eq:four-bracket,eq:four-bracket-equal,eq:split-D,eq:split-flow,eq:triple-function,lem:k-decreasing}
 
 \section{Noncommuting scores and Lie triple systems}\label{sec:noncommuting}
 \ReaderFocus{thm:lie-triple}
@@ -1990,19 +2367,20 @@ retraction extends any local leaf to a global one and supplies a center at which
 infinity aligns a leaf with any of its scores, which gives the matching criterion for
 diagonal scores and the Lie triple criterion for all others
 (Theorems~\ref{thm:matching-converse} and~\ref{thm:lie-triple}). The second mechanism needs
-$k$ to have a divergent integral, or $f(0^+)>0$. Without it, the determinant center takes the place of the point at infinity. All brackets vanish
+a divergent integral of $k$ for the first criterion and $f(0^+)>0$ for the second. Without a divergent integral, the determinant center takes the place of the point at infinity. All brackets vanish
 there. If the triple function is strictly monotone, no state with connected coherence graph on at least four vertices and at least three levels has
-this property, and a derivative excludes centers with two levels (Theorem~\ref{thm:monotone-triple}). For the harmonic and geometric means the score flows are geodesics, and all score spaces are
+this property, and a derivative excludes centers with two levels (Theorem~\ref{thm:monotone-triple}). For components with three or four vertices no condition on the metric is needed, because the center can be moved to critical points of other
+spectral functions, where brackets vanish as well (Theorem~\ref{thm:four-levels}). For the harmonic and geometric means the score flows are geodesics, and all score spaces are
 classified (Theorem~\ref{thm:sinh-classification}).
 
 Three concrete problems remain open:
 \begin{enumerate}
-\item \emph{Matching converse without monotonicity.} For $n\ge 4$, let $f$ lie
+\item \emph{Matching converse without monotonicity.} For $n\ge 5$, let $f$ lie
       outside $\{f_q:0\le q\le 1\}$ with $\int_0^1 f(t)\,dt/t<\infty$, and suppose that its triple
       function~\eqref{eq:triple-function} is not strictly monotone, for example
       $f(t)=\frac12(t^\theta+t^{1-\theta})$ with $0<\theta<\frac12-\sqrt{3/44}$. Does every connected coherence component of
-      size at least $4$ obstruct local integrability of diagonal scores? A leaf would have a
-      center where all brackets vanish, and $\det M$ would vanish at each of its states with simple
+      size at least $5$ obstruct local integrability of diagonal scores? Theorem~\ref{thm:four-levels} settles size $4$. On a leaf all brackets
+      vanish at every spectral center, and $\det M$ would vanish at each of its states with simple
       spectrum (Theorem~\ref{thm:higher-n-regular}).
 \item \emph{Detection length at singular frames.} Theorem~\ref{thm:exact-length}
       gives the exact first Lie-bracket escape length on regular irreducible

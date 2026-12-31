@@ -266,8 +266,8 @@
   {Retraction along which the determinant increases and the expectations tend to zero. When $F_P$ has an integral manifold through $\rho$, the state $c(\rho)$ is the unique determinant maximizer on the maximal one.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{G}
-  {Lie group}{Lie group}
-  {In the phrase $G$-dual connection, a Lie group acting on states.}
+  {Metric tensor}{Riemannian metric}
+  {In the phrase $G$-dual connection, the Riemannian metric with respect to which the two connections are dual.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{\Gamma}
   {Coherence graph}{Simple undirected graph}
@@ -1556,6 +1556,8 @@
 \ReaderUse{sec:higher-n}{sec:two-gap}{\gamma}
 \ReaderUse{sec:higher-n}{sec:two-gap}{\chi}
 \ReaderUse{sec:higher-n}{sec:two-gap}{\beta}
+\ReaderUse{sec:higher-n}{sec:two-gap}{b}
+\ReaderUse{sec:higher-n}{sec:two-gap}{r}
 \ReaderSymbol{sec:higher-n}{x}
   {First gap of three levels}{Positive real number}
   {First argument of $\Upsilon$. In $\Upsilon(x,\cdot)$ it is fixed.}
@@ -2640,6 +2642,788 @@
   {Second index of a gap}{Integer in $\{1,2,3\}$}
   {Index of another of the three numbers $x_1,x_2,x_3$.}
   {}{proof-thm:sinh-family}
+
+% sec:four-levels
+\ReaderSymbol{sec:four-levels}{N}
+  {Integral manifold}{Submanifold of $\mathcal{S}_4$}
+  {Integral manifold of $F_P$ for the space $P$ of real diagonal scores. Its points are written as log coordinates $L$. For $A,B\in P$ the bracket score belongs to $P$ at each of them.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{\Lambda}
+  {Leaf}{Connected integral manifold of $F_P$}
+  {Leaf of $F_P$ in $\mathcal{S}_4$ for the space of real diagonal scores. In the results on spectral centers it is a maximal leaf.}
+  {}{sec:four-levels}
+\ReaderUse{sec:four-levels}{sec:two-gap}{L}
+\ReaderSymbol{sec:four-levels}{s_i}
+  {Log eigenvalue}{Real number}
+  {Eigenvalue of $L$ for the eigenvector with the given index. No order of the eigenvalues is assumed. Along a curve it is a function of the parameter.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{s_i}{s_j,s_l,s_p,s_q,s_1,s_2,s_3,s_4}
+\ReaderSymbol{sec:four-levels}{k_{ij}}
+  {Reciprocal gap function at two levels}{Nonzero real number}
+  {Value $k(s_i-s_j)$ for $s_i\ne s_j$, with the levels given by the subscript. It changes sign when the two indices are exchanged.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{k_{ij}}{k_{pq},k_{jl},k_{li},k_{12},k_{23},k_{31},k_{34},k_{13},k_{1l},k_{2l},k_{i4}}
+\ReaderSymbol{sec:four-levels}{h_{ij}}
+  {Curvature function at two levels}{Real number}
+  {Value $h(s_i-s_j)$, with the levels given by the subscript. It is symmetric in the two indices.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{h_{ij}}{h_{pq},h_{12},h_{13},h_{23},h_{14},h_{24}}
+\ReaderSymbol{sec:four-levels}{\Upsilon_{ijl}}
+  {Triple function at three levels}{Real number}
+  {Value $\Upsilon[s_i,s_j,s_l]$ at the three levels in the subscript. It does not depend on their order.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{\Upsilon_{ijl}}{\Upsilon_{pql},\Upsilon_{pql'},\Upsilon_{123},\Upsilon_{124},\Upsilon_{12l},\Upsilon_{341},\Upsilon_{342},\Upsilon_{ij4}}
+\ReaderSymbol{sec:four-levels}{a}
+  {Common value of the triple function, up to sign}{Real number}
+  {Number with $\Upsilon_{pql}=-a$ for both levels $l\ne p,q$, when the two values agree.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{A_{ij}}
+  {Score entry}{Complex number}
+  {Entry of $U^*AU$, that is, of the score $A$ in the eigenframe $U$ of $L$. The subscript gives row and column.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{A_{ij}}{A_{ii},A_{pl},A_{lq},A_{pp},A_{qq},A_{pq},A_{ji}}
+\ReaderSymbol{sec:four-levels}{B_{ij}}
+  {Second score entry}{Complex number}
+  {Entry of $U^*BU$, that is, of the score $B$ in the eigenframe $U$ of $L$. The subscript gives row and column.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{B_{ij}}{B_{lq},B_{pl},B_{pq},B_{pp},B_{qq},B_{12},B_{1l},B_{2l},B_{l2},B_{lj}}
+\ReaderSymbol{sec:four-levels}{\beta_{pq}}
+  {Bracket score entry}{Complex number}
+  {Entry of the bracket score $\beta(A,B;L)$ in the eigenframe $U$ of $L$, for levels $s_p\ne s_q$.}
+  {}{sec:four-levels}
+\ReaderUse{sec:four-levels}{sec:two-gap}{V_A}
+\ReaderAlias{sec:four-levels}{V_A}{V_C,V_{B_1}}
+\ReaderSymbol{sec:four-levels}{Q_i}
+  {Second-order part of a diagonal entry}{Real symmetric bilinear form on $P$}
+  {Form $Q_i(A,B)=2\sum_{j\ne i}k_{ij}\operatorname{Re}(A_{ij}\overline{B_{ij}})$ at a state with simple spectrum. It is the derivative of $A_{ii}$ along $V_B$.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{Q_i}{Q_1,Q_2,Q_3,Q_4}
+\ReaderSymbol{sec:four-levels}{i}
+  {Level index}{Positive integer}
+  {Index from $1$ to $4$ of an eigenvalue $s_i$ and of the corresponding column of the eigenframe. In the results on spectral centers, also the index from $1$ to $m$ of a distinct eigenvalue.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{j}
+  {Second level index}{Integer in $\{1,2,3,4\}$}
+  {Index of an eigenvalue $s_j$ and of the corresponding column of the eigenframe.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{l}
+  {Third level}{Integer in $\{1,2,3,4\}$}
+  {Index of a level different from the two that are compared.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{p}
+  {First of two levels}{Integer in $\{1,2,3,4\}$}
+  {Index of a level and of the corresponding column of the eigenframe, with $s_p\ne s_q$. No order of the two levels is assumed.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{q}
+  {Second of two levels}{Integer in $\{1,2,3,4\}$}
+  {Index of a level and of the corresponding column of the eigenframe, with $s_q\ne s_p$. No order of the two levels is assumed.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{e_+}
+  {Symmetric unit vector}{Unit vector in $\mathbb{R}^2$}
+  {Vector $(1,1)/\sqrt2$.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{e_-}
+  {Antisymmetric unit vector}{Unit vector in $\mathbb{R}^2$}
+  {Vector $(1,-1)/\sqrt2$.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{D}
+  {Symmetric score}{Diagonal matrix in $P$}
+  {Score $\operatorname{diag}(1,1,-1,-1)$, whose flow preserves the split form of a frame. A $D$-curve is a flow line of $D$ through a state with split frame.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{B_1}
+  {Score on the first two rows}{Diagonal matrix in $P$}
+  {Score $\operatorname{diag}(1,-1,0,0)$.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{B_2}
+  {Score on the last two rows}{Diagonal matrix in $P$}
+  {Score $\operatorname{diag}(0,0,1,-1)$.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{K}
+  {Complement of the symmetric score}{Two-dimensional real subspace of $P$}
+  {Space $\operatorname{span}(B_1,B_2)$, so that $P=\mathbb{R}D\oplus K$. In a split frame its elements have nonzero entries only between the columns $1,2$ and the columns $3,4$.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{u_i}
+  {Eigenvector}{Unit vector in $\mathbb{C}^4$}
+  {Column of the eigenframe with the given index, an eigenvector of $L$ for $s_i$. In a split frame $u_1,u_2$ are built from $e_+$ and $u_3,u_4$ from $e_-$.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{u_i}{u_1,u_2,u_3,u_4,u_l}
+\ReaderSymbol{sec:four-levels}{\alpha_\nu}
+  {Angle of a frame}{Real number}
+  {The angle $\alpha_1$ belongs to the columns $u_1,u_2$ of a split frame and $\alpha_2$ to the columns $u_3,u_4$. In the second frame of the lemma on confined levels only $\alpha_1$ occurs, again for $u_1,u_2$.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{\alpha_\nu}{\alpha_1,\alpha_2}
+\ReaderSymbol{sec:four-levels}{\zeta}
+  {Phase of a split frame}{Complex number of modulus one}
+  {Factor of $e_-$ in the last two rows of the columns $u_3,u_4$. It is constant along a $D$-curve.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{c_\nu}
+  {Cosine of a doubled angle}{Real number in $[-1,1]$}
+  {Number $\cos2\alpha_\nu$. In a split frame $D_{11}=-D_{22}=c_1$ and $D_{33}=-D_{44}=c_2$.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{c_\nu}{c_1,c_2}
+\ReaderSymbol{sec:four-levels}{D_{11}}
+  {Entry of the symmetric score}{Real number}
+  {Entry of $D$ in a split frame, with row and column given by the subscript. It is $\pm c_1$ or $\pm c_2$ on the diagonal, $-\sin2\alpha_1$ for the columns $1,2$, $-\sin2\alpha_2$ for the columns $3,4$, and $0$ between these pairs.}
+  {}{sec:four-levels}
+\ReaderAlias{sec:four-levels}{D_{11}}{D_{22},D_{33},D_{44},D_{12},D_{34},D_{1l},D_{l2},D_{ii},D_{jj},D_{ii^*},D_{j^*j}}
+\ReaderSymbol{sec:four-levels}{\Phi}
+  {Spectral test function}{Real-analytic function on an open interval}
+  {Function with $\Phi''>0$ on an open interval containing the spectrum of $L_\omega$, such that $\Phi'(L_\omega)$ has constant diagonal. For the determinant maximizer one can take $\Phi=\exp$.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{\Phi'}
+  {Derivative of the test function}{Strictly increasing real-analytic function}
+  {First derivative of $\Phi$. With two arguments in square brackets it denotes the divided difference of $\Phi'$, which is positive.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{\Phi''}
+  {Second derivative of the test function}{Positive real-analytic function}
+  {Second derivative of $\Phi$.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{\omega}
+  {Spectral center}{State in $\Lambda$}
+  {Point of the leaf for which $\Phi'(L_\omega)$ has constant diagonal for some analytic $\Phi$ with $\Phi''>0$. It is a critical point of $\operatorname{Tr}\Phi(L)$ on $\Lambda$. The determinant maximizer is one example.}
+  {}{sec:four-levels}
+\ReaderSymbol{sec:four-levels}{\omega_t}
+  {Curve of spectral centers}{Analytic curve in $\Lambda$}
+  {Spectral center at parameter $t$ near $0$, with $\omega_0=\omega$. The initial velocity is $V_C$ for a score $C$ with $\sum_rv_r\delta_r\ne0$.}
+  {}{lem:moving-center}
+\ReaderSymbol{sec:four-levels}{\ell_i}
+  {Distinct eigenvalue}{Real number}
+  {Distinct eigenvalue of $L_\omega$ with the given index, in decreasing order $\ell_1>\cdots>\ell_m$.}
+  {}{lem:moving-center}
+\ReaderAlias{sec:four-levels}{\ell_i}{\ell_1,\ell_2,\ell_m}
+\ReaderSymbol{sec:four-levels}{m_i}
+  {Multiplicity}{Positive integer}
+  {Rank of the eigenprojector $\Pi_i$. The multiplicities sum to $4$.}
+  {}{lem:moving-center}
+\ReaderSymbol{sec:four-levels}{(\Pi_i)_{rr}}
+  {Diagonal entry of an eigenprojector}{Real number in $[0,1]$}
+  {Entry of $\Pi_i$ in row $r$ of the standard basis, equal to $\frac{m_i}4+v_r\mu_i$ at a spectral center with connected coherence graph.}
+  {}{lem:moving-center}
+\ReaderSymbol{sec:four-levels}{v}
+  {Row vector of the diagonal deviations}{Vector in $\mathbb{R}^4$ with entries of sum $0$}
+  {Vector with $(\Pi_i)_{rr}=\frac{m_i}4+v_r\mu_i$. It is $0$ together with $\mu$ if all $(\Pi_i)_{rr}=\frac{m_i}4$. Otherwise it is nonzero and determined up to a factor whose inverse multiplies $\mu$.}
+  {}{lem:moving-center}
+\ReaderSymbol{sec:four-levels}{v_r}
+  {Entry of the row vector}{Real number}
+  {Entry of $v$ for the row in the subscript.}
+  {}{lem:moving-center}
+\ReaderAlias{sec:four-levels}{v_r}{v_s}
+\ReaderSymbol{sec:four-levels}{\mu}
+  {Level vector of the diagonal deviations}{Vector in $\mathbb{R}^m$ with entries of sum $0$}
+  {Vector with $(\Pi_i)_{rr}=\frac{m_i}4+v_r\mu_i$ and $\sum_i\Phi'(\ell_i)\mu_i=0$. It is $0$ together with $v$, and otherwise determined up to a factor whose inverse multiplies $v$.}
+  {}{lem:moving-center}
+\ReaderSymbol{sec:four-levels}{\mu_i}
+  {Entry of the level vector}{Real number}
+  {Entry of $\mu$ for the distinct eigenvalue with the given index.}
+  {}{lem:moving-center}
+\ReaderAlias{sec:four-levels}{\mu_i}{\mu_j,\mu_p,\mu_q,\mu_1,\mu_2,\mu_3,\mu_4}
+\ReaderSymbol{sec:four-levels}{r}
+  {Row index}{Integer in $\{1,2,3,4\}$}
+  {Index of a row of the standard basis.}
+  {}{lem:moving-center}
+
+% lem:no-constant-triple
+\ReaderSymbol{lem:no-constant-triple}{L}
+  {Curve of log coordinates}{Analytic curve of Hermitian matrices}
+  {Matrix $L(t)$ with analytic eigenvalues, three of which are distinct for all $t$ in an interval.}
+  {}{lem:no-constant-triple}
+\ReaderSymbol{lem:no-constant-triple}{t}
+  {Curve parameter}{Real number}
+  {Parameter of the curve $L(t)$, in an interval.}
+  {}{lem:no-constant-triple}
+\ReaderSymbol{lem:no-constant-triple}{i}
+  {First level of a pair}{Integer in $\{1,2,3\}$}
+  {Index of one of the three distinct levels, with $i<j$.}
+  {}{lem:no-constant-triple}
+\ReaderSymbol{lem:no-constant-triple}{j}
+  {Second level of a pair}{Integer in $\{1,2,3\}$}
+  {Index of one of the three distinct levels, with $i<j$.}
+  {}{lem:no-constant-triple}
+
+% proof-lem:no-constant-triple
+\ReaderSymbol{proof-lem:no-constant-triple}{t_0}
+  {Given parameter}{Real number}
+  {Arbitrary parameter in the interval, at which the derivative of $\Upsilon_{123}$ is computed.}
+  {}{lem:no-constant-triple}
+\ReaderSymbol{proof-lem:no-constant-triple}{a}
+  {Value of the triple function, up to sign}{Real number}
+  {Number $-\Upsilon_{123}$ at the parameter $t_0$.}
+  {}{lem:no-constant-triple}
+\ReaderSymbol{proof-lem:no-constant-triple}{i}
+  {First index of a cyclic triple}{Integer in $\{1,2,3\}$}
+  {First entry of a cyclic permutation $(i,j,l)$ of $(1,2,3)$.}
+  {}{lem:no-constant-triple}
+\ReaderSymbol{proof-lem:no-constant-triple}{j}
+  {Second index of a cyclic triple}{Integer in $\{1,2,3\}$}
+  {Second entry of a cyclic permutation $(i,j,l)$ of $(1,2,3)$.}
+  {}{lem:no-constant-triple}
+\ReaderSymbol{proof-lem:no-constant-triple}{l}
+  {Third index of a cyclic triple}{Integer in $\{1,2,3\}$}
+  {Third entry of a cyclic permutation $(i,j,l)$ of $(1,2,3)$.}
+  {}{lem:no-constant-triple}
+
+% lem:split-brackets
+\ReaderSymbol{lem:split-brackets}{E}
+  {Score with two zero diagonal entries}{Real diagonal matrix in $P$}
+  {Score whose entries $E_{11}$ and $E_{22}$ in the split frame vanish.}
+  {}{lem:split-brackets}
+\ReaderSymbol{lem:split-brackets}{E_{11}}
+  {Entry in the split frame}{Real number}
+  {Diagonal entry of $E$ in the split frame, for the column given by the subscript.}
+  {}{lem:split-brackets}
+\ReaderAlias{lem:split-brackets}{E_{11}}{E_{22}}
+\ReaderSymbol{lem:split-brackets}{B}
+  {Score in the complement}{Real diagonal matrix in $K$}
+  {Linear combination of $B_1$ and $B_2$, second argument of the bracket score with $D$.}
+  {}{lem:split-brackets}
+\ReaderSymbol{lem:split-brackets}{a}
+  {Common value of the triple function, up to sign}{Real number}
+  {Number with $\Upsilon_{123}=\Upsilon_{124}=-a$ at $L$.}
+  {}{lem:split-brackets}
+
+% proof-lem:split-brackets
+\ReaderSymbol{proof-lem:split-brackets}{E}
+  {Diagonal score, or derivative of the bracket score}{Real diagonal matrix in $P$}
+  {In the proof of (1), an arbitrary traceless diagonal matrix $\operatorname{diag}(x_1,\ldots,x_4)$. In the proof of (2), the derivative of $\beta(D,B;L)$ along $V_B$.}
+  {}{lem:split-brackets}
+\ReaderSymbol{proof-lem:split-brackets}{E_{11}}
+  {Entry in the split frame}{Real number}
+  {Entry of $E$ in the split frame, with row and column given by the subscript.}
+  {}{lem:split-brackets}
+\ReaderAlias{proof-lem:split-brackets}{E_{11}}{E_{22},E_{12}}
+\ReaderSymbol{proof-lem:split-brackets}{x_1}
+  {Diagonal entry of a score}{Real number}
+  {Diagonal entry of $E$ in the row of the standard basis given by the subscript. The four entries sum to $0$.}
+  {}{lem:split-brackets}
+\ReaderAlias{proof-lem:split-brackets}{x_1}{x_2,x_4}
+\ReaderUse{proof-lem:split-brackets}{lem:split-brackets}{B}
+\ReaderUse{proof-lem:split-brackets}{lem:split-brackets}{a}
+\ReaderSymbol{proof-lem:split-brackets}{p_l}
+  {Weight on the first two rows}{Real number in $[0,1]$}
+  {Sum of the squared moduli of the first two entries of $u_l$. Here $p_3=\cos^2\alpha_2$ and $p_4=1-p_3$.}
+  {}{lem:split-brackets}
+\ReaderAlias{proof-lem:split-brackets}{p_l}{p_3,p_4}
+
+% lem:confined
+\ReaderSymbol{lem:confined}{g_0}
+  {Fourier vector}{Unit vector in $\mathbb{C}^3$}
+  {Vector $g_j=(1,\epsilon^j,\epsilon^{2j})/\sqrt3$ for the index shown. The vectors $g_0,g_1,g_2$ form an orthonormal basis.}
+  {}{lem:confined}
+\ReaderAlias{lem:confined}{g_0}{g_1,g_2,g_j}
+\ReaderSymbol{lem:confined}{j}
+  {Index of a Fourier vector}{Integer in $\{0,1,2\}$}
+  {Exponent in the entries of $g_j$.}
+  {}{lem:confined}
+\ReaderSymbol{lem:confined}{\epsilon}
+  {Cube root of unity}{Complex number}
+  {Primitive cube root of unity $e^{2\pi\mathrm{i}/3}$.}
+  {}{lem:confined}
+\ReaderUse{lem:confined}{ex:affine-separation}{\pi}
+
+% proof-lem:confined
+\ReaderSymbol{proof-lem:confined}{D}
+  {Score of the flow}{Diagonal matrix in $P$}
+  {In case (1), $\operatorname{diag}(1,1,-1,-1)$ as before. In case (2), $\operatorname{diag}(3,-1,-1,-1)$. In both cases $u_3$ and $u_4$ are eigenvectors of $D$, and its flow keeps the form of the frame.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{K}
+  {Complement of the score of the flow}{Two-dimensional real subspace of $P$}
+  {In case (1), $\operatorname{span}(B_1,B_2)$ as before. In case (2), the space of real diagonal matrices of trace zero supported on the last three rows.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{D_{11}}
+  {Entry of the score of the flow}{Real number}
+  {Entry of $D$ in the frame considered, with row and column given by the subscript. Here $D_{12}\ne0$, $D_{11}-D_{22}$ is a nonzero multiple of $c_1$, and the entries between the columns $1,2$ and the columns $3,4$ vanish.}
+  {}{lem:confined}
+\ReaderAlias{proof-lem:confined}{D_{11}}{D_{22},D_{12},D_{1l},D_{l2},D_{4l},D_{l3},D_{il},D_{ll}}
+\ReaderSymbol{proof-lem:confined}{B}
+  {Score in the complement}{Diagonal matrix in $K$}
+  {Second argument of the bracket score with $D$. In case (2), where $\beta$ is extended complex bilinearly, it may also be $B_+$ or $\overline{B_+}$.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{C}
+  {Score of the direction}{Diagonal matrix in $K$}
+  {Score along whose field $V_C$ the bracket score $\beta(D,B;L)$ is differentiated. In case (2) it may also be $B_+$ or $\overline{B_+}$, by complex linearity.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{C_{1l}}
+  {Entry of the direction score}{Complex number}
+  {Entry of $C$ in the frame considered, with row and column given by the subscript.}
+  {}{lem:confined}
+\ReaderAlias{proof-lem:confined}{C_{1l}}{C_{2l}}
+\ReaderSymbol{proof-lem:confined}{E}
+  {Derivative of a bracket score}{Real diagonal matrix in $P$}
+  {In Step 1, the derivative of $\beta(D,B_1;L)$ along $V_{B_1}$. In Step 3, the derivative of $\beta(D,B;L)$ along $V_C$.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{E_{ii}}
+  {Entry of the derivative}{Complex number}
+  {Entry of $E$ in the frame considered, with row and column given by the subscript. Diagonal entries are real.}
+  {}{lem:confined}
+\ReaderAlias{proof-lem:confined}{E_{ii}}{E_{11},E_{22},E_{33},E_{44},E_{12}}
+\ReaderSymbol{proof-lem:confined}{x}
+  {Factor of a bracket score}{Real number}
+  {Factor in $\beta(D,B_1)=xB_1$ in case (1). It is shown to be $0$.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{\epsilon}
+  {Cube root of unity}{Complex number}
+  {Primitive cube root of unity $e^{2\pi\mathrm{i}/3}$.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{B_+}
+  {Cyclic eigenvector}{Complex diagonal $4\times4$ matrix of trace zero}
+  {Matrix $\operatorname{diag}(0,1,\epsilon,\epsilon^2)$. With its complex conjugate $\overline{B_+}$ it spans the complexification of $K$ in case (2).}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{z}
+  {Factor of a bracket score}{Complex number}
+  {Factor in $\beta(D,B_+)=zB_+$ in case (2). It is shown to be $0$.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{g_0}
+  {Fourier vector}{Unit vector in $\mathbb{C}^3$}
+  {Vector $g_j=(1,\epsilon^j,\epsilon^{2j})/\sqrt3$ for the index shown. As the last three rows, $g_1$ gives $u_3$ and $g_2$ gives $u_4$.}
+  {}{lem:confined}
+\ReaderAlias{proof-lem:confined}{g_0}{g_1,g_2,g_{l-2}}
+\ReaderSymbol{proof-lem:confined}{b_l}
+  {First matrix element of a score}{Complex number, linear in the score}
+  {Number $b_l(B)=\langle g_0,Bg_{l-2}\rangle$ for $l=3,4$, with $B$ acting on the last three rows.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{\tilde b_l}
+  {Second matrix element of a score}{Complex number, linear in the score}
+  {Number $\tilde b_l(B)=\langle g_{l-2},Bg_0\rangle$ for $l=3,4$. For real $B$ it is the complex conjugate of $b_l(B)$.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{z_l}
+  {Coefficient of a third level}{Real number}
+  {Number $(h_{12}+\Upsilon_{12l})(k_{2l}-k_{1l})$ for $l=3,4$.}
+  {}{lem:confined}
+\ReaderAlias{proof-lem:confined}{z_l}{z_3,z_4}
+\ReaderSymbol{proof-lem:confined}{i}
+  {Level index}{Integer in $\{1,2,3,4\}$}
+  {Index of a column of the frame. In Step 2 it is $1$ or $2$.}
+  {}{lem:confined}
+\ReaderSymbol{proof-lem:confined}{j}
+  {Second level index}{$3$ or $4$}
+  {Index of one of the columns $u_3,u_4$.}
+  {}{lem:confined}
+
+% lem:d-curve
+\ReaderSymbol{lem:d-curve}{B}
+  {Score in the complement}{Real diagonal matrix in $K$}
+  {Second argument of the bracket score with $D$.}
+  {}{lem:d-curve}
+\ReaderSymbol{lem:d-curve}{a_1}
+  {Triple function with the first pair, up to sign}{Real function on the $D$-curve}
+  {Common value of $-\Upsilon_{123}$ and $-\Upsilon_{124}$.}
+  {}{lem:d-curve}
+\ReaderSymbol{lem:d-curve}{a_2}
+  {Triple function with the second pair, up to sign}{Real function on the $D$-curve}
+  {Common value of $-\Upsilon_{341}$ and $-\Upsilon_{342}$.}
+  {}{lem:d-curve}
+\ReaderSymbol{lem:d-curve}{p_i}
+  {Weight on the first two rows}{Real number in $(0,1)$}
+  {Sum of the squared moduli of the first two entries of $u_i$: $p_1=\cos^2\alpha_1$, $p_2=1-p_1$, $p_3=\cos^2\alpha_2$ and $p_4=1-p_3$.}
+  {}{lem:d-curve}
+\ReaderAlias{lem:d-curve}{p_i}{p_j}
+\ReaderSymbol{lem:d-curve}{(B_1)_{ij}}
+  {Entry of a score in the complement}{Complex number}
+  {Entry of $B_1$ or $B_2$ in the split frame, with row and column given by the subscript.}
+  {}{lem:d-curve}
+\ReaderAlias{lem:d-curve}{(B_1)_{ij}}{(B_2)_{ij}}
+\ReaderSymbol{lem:d-curve}{i}
+  {Index in the first pair of columns}{$1$ or $2$}
+  {Index of one of the columns $u_1,u_2$ of the split frame.}
+  {}{lem:d-curve}
+\ReaderSymbol{lem:d-curve}{j}
+  {Index in the second pair of columns}{$3$ or $4$}
+  {Index of one of the columns $u_3,u_4$ of the split frame.}
+  {}{lem:d-curve}
+
+% proof-lem:d-curve
+\ReaderUse{proof-lem:d-curve}{lem:d-curve}{B}
+\ReaderUse{proof-lem:d-curve}{lem:d-curve}{a_1}
+\ReaderUse{proof-lem:d-curve}{lem:d-curve}{a_2}
+\ReaderUse{proof-lem:d-curve}{lem:d-curve}{p_i}
+\ReaderUse{proof-lem:d-curve}{lem:d-curve}{i}
+\ReaderUse{proof-lem:d-curve}{lem:d-curve}{j}
+\ReaderSymbol{proof-lem:d-curve}{(B_1)_{ij}}
+  {Entry of a score in the complement}{Complex number}
+  {Entry of $B_1$ in the split frame, with row and column given by the subscript.}
+  {}{lem:d-curve}
+\ReaderAlias{proof-lem:d-curve}{(B_1)_{ij}}{(B_1)_{i^*j},(B_1)_{ij^*}}
+\ReaderSymbol{proof-lem:d-curve}{i^*}
+  {Partner in the first pair}{$1$ or $2$}
+  {The element of $\{1,2\}$ different from $i$.}
+  {}{lem:d-curve}
+\ReaderSymbol{proof-lem:d-curve}{j^*}
+  {Partner in the second pair}{$3$ or $4$}
+  {The element of $\{3,4\}$ different from $j$.}
+  {}{lem:d-curve}
+\ReaderSymbol{proof-lem:d-curve}{a}
+  {Common value of two numbers}{Real number}
+  {Value of $a_1$ and $a_2$ where both brackets $\beta(D,B_1)$ and $\beta(D,B_2)$ vanish.}
+  {}{lem:d-curve}
+
+% proof-lem:symmetric-centers
+\ReaderSymbol{proof-lem:symmetric-centers}{t}
+  {Parameter of the D-curve}{Real number near $0$}
+  {Time along the flow of $D$, with the state $L$ at $t=0$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{B}
+  {Score with a nonzero bracket}{Real diagonal matrix in $K$}
+  {Fixed score for which $\beta(D,B)$ is not zero at the point of the $D$-curve considered.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{E}
+  {Value of the bracket score}{Real diagonal matrix in $K$}
+  {Value $xB_1+yB_2$ of $\beta(D,B)$ at a point of the $D$-curve, where it is not zero. In the last case it is normalized by $x^2+y^2=1$, and its limit as $t\to0$ is taken along a sequence.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{\dot E}
+  {Derivative of the bracket score}{Real diagonal matrix in $P$}
+  {Derivative of the function $\beta(D,B;\cdot)$ on $N$ along $V_C$, at the point where its value is $E$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{\dot E_{ii}}
+  {Diagonal entry of the derivative}{Real number}
+  {Diagonal entry of $\dot E$ in the split frame, equal to $\tau D_{ii}$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{\tau}
+  {Component along the symmetric score}{Real number}
+  {Number with $\dot E_{ii}=\tau D_{ii}$ for all $i$, that is, the coefficient of $D$ in $\dot E$ for the decomposition $P=\mathbb{R}D\oplus K$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{C}
+  {Score of the direction}{Real diagonal matrix in $K$}
+  {Arbitrary score $\tilde xB_1+\tilde yB_2$, along whose field $V_C$ the bracket score is differentiated.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{E_{ij}}
+  {Entry of the bracket score}{Complex number}
+  {Entry of $E$ in the split frame, with row and column given by the subscript.}
+  {}{lem:symmetric-centers}
+\ReaderAlias{proof-lem:symmetric-centers}{E_{ij}}{E_{13},E_{14},E_{23},E_{24}}
+\ReaderSymbol{proof-lem:symmetric-centers}{C_{ij}}
+  {Entry of the direction score}{Complex number}
+  {Entry of $C$ in the split frame, with row and column given by the subscript.}
+  {}{lem:symmetric-centers}
+\ReaderAlias{proof-lem:symmetric-centers}{C_{ij}}{C_{13},C_{14},C_{23},C_{24}}
+\ReaderSymbol{proof-lem:symmetric-centers}{\Theta_{ij}}
+  {Real product of two entries}{Real number}
+  {Number $\operatorname{Re}(E_{ij}\overline{C_{ij}})$ for $i\in\{1,2\}$ and $j\in\{3,4\}$.}
+  {}{lem:symmetric-centers}
+\ReaderAlias{proof-lem:symmetric-centers}{\Theta_{ij}}{\Theta_{13},\Theta_{14},\Theta_{23},\Theta_{24}}
+\ReaderSymbol{proof-lem:symmetric-centers}{x}
+  {First coefficient}{Real number}
+  {Coefficient of $B_1$ in $E=xB_1+yB_2$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{y}
+  {Second coefficient}{Real number}
+  {Coefficient of $B_2$ in $E=xB_1+yB_2$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{\tilde x}
+  {First coefficient of the direction}{Real number}
+  {Coefficient of $B_1$ in $C=\tilde xB_1+\tilde yB_2$, which can be chosen freely.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{\tilde y}
+  {Second coefficient of the direction}{Real number}
+  {Coefficient of $B_2$ in $C=\tilde xB_1+\tilde yB_2$, which can be chosen freely.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{x_0}
+  {Limit of the first coefficient}{Real number}
+  {Limit of $x$ along the chosen sequence $t\to0$, with $x_0^2+y_0^2=1$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{y_0}
+  {Limit of the second coefficient}{Real number}
+  {Limit of $y$ along the chosen sequence $t\to0$, with $x_0^2+y_0^2=1$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{x_1}
+  {Factor of the first bracket}{Real number}
+  {Factor in $\beta(D,B_1)=x_1B_1$ when $\zeta$ is not real.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{x_2}
+  {Factor of the second bracket}{Real number}
+  {Factor in $\beta(D,B_2)=x_2B_2$ when $\zeta$ is not real. It is shown to equal $x_1$.}
+  {}{lem:symmetric-centers}
+\ReaderUse{proof-lem:symmetric-centers}{lem:d-curve}{a_1}
+\ReaderUse{proof-lem:symmetric-centers}{lem:d-curve}{a_2}
+\ReaderSymbol{proof-lem:symmetric-centers}{p_1}
+  {Weight on the first two rows}{Real number in $[0,1]$}
+  {Sum of the squared moduli of the first two entries of $u_1$ or $u_3$: $p_1=\cos^2\alpha_1$ and $p_3=\cos^2\alpha_2$.}
+  {}{lem:symmetric-centers}
+\ReaderAlias{proof-lem:symmetric-centers}{p_1}{p_3}
+\ReaderSymbol{proof-lem:symmetric-centers}{\delta}
+  {Mixed term}{Real number}
+  {Number $\frac14(x\tilde y+\tilde xy)\operatorname{Re}\zeta\,\sin(2\alpha_1)\sin(2\alpha_2)$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{H}
+  {Reflection of a two-level state}{Hermitian unitary $4\times4$ matrix}
+  {Matrix of which $L$ is a multiple when both eigenprojectors have rank two. It satisfies $H^2=I$ and has zero diagonal.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{H_{12}}
+  {Entry of the reflection}{Positive real number}
+  {Entry of $H$ in row $1$ and column $2$ of the standard basis, nonzero after a permutation of the rows and made positive by a choice of phases.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{\eta}
+  {Modulus of an entry of the reflection}{Real number in $(0,1)$}
+  {Number $H_{12}$. At $L$ the split frame has $c_1=\eta$ and $c_2=-\eta$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{\sigma}
+  {Exchange matrix}{Real symmetric $2\times2$ matrix}
+  {Matrix with zero diagonal and off-diagonal entries $1$. Its eigenvectors are $e_+$ and $e_-$, with eigenvalues $1$ and $-1$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{W}
+  {Off-diagonal block, normalized}{Unitary $2\times2$ matrix}
+  {Matrix for which $\sqrt{1-\eta^2}\,W$ is the upper right block of $H$. It commutes with $\sigma$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{w_1}
+  {Eigenvalue of the off-diagonal block}{Complex number of modulus one}
+  {Eigenvalue of $W$: $w_1$ for the eigenvector $e_+$ and $w_2$ for $e_-$.}
+  {}{lem:symmetric-centers}
+\ReaderAlias{proof-lem:symmetric-centers}{w_1}{w_2}
+\ReaderSymbol{proof-lem:symmetric-centers}{r}
+  {Gap of a two-level state}{Nonzero real number}
+  {Difference $s_1-s_2$ of the two eigenvalues of $L$, at $t=0$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{O}
+  {Order symbol}{Asymptotic notation}
+  {Remainder bounded by a constant times the expression in brackets as $t\to0$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{k_{ij}}
+  {Reciprocal gap function at two levels}{Nonzero real number}
+  {Value $k(s_i-s_j)$ for the levels in the subscript, at the point of the $D$-curve considered. After a limit $t\to0$ in the part on uniform frames, the value at $L$.}
+  {}{lem:symmetric-centers}
+\ReaderAlias{proof-lem:symmetric-centers}{k_{ij}}{k_{12},k_{34},k_{13},k_{14},k_{23},k_{24},k_{32}}
+\ReaderSymbol{proof-lem:symmetric-centers}{\kappa_1}
+  {Sum for the first level}{Real number}
+  {Value of $k_{13}+k_{14}$ at $L$.}
+  {}{lem:symmetric-centers}
+\ReaderSymbol{proof-lem:symmetric-centers}{\kappa_3}
+  {Sum for the third level}{Real number}
+  {Value of $k_{13}+k_{23}$ at $L$.}
+  {}{lem:symmetric-centers}
+
+% lem:moving-center
+\ReaderSymbol{lem:moving-center}{t}
+  {Curve parameter}{Real number near $0$}
+  {Parameter of the curve $\omega_t$ of spectral centers.}
+  {}{lem:moving-center}
+\ReaderSymbol{lem:moving-center}{\omega_0}
+  {Initial point of the curve}{State in $\Lambda$}
+  {Point of the curve $\omega_t$ at $t=0$, equal to the given spectral center $\omega$.}
+  {}{lem:moving-center}
+\ReaderSymbol{lem:moving-center}{C}
+  {Score of the initial velocity}{Real diagonal matrix in $P$}
+  {Score $\operatorname{diag}(\delta_1,\ldots,\delta_4)$ for which $V_C$ is the velocity of $\omega_t$ at $t=0$.}
+  {}{lem:moving-center}
+\ReaderSymbol{lem:moving-center}{\delta_r}
+  {Diagonal entry of the velocity score}{Real number}
+  {Diagonal entry of $C$ in the row given by the subscript. The four entries sum to $0$.}
+  {}{lem:moving-center}
+\ReaderAlias{lem:moving-center}{\delta_r}{\delta_1,\delta_4}
+
+% proof-lem:moving-center
+\ReaderUse{proof-lem:moving-center}{lem:moving-center}{t}
+\ReaderSymbol{proof-lem:moving-center}{\psi}
+  {Spectral function}{Real-analytic function on $\Lambda$ near $\omega$}
+  {Function $\operatorname{Tr}\Phi(L)$ of the state. It has a critical point with positive definite Hessian at $\omega$.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{C}
+  {Score of a direction}{Real diagonal matrix in $P$}
+  {First score in the Hessian $V_CV_A\psi$. In the proof of (3), the score for which $V_C$ is the velocity of $\omega_t$ at $t=0$.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{C_{ij}}
+  {Entry of the direction score}{Complex number}
+  {Entry of $C$ in an eigenbasis of $L_\omega$. The subscript gives row and column.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{\delta_r}
+  {Diagonal entry of the velocity score}{Real number}
+  {Diagonal entry of $C$ in the row given by the subscript.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{d_r}
+  {Diagonal entry of a score}{Real number}
+  {Diagonal entry of $A\in P$ in the row given by the subscript.}
+  {}{lem:moving-center}
+\ReaderUse{proof-lem:moving-center}{sec:two-gap}{g}
+\ReaderSymbol{proof-lem:moving-center}{\sigma_i}
+  {Mean of a cluster of eigenvalues}{Real-analytic function on $\Lambda$ near $\omega$}
+  {Mean of the $m_i$ eigenvalues of $L$ close to $\ell_i$.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{\sigma}
+  {Map of the cluster means}{Real-analytic map from $\Lambda$ near $\omega$ to $\mathbb{R}^m$}
+  {Map with components $\sigma_i$. Its rank at $\omega$ is shown to be at most one.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{((\Pi_i)_{rr})_r}
+  {Diagonal of an eigenprojector}{Vector in $\mathbb{R}^4$}
+  {Vector of the diagonal entries of $\Pi_i$ in the standard basis, with $r$ running over the rows.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{d}
+  {Differential}{Differential}
+  {Differential of the function that follows, on $\Lambda$.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{\varphi}
+  {Perturbation of the test function}{Real polynomial}
+  {Polynomial with $\sum_i\varphi'(\ell_i)\mu_i\ne0$.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{\varphi'}
+  {Derivative of the perturbation}{Real polynomial}
+  {First derivative of $\varphi$.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{\Phi_t}
+  {Perturbed test function}{Real-analytic function on an open interval}
+  {Function $\Phi+t\varphi$. The critical point of $\operatorname{Tr}\Phi_t(L)$ near $\omega$ is $\omega_t$.}
+  {}{lem:moving-center}
+\ReaderSymbol{proof-lem:moving-center}{L_{\omega_t}}
+  {Log coordinate of a point of the curve}{Matrix in $\mathrm{Herm}_0(4)$}
+  {Traceless part of $\log\omega_t$.}
+  {}{lem:moving-center}
+
+% proof-prop:uniform-centers
+\ReaderSymbol{proof-prop:uniform-centers}{x}
+  {First coefficient}{Complex number}
+  {Coefficient of $u_2$ in a combination $xu_2+yu_4$ with entries of modulus $\frac12$.}
+  {}{prop:uniform-centers}
+\ReaderSymbol{proof-prop:uniform-centers}{y}
+  {Second coefficient}{Complex number}
+  {Coefficient of $u_4$ in a combination $xu_2+yu_4$ with entries of modulus $\frac12$.}
+  {}{prop:uniform-centers}
+
+% proof-thm:four-levels
+\ReaderSymbol{proof-thm:four-levels}{\mathcal{S}_4}
+  {Faithful state manifold in dimension four}{Real-analytic manifold}
+  {Manifold of positive definite Hermitian $4\times4$ matrices with trace one.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{t}
+  {Curve parameter}{Real number near $0$}
+  {Parameter of the curve $\omega_t$ of spectral centers.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{v}
+  {Row vector, or its linear form}{Vector in $\mathbb{R}^4$ with entries of sum $0$, or linear form on $P$}
+  {Nonzero vector with $(\Pi_i)_{rr}=\frac{m_i}4+v_r\mu_i$ at the spectral center considered. With a score as argument, the form $v(A)=\sum_rv_rd_r$, for which $\operatorname{Tr}(\Pi_iA)=\mu_iv(A)$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{d_r}
+  {Diagonal entry of a score}{Real number}
+  {Diagonal entry of $A\in P$ in the row given by the subscript.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{d_r}{d_1,d_4}
+\ReaderSymbol{proof-thm:four-levels}{i}
+  {Level index, or number of rows}{Positive integer}
+  {Index of an eigenvalue of the spectral center. In remark (a), the number of rows of a zero block, from $1$ to $3$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{s}
+  {Second row index}{Integer in $\{1,2,3,4\}$}
+  {Index of a row of the standard basis.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{C}
+  {Score of the velocity}{Real diagonal matrix in $P$}
+  {Score for which $V_C$ is the velocity of the curve of spectral centers at $\omega_t$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{u_j}
+  {Eigenvector}{Unit vector in $\mathbb{C}^4$}
+  {Column of the eigenframe $U$ for the level with the given index, when the spectrum is simple.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{u_j}{u_p,u_q}
+\ReaderSymbol{proof-thm:four-levels}{U_{rp}}
+  {Eigenframe entry}{Complex number}
+  {Entry of the eigenframe $U$ in the row given by the first subscript and the column, or level, given by the second.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{U_{rp}}{U_{rq},U_{sp},U_{sq}}
+\ReaderSymbol{proof-thm:four-levels}{l'}
+  {Fourth level}{Integer in $\{1,2,3,4\}$}
+  {Index of the level different from $p$, $q$ and $l$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{w_l}
+  {Weight of a third level}{Real number}
+  {Number $-(h_{pq}+\Upsilon_{pql})/k_{pq}$ for the fixed pair $p,q$ and the third level in the subscript. It is the weight of that level in the bracket score entry $\beta_{pq}$.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{w_l}{w_{l'},w_j}
+\ReaderSymbol{proof-thm:four-levels}{\Pi_i}
+  {Eigenprojector}{Orthogonal projector}
+  {Projector onto the eigenspace of the spectral center for the level with the given index. In the case of three distinct eigenvalues, $\Pi_1$ belongs to the double eigenvalue $z_1$ and has rank two.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{\Pi_i}{\Pi_1,\Pi_l,\Pi_{l'}}
+\ReaderSymbol{proof-thm:four-levels}{X}
+  {Weighted sum of projectors}{Hermitian $4\times4$ matrix}
+  {Matrix $w_l\Pi_l+w_{l'}\Pi_{l'}$ for the fixed pair $p,q$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{X_{rs}}
+  {Entry of the weighted sum}{Complex number}
+  {Entry of $X$ in the standard basis. The subscript gives row and column.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{X_{rs}}{X_{sr}}
+\ReaderSymbol{proof-thm:four-levels}{E_{rr}}
+  {Diagonal matrix unit}{Real diagonal $4\times4$ matrix}
+  {Matrix with $1$ in the diagonal entry given by the subscript and $0$ elsewhere, taken modulo $I$ as a score in $P$.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{E_{rr}}{E_{ss}}
+\ReaderSymbol{proof-thm:four-levels}{e_r}
+  {Standard basis vector}{Vector in $\mathbb{C}^4$}
+  {Vector with $1$ in the row given by the subscript and $0$ elsewhere.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{a}
+  {Common value of the triple function, up to sign}{Real number}
+  {With four distinct eigenvalues, the number for which $\Upsilon=-a$ on all triples of levels. With three distinct eigenvalues, $a=-\Upsilon[z_1,z_2,z_3]$. It depends on the spectral center.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{x_i}
+  {Reciprocal gap to the fourth level}{Nonzero real number}
+  {Number $k_{i4}$ for the index $i\le3$ shown. The three numbers are distinct.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{x_i}{x_j}
+\ReaderSymbol{proof-thm:four-levels}{\xi}
+  {Proportionality constant}{Complex number}
+  {Constant with $\overline{U_{rp}}U_{rq}=\xi v_r$ for all rows $r$. With three distinct eigenvalues, the constant with $\overline{u_r}y_r=\xi v_r$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{\xi'}
+  {Common direction of projected basis vectors}{Vector in the range of $\Pi_1$}
+  {Vector with $\Pi_1e_r\,y_r=\overline{y_r}u_r\,\xi'$ for all rows $r$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{z_i}
+  {Distinct eigenvalue}{Real number}
+  {Eigenvalue of $L$ at a spectral center with three distinct eigenvalues. $z_1$ is the double one, and $z_2$, $z_3$ are the simple ones, in any order of size.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{z_i}{z_j,z_1,z_2,z_3}
+\ReaderSymbol{proof-thm:four-levels}{\hat h_{ij}}
+  {Curvature function at two distinct eigenvalues}{Real number}
+  {Value $h(z_i-z_j)$, with the distinct eigenvalues given by the subscript.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{\hat h_{ij}}{\hat h_{12},\hat h_{13},\hat h_{23}}
+\ReaderSymbol{proof-thm:four-levels}{u}
+  {First simple eigenvector}{Unit vector in $\mathbb{C}^4$}
+  {Eigenvector of $L$ for the simple eigenvalue $z_2$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{u_r}
+  {Entry of the first simple eigenvector}{Complex number}
+  {Entry of $u$ in the row given by the subscript.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{u_r}{u_s}
+\ReaderSymbol{proof-thm:four-levels}{y}
+  {Second simple eigenvector}{Unit vector in $\mathbb{C}^4$}
+  {Eigenvector of $L$ for the simple eigenvalue $z_3$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{y_r}
+  {Entry of the second simple eigenvector}{Complex number}
+  {Entry of $y$ in the row given by the subscript.}
+  {}{thm:four-levels}
+\ReaderAlias{proof-thm:four-levels}{y_r}{y_s}
+\ReaderSymbol{proof-thm:four-levels}{R}
+  {Zero rows of an eigenvector}{Set of two rows}
+  {Set $\{r:y_r=0\}$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{R'}
+  {Support of an eigenvector}{Set of two rows}
+  {Complement of $R$, the set of rows $r$ with $y_r\ne0$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{u_3}
+  {Eigenvector supported on two rows}{Unit vector in $\mathbb{C}^4$}
+  {Vector in the range of $\Pi_1$ that is supported on $R$. It is the third column of the frame $(u_1,u,u_3,y)$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{u_1}
+  {Second eigenvector for the double eigenvalue}{Unit vector in $\mathbb{C}^4$}
+  {Vector in the range of $\Pi_1$ orthogonal to $u_3$, equal to $\cos\alpha\,\tilde e+\sin\alpha\,\tilde y$. In the last paragraph, where $u$ and $y$ are the columns $u_1,u_2$, the first column of the frame.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{\alpha}
+  {Angle of the frame}{Real number}
+  {Angle in $u_1=\cos\alpha\,\tilde e+\sin\alpha\,\tilde y$ and $u=-\sin\alpha\,\tilde e+\cos\alpha\,\tilde y$, with $\sin2\alpha\ne0$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{\tilde e}
+  {Complementary vector on the zero rows}{Unit vector in $\mathbb{C}^4$}
+  {Vector supported on $R$ and orthogonal to $u_3$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{\tilde y}
+  {Complementary vector on the support}{Unit vector in $\mathbb{C}^4$}
+  {Vector supported on $R'$ and orthogonal to $y$.}
+  {}{thm:four-levels}
+\ReaderSymbol{proof-thm:four-levels}{\tilde y_r}
+  {Entry of the complementary vector}{Complex number}
+  {Entry of $\tilde y$ in the row given by the subscript. For $r\in R'$, $|\tilde y_r|^2=1-|y_r|^2$.}
+  {}{thm:four-levels}
 
 % sec:noncommuting
 \ReaderUse{sec:noncommuting}{sec:intro}{n}

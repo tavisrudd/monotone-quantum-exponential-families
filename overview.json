@@ -24,8 +24,12 @@
       "Outside the power family, if the integral of f(t)/t at zero diverges, diagonal scores integrate exactly at states whose coherence graph has components of at most two vertices."
     ],
     [
+      "thm:four-levels",
+      "In dimension four the same holds for every metric outside the power family, with no further condition."
+    ],
+    [
       "thm:monotone-triple",
-      "The same holds in every dimension when a function of three levels built from the metric is strictly monotone, as for the harmonic and geometric means and all their mixtures."
+      "It also holds in every dimension when a function of three levels built from the metric is strictly monotone, as for the harmonic and geometric means and all their mixtures."
     ],
     [
       "thm:sinh-classification",
