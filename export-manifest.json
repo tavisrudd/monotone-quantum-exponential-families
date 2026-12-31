@@ -1,6 +1,6 @@
 {
-  "content_sha256": "6c34f0380d30dac9b03b30869ed1ddc0d0a4b0762be85c843fec592cfa5cec4d",
-  "excluded_path_count": 1,
+  "content_sha256": "08ff4ff15d9805962b4034cc0d4b14d79f7aa93011a8eeefbbbde37125255f3b",
+  "excluded_path_count": 2,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
   "files": [
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "a51dbcba159707d5b33f9f33ffb48bafcdac9aa5c2f467fecb878a3df5651633",
+      "sha256": "ee18947dddc27b211ec22a7b4ffc972b9d1c0c307138841cc1af8efeef35b605",
       "source_blob": null
     },
     {
@@ -144,15 +144,6 @@
       "role": "manuscript-source",
       "sha256": "4f43baf6581ea30075e343a3bafb6328b751c1ca16d27b322fb1e81a150cabc6",
       "source_blob": "c796ff84e2b0987f81e6293b1f1af315dfecd30e"
-    },
-    {
-      "bytes": 2001561,
-      "mode": "100644",
-      "path": "reader-review.json",
-      "rewrites": [],
-      "role": "verification",
-      "sha256": "9e4c6fcced1db6ee3efa14d72fa1cf82e0dbc1f3c1bf7f6cd997536235876721",
-      "source_blob": "bd119ac927a14670dafdd6332b296f85a7d4e940"
     },
     {
       "bytes": 8593,
