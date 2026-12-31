@@ -35,28 +35,23 @@ pdfkeywords={quantum information geometry, monotone metrics, quantum exponential
 \begin{abstract}
 Nagaoka's problem asks which spaces $P$ of Hermitian scores generate an
 autoparallel quantum exponential family through a given faithful state, for a
-Petz monotone metric $g_f$. We find the obstruction in closed form and use it
-to solve the problem for broad classes of metrics and scores. In logarithmic
-coordinates, the Lie bracket of any two expectation gradients measures how far
-one function, $b(r)=(e^r-1)/f(e^r)$, is from being additive. For two-level
-systems the defect is harmless, and every score space integrates at every
-state. In dimension three, one commuting plane of scores at one explicit state
-already decides whether $f$ belongs to the power family $f_q$, $0\le q\le 1$,
-which contains the Bogoliubov--Kubo--Mori, Wigner--Yanase and SLD metrics. For
-this family we determine all pairs of state and score space that integrate.
-For every metric with $f(0^+)>0$, a single family through a single state
-forces $P$ to be a Lie triple system. Conversely, every Lie triple system
-generates the family $\{e^A/\operatorname{Tr}\,e^A:A\in P\}$ for all Petz
-metrics at once. Outside the power family, the space of all diagonal scores
-integrates exactly at the states whose coherence graph has components of at
-most two vertices. This holds for every such metric in dimension three, and in
-every dimension when $\int_0^1 f(t)\,dt/t$ diverges or $f$ is the harmonic or
-geometric mean. For every metric and score space, a local family extends to a
-unique maximal one with global expectation coordinates. Failure to integrate
-can be arbitrarily hard to detect, since at one fixed state the first bracket
-that reveals it can have any prescribed length at least two, depending on the
-metric. It is also a resource: for $0<q\le 1$ and $n\ge 3$, the gradient flows
-of two generic observables connect any two faithful states.
+Petz monotone metric $g_f$. We determine all pairs of state and score space with
+this property for the power family of metrics, which contains the
+Bogoliubov--Kubo--Mori, Wigner--Yanase and SLD metrics, and for the harmonic
+and geometric means. One commuting plane of scores at one explicit qutrit state
+already decides whether a metric belongs to the power family. For every metric with
+$f(0^+)>0$, a single family through a single state forces $P$ to be a Lie triple
+system, and every Lie triple system generates the family
+$\{e^A/\operatorname{Tr}\,e^A:A\in P\}$ for all Petz metrics at once. For the
+harmonic mean, where $f(0^+)=0$, other score spaces generate families too. Outside the power family, the space of all
+diagonal scores integrates exactly at the states whose coherence graph has
+components of at most two vertices. We prove this for every such metric in
+dimension three. In every dimension we prove it when $\int_0^1 f(t)\,dt/t$ diverges, and for
+the harmonic and geometric means and all their mixtures, through a monotonicity condition on $f$. For every
+metric and score space, a local family extends to a unique maximal one with
+global expectation coordinates. The common mechanism is an explicit formula: in logarithmic
+coordinates, the Lie bracket of two expectation gradients measures how far
+$b(r)=(e^r-1)/f(e^r)$ is from being additive.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -109,7 +104,8 @@ both extended continuously at $t=1$, where $f_0$ is the
 Bogoliubov--Kubo--Mori (BKM) metric~\cite{Petz96,Hasegawa97}, $f_{1/2}$ is the
 Wigner--Yanase metric~\cite{Hasegawa93,PS96}, and $f_1(t)=(t+1)/2$ is the
 symmetric logarithmic derivative (SLD) metric~\cite{Helstrom76,Holevo82}.
-Admissibility of $f_q$ for $0<q\le 1$ is established in~\cite[Proposition~2]{CDN22}.
+By~\cite[Proposition~2]{CDN22}, $f_q$ is admissible for $0<q\le1$, and in every finite dimension the fields $F_A$ of this metric,
+together with the unitary fields, integrate to the transitive action $\rho\mapsto(g\rho^qg^*)^{1/q}/\operatorname{Tr}[(g\rho^qg^*)^{1/q}]$ of $GL(n,\mathbb{C})$.
 We call $\{f_q:0\le q\le1\}$ the \emph{power family}, with BKM as its endpoint $q=0$.
 
 \paragraph{The mechanism.}
@@ -148,7 +144,7 @@ four conditions are equivalent:
 \item for some (equivalently, every) $n\ge 2$, the real Lie algebra generated
       by all expectation gradients $\{F_A : A\in\mathrm{Herm}_0(n)\}$ is
       finite dimensional;
-\item in dimension $n=3$, the commuting score plane $P=\mathrm{span}\{E_{11},E_{22}\}$
+\item in dimension $n=3$, the commuting score plane $P=\mathrm{span}\{E_{11},E_{22}\}$ of all diagonal scores modulo scalars
       admits a local integral surface through the single state
       \begin{equation}\label{eq:witness-state}
        \rho_* = \frac{1}{7} U\,\mathrm{diag}(4,2,1)\,U^*,
@@ -204,8 +200,8 @@ in~\cite[Remark~3.9]{NF26} under standing global-chart conventions
 (\cite[Remark~1.4]{NF26}), and abstract radial inversion criteria appear
 in~\cite{GZ94,delHoyo}. Theorem~\ref{thm:global-det-retraction} needs no
 global-chart hypothesis. It combines the quantum determinant identity
-$d\log\det(\rho)[X_v]=-n\,u^T G^{-1}v$ with inward compactness in
-$\mathcal{S}_n$. Example~\ref{ex:affine-separation} shows that local rank and
+$d\log\det(\rho)[F_A(\rho)]=-n\operatorname{Tr}(\rho A)$ with the compactness of trajectories along which the determinant
+increases. Example~\ref{ex:affine-separation} shows that local rank and
 global involutivity alone cannot force global injectivity even on a convex
 affine domain.
 
@@ -239,9 +235,10 @@ contradiction (Figure~\ref{fig:coherence-graphs}).
 In dimension $n\ge4$ the same dichotomy holds for a large class of metrics. If
 $\int_0^1f(t)\,dt/t=\infty$, in particular if $f(0^+)>0$, then outside the power family
 $F_P$ integrates at $\rho$ exactly when every component of $\Gamma(\rho)$ has at most two
-vertices (Theorem~\ref{thm:matching-converse}). The same holds, by a different
-argument, for the one-parameter family~\eqref{eq:sinh-family}, which contains the harmonic and
-geometric means and tends to BKM (Theorem~\ref{thm:sinh-family}). For every metric, such states carry global
+vertices (Theorem~\ref{thm:matching-converse}). The harmonic and geometric means have convergent
+integrals. For them, and for all their mixtures, the same holds because a function $\Upsilon(x,y)$ of three levels,
+built from $b$, is strictly monotone in one gap (Theorem~\ref{thm:monotone-triple}). The proof works at the center $c(\rho)$ of the leaf, where all brackets vanish (Proposition~\ref{prop:center-bracket}). For every metric, states whose
+components have at most two vertices carry global
 leaves with explicit convex expectation regions (Theorem~\ref{thm:matching-leaves}). The
 nonexistence can be hard to see locally: at one fixed state, the first iterated bracket that
 detects it can have any length at least two (Proposition~\ref{prop:all-delays}).
@@ -252,7 +249,11 @@ family $\{e^A/\operatorname{Tr}e^A:A\in P\}$ is a leaf for every Petz metric
 (Corollary~\ref{cor:universal-leaves}). Conversely, if $f(0^+)>0$ and $F_P$ has a leaf
 through even one faithful state, then $P$ is a Lie triple system
 (Theorem~\ref{thm:lie-triple}). For the power family Theorem~\ref{thm:power-classification}
-determines all pairs $(\rho,P)$ that integrate.
+determines all pairs $(\rho,P)$ that integrate. Theorem~\ref{thm:sinh-classification} does the same for
+the family~\eqref{eq:sinh-family}, which contains the harmonic and geometric means and has $f(0^+)=0$. There the Lie
+triple condition applies to a transform of $P$ that depends on the state. For the harmonic mean, the mixtures of
+three independent pure states form a leaf whose score space need not be a Lie triple system
+(Example~\ref{ex:non-lie-triple}).
 
 \paragraph{Classical context and related literature.}
 In classical information geometry, Chentsov's theorem~\cite{Chentsov82}
@@ -278,23 +279,24 @@ $\nabla^{(f)}$-autoparallelity becomes a Frobenius integrability and Sussmann
 orbit-foliation problem for the distribution $F_P$~\cite{Sussmann73}. Recent
 work has approached this problem from two directions: Ciaglia and
 Di~Nocera~\cite{CDN21,CDN22} and Ciaglia, Di~Cosmo, Di~Nocera, and
-Vitale~\cite{CDCDNV23} introduced the power family~\eqref{eq:power-family} and
-characterized it on qubits via transitive Lie group actions and $G$-dual
+Vitale~\cite{CDCDNV23} introduced the power family~\eqref{eq:power-family}, found the group action behind it in
+every finite dimension, and characterized the family on qubits by such actions and by $G$-dual
 teleparallel connections, while Nagaoka and
 Fujiwara~\cite{NF26} analyzed $\nabla^{(f)}$-autoparallelity in quantum
 estimation theory, establishing the SLD every-state criterion and motivating
 the general classification problem recorded in~\cite{SM25}.
 The present results remove global-chart
-hypotheses through the retraction $c$, extend the group-action characterization from
+hypotheses through the retraction $c$, extend the converse, that only the power family and BKM have finite-dimensional Lie closure, from
 qubits to every $n$ and to a single commuting qutrit leaf, and reduce the pointwise
-question to the coherence graph of the state or the algebra of the scores.
+question to the coherence graph of the state or the algebra of the scores. To our knowledge, no pointwise
+classification of this kind was known in dimension $n\ge4$ for metrics with $f(0^+)=0$ other than BKM.
 
 \paragraph{Organization.}
 Section~\ref{sec:two-gap} develops the log coordinates and the bracket score, with the
 qubit as model case. Section~\ref{sec:global} proves the retraction theorem and
 Section~\ref{sec:witness} the classification of metrics. Sections~\ref{sec:qutrit}
 and~\ref{sec:higher-n} treat diagonal scores, and Section~\ref{sec:noncommuting} treats
-noncommuting ones and the power family. Section~\ref{sec:further} collects refinements that
+noncommuting ones, first for all metrics and then completely for the power family and the harmonic and geometric means. Appendix~\ref{sec:further} collects refinements that
 the main theorems do not use: exact detection lengths, holonomy, controllability and
 control cost, expectation coverage, exponent rigidity and a Kubo--Ando boundary formula.
 
@@ -409,8 +411,8 @@ Since $g(\operatorname{ad}_L)$ is self-adjoint and fixes functions of $L$,
 $\operatorname{Tr}(\Psi'(L)\,g(\operatorname{ad}_L)A)=\operatorname{Tr}(\Psi'(L)A)$,
 which is (2). Taking $\Psi=\exp$ gives (1), because
 $\log\det\rho=-n\log\operatorname{Tr}e^L$. For (3), use an eigenbasis of $L$ adapted
-to the blocks. The formula for $Z_c'$ is Lemma~\ref{lem:log-velocity} on block $c$,
-and $F_{P_c}$ has constant rank $\dim P_c$. In the direct-sum case the
+to the blocks. The formula for $Z_c'$ is Lemma~\ref{lem:log-velocity} on block $c$. It depends on $Z_c$ and $A_c^0$ only, so $\rho\mapsto\sigma_c$ maps the field $F_A$ to
+$F_{A_c^0}$. On a leaf its differential therefore has image $F_{P_c}$, of constant rank $\dim P_c$, and by the constant rank theorem the image is locally a leaf of $F_{P_c}$. In the direct-sum case the
 fields $\tau_c'=a_c$ are constant and independent of the block fields. For fixed
 $Z_c$, the $\tau_c$ modulo a common shift determine the block masses, and all masses occur.
 \end{proof}
@@ -434,7 +436,8 @@ for $r\ne0$
  \gamma(r-y,y)=\chi(r)-\tfrac12b(r)h'(r)\,y+O(y^2)\qquad(y\to0).
 \end{equation}
 In particular $\beta$ has zero diagonal, and $F_P$ is involutive on an open set if
-and only if $\beta(A,B;L)\in P$ there for all $A,B\in P$.
+and only if $\beta(A,B;L)\in P$ there for all $A,B\in P$. Likewise $\beta(A,B;L)\in P$ at every point $L$ of an integral
+manifold of $F_P$.
 \end{lemma}
 
 We call $\beta=\beta(A,B;L)$ the \emph{bracket score} of $A$ and $B$ at $L$. It is
@@ -462,8 +465,8 @@ $\gamma(x,-x)=0$. The expansion~\eqref{eq:gamma-expansion} follows from
 \[
  b(r-y)+b(y)-b(r)=(1-b'(r))y+\tfrac12b''(r)y^2+O(y^3)
 \]
-and $b^3h'=-bb''-2b'(1-b')$. The last sentence holds because
-$g(\operatorname{ad}_L)$ is invertible.
+and $b^3h'=-bb''-2b'(1-b')$. The last two sentences hold because
+$g(\operatorname{ad}_L)$ is invertible and brackets of fields tangent to a submanifold are tangent to it.
 \end{proof}
 
 \begin{corollary}[Two eigenvalues and commuting scores]\label{cor:bracket-cases}
@@ -486,6 +489,25 @@ $j$, so $\gamma=\chi(\pm r)$ with $\chi$ odd, and within one eigenspace
 $\gamma(0,0)=\gamma(x,-x)=0$. In (2) the terms $l=i,j$ carry $\chi(s_i-s_j)$, and the
 unweighted minors sum to $[A,B]_{ij}=0$.
 \end{proof}
+
+For commuting scores the weights in~\eqref{eq:commuting-bracket} compare two values of one function of three levels. For
+$x,y>0$ put
+\begin{equation}\label{eq:triple-function}
+ \Upsilon(x,y)=k(x)k(y)-k(x+y)\bigl(k(x)+k(y)\bigr),
+ \qquad \Upsilon(x,0)=-h(x).
+\end{equation}
+As $k$ is odd, $\Upsilon(x,y)=k(x)k(y)+k(y)k(z)+k(z)k(x)$ with $z=-(x+y)$. So $\Upsilon$ depends only on the set of three
+levels with consecutive gaps $x$ and $y$. By~\eqref{eq:gamma-kernel}, $\gamma(x,y)=-\Upsilon(x,y)/k(x+y)$, and
+$\Upsilon$ is continuous at $y=0$. Write $\Upsilon[s,s',s'']$ for the value at three levels, in any order. For $x=s_p-s_q>0$ and any third level $s_l$,
+\begin{equation}\label{eq:weight-triple}
+ \gamma(s_p-s_l,s_l-s_q)-\chi(s_p-s_q)=\frac{\Upsilon(x,0)-\Upsilon[s_p,s_q,s_l]}{k(x)} ,
+\end{equation}
+and $\Upsilon[s_p,s_q,s_l]=\Upsilon(x,y)$ if $s_l$ lies outside the interval $[s_q,s_p]$ at distance $y>0$ from it.
+We say that $f$ has a \emph{strictly monotone triple function} if $y\mapsto\Upsilon(x,y)$ is strictly monotone on
+$[0,\infty)$ for every $x>0$. Such an $f$ is outside the power family, for which $\Upsilon\equiv-q^2/4$ is constant by Lemma~\ref{lem:addition-law} below. The expression
+$\Upsilon$ is the three-body term of a many-body Hamiltonian whose ground state is a product of pair functions. The potentials for which it reduces to pair
+interactions were studied by Sutherland~\cite{Sutherland75} and
+Calogero~\cite{Calogero75} (see~\cite{BP96}).
 
 \begin{lemma}[Addition law]\label{lem:addition-law}
 \uses{lem:two-gap-bracket,eq:power-family,eq:k-h-def}\ReaderCites{CDN22}
@@ -647,6 +669,31 @@ cannot replace the inward compactness of~\eqref{eq:inward-det-increase}
 (Figure~\ref{fig:retraction-vs-spiral}).
 \end{example}
 \input{retraction-vs-spiral}
+
+The center of a leaf has a second property, which will replace the search for a regular
+point in Section~\ref{sec:higher-n}.
+
+\begin{proposition}[Brackets vanish at the center]\label{prop:center-bracket}
+\uses{thm:global-det-retraction,lem:two-gap-bracket}
+Let $\Lambda$ be a maximal leaf of $F_P$ for a normalized symmetric Petz metric and a score space $P$, and
+let $\omega$ be its determinant maximizer. Then the bracket score satisfies $\beta(A,B;L_\omega)=0$ for all $A,B\in P$,
+where $L_\omega$ is the log coordinate of $\omega$. That is, all brackets of the fields $F_A$, $A\in P$, vanish
+at $\omega$.
+\end{proposition}
+
+\begin{proof}
+\uses{prop:block-reduction,lem:two-gap-bracket,thm:global-det-retraction}
+Fix $A,B\in P$. On $\Lambda$ the bracket score lies in $P$, so $\beta=\sum_j\beta^jA_j$ with functions $\beta^j$ on
+$\Lambda$. In an eigenbasis of $L$ the matrix $\beta$ has zero diagonal, hence $\operatorname{Tr}(\rho\beta)=0$, and by~\eqref{eq:log-det-identity}
+\[
+ \sum_j\beta^j\,F_{A_j}(\log\det)=-n\operatorname{Tr}(\rho\beta)=0\qquad\text{on }\Lambda .
+\]
+Differentiate this along $F_C$, $C\in P$, at $\omega$. The functions $F_{A_j}(\log\det)=-nu_j$ vanish at $\omega$, and
+$F_C u_j=g_f(F_C,F_{A_j})$. What remains is $g_f(F_C,F_{\beta})=0$ at $\omega$ for every $C\in P$. As $\beta\in P$, this gives $\beta=0$.
+\end{proof}
+
+By~\cite[Proposition~8.1]{NF26} a parallel distribution is involutive exactly when the torsion maps it into itself.
+Proposition~\ref{prop:center-bracket} says that on a leaf the torsion, restricted to $F_P$, is zero at the center.
 
 \section{Which metrics integrate: one commuting witness}\label{sec:witness}
 \ReaderFocus{thm:single-witness}
@@ -962,7 +1009,7 @@ $\operatorname{rank}(P_E E_{aa} P_E)\le 1<d$, this forces $P_E E_{aa} P_E=0$
 for all $a=1,\ldots,n$. Summing over $a$ yields $P_E=0$, a contradiction.
 \end{proof}
 
-Call $\sigma\in \Lambda$ \emph{regular} if it has simple spectrum and invertible
+As for qutrits, call $\sigma\in \Lambda$ \emph{regular} if it has simple spectrum and invertible
 squared-modulus matrix $M_{ai}=|U_{ai}|^2$, and let $\Lambda_{\mathrm{reg}}\subset \Lambda$
 denote the open set of regular points.
 
@@ -1109,7 +1156,7 @@ $a\in\mathbb{R}^n$. Moreover $a_1\ge\cdots\ge a_n$, and $(s_i-s_l)/t_j\to a_i-a_
 \uses{lem:log-velocity,lem:k-decreasing,prop:block-reduction}
 By Proposition~\ref{prop:block-reduction}(2), $\|L\|_F$ grows at most at rate
 $\|A\|_F$, so the flow exists for all time. It is
-real analytic in $t$, so the eigenvalues of $L$ have analytic branches, and two branches
+real analytic in $t$, so the eigenvalues of $L$ have analytic branches~\cite{Rellich37}, and two branches
 either coincide for all $t$ or meet at isolated times. When branches coincide, $A$
 compresses to a scalar on the corresponding eigenspace, because the eigenvalues of this
 compression are the derivatives of the branches. So we may choose the frame inside the eigenspace so
@@ -1172,24 +1219,290 @@ $2t/(1+t)$ is operator monotone with $f(0^+)=\frac14$. It is outside the power f
 member with that value is $f_{1/2}=(1+\sqrt t)^2/4$, so
 Theorem~\ref{thm:matching-converse} applies to it in every dimension. The
 harmonic mean itself has a convergent integral. There the eigenframe can freeze
-before it aligns with the score basis, and the argument gives no regular point. A different
-argument settles it, because its bracket weights split into one term for each gap.
+before it aligns with the score basis, and the argument gives no regular point. For such metrics we
+work at the determinant center instead, where all brackets vanish.
 
-\begin{theorem}[Matching criterion for the harmonic and geometric means]\label{thm:sinh-family}
+\begin{theorem}[Matching criterion for monotone triple functions]\label{thm:monotone-triple}
+\uses{thm:matching-leaves,eq:triple-function}
+Let $n\ge3$ and let $f$ have a strictly monotone triple function~\eqref{eq:triple-function}. Then $F_P$ admits a local
+integral manifold through a faithful state $\rho$ if and only if every connected component of
+$\Gamma(\rho)$ has at most two vertices.
+\end{theorem}
+
+The harmonic and geometric means and all their mixtures satisfy the hypothesis
+(Corollary~\ref{thm:sinh-family}).
+
+The proof studies one state, the center $\omega$ of a putative leaf with connected coherence graph. Its spectrum may be
+degenerate and its eigenvectors may have zeros. Monotonicity of $\Upsilon$ says that, for two adjacent levels, the weights of all other levels have one
+sign and grow with the distance. The resulting matrices are semidefinite, and this forces the
+eigenprojectors of $\omega$ to share one coherence pattern (Lemma~\ref{lem:common-pattern}), which is the main step. Then the eigenvectors
+have equal moduli, and their phases contradict orthogonality. A center with only two levels is
+invisible to the bracket itself, and we exclude it first by a derivative.
+
+\begin{lemma}[Direction of monotonicity]\label{lem:triple-direction}
+\uses{eq:triple-function,lem:addition-law}
+Let $f$ have a strictly monotone triple function. Then all functions $\Upsilon(x,\cdot)$, $x>0$, and the function $-h$ on
+$[0,\infty)$ are strictly monotone in the same direction. In particular, for $r>0$ and $\kappa=h(0)-h(r)$,
+\begin{equation}\label{eq:kappa-sign}
+ \kappa\ne0,\qquad \kappa\,h'(r)\le0 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\uses{eq:triple-function,lem:addition-law}
+By continuity in $x$ the direction does not depend on $x$. As $\Upsilon$ is symmetric,
+$\Upsilon(x,y)\to-h(y)$ for $x\to0$, so $-h$ is monotone in the same direction. It is not constant, because $f$ is outside the power family
+(Lemma~\ref{lem:addition-law}), and it is analytic, so it is strictly monotone.
+\end{proof}
+
+\begin{proposition}[Two levels at the center]\label{prop:two-level-center}
+\uses{prop:center-bracket,eq:triple-function}
+Let $n\ge4$, let $f$ have a strictly monotone triple function, and let $\omega$ be the determinant maximizer of a maximal leaf $\Lambda$ of $F_P$ with
+$\Gamma(\omega)$ connected. Then $\omega$ has at least three distinct eigenvalues.
+\end{proposition}
+
+\begin{proof}
+A single eigenvalue gives $\omega=I/n$, whose graph has no edges. Suppose that there are two, let $r>0$ be the difference of
+the two eigenvalues of $L_\omega$, and let $\Pi_1$, $\Pi_2=I-\Pi_1$ be the eigenprojectors, the first for the larger eigenvalue. By~\eqref{eq:log-det-identity} all
+diagonal entries of $\omega$ are $1/n$, so $(\Pi_1)_{aa}=\alpha$ for all $a$. Write $\pi_{ac}=(\Pi_1)_{ac}$ and $N_{ac}=|\pi_{ac}|^2$. The edges
+of $\Gamma(\omega)$ are the pairs with $\pi_{ac}\ne0$.
+
+\emph{First-order bracket.} For $A,B,C\in P$ let $D=D(A,B;C)$ be the derivative of $\beta(A,B;L)$ at $\omega$ along $V_C$. On
+$\Lambda$ the bracket score lies in $P$, so $D\in P$ and $D$ is a real diagonal matrix. Put $X_{ij}=\Pi_iX\Pi_j$ and
+$\kappa=h(0)-h(r)$. We claim that
+\begin{equation}\label{eq:first-order-bracket}
+\begin{aligned}
+ D_{\nu\nu}&=\kappa\,[C_{\nu\nu},[A_{\nu\nu},B_{\nu\nu}]]\qquad(\nu=1,2),\\
+ D_{12}&=-\tfrac12b(r)h'(r)\bigl([C_{11},A_{11}]B_{12}-[C_{11},B_{11}]A_{12}
+   +A_{12}[C_{22},B_{22}]-B_{12}[C_{22},A_{22}]\bigr).
+\end{aligned}
+\end{equation}
+To see this, follow $V_C$ for a short time $t$, with an analytic eigenframe $U(t)$ and analytic eigenvalues $s_i(t)$, which exist because $L(t)$ is analytic
+in one real variable~\cite{Rellich37}. Since $\beta=0$ at $t=0$, the motion of the frame does not contribute to the derivative, and $D$ is the
+matrix of derivatives of the entries~\eqref{eq:bracket-score}, taken in the frame $U(0)$. This frame diagonalizes $C_{11}$ and $C_{22}$. For fixed $i,j$ the minors
+in~\eqref{eq:bracket-score} sum to $[A,B]_{ij}=0$, so a constant may be subtracted from their weights. Let first $i,j$ belong to one eigenspace and put
+$\epsilon=s_i-s_j$, so $\epsilon(0)=0$ and $\epsilon'(0)=C_{ii}-C_{jj}$. The weight is $h(0)\epsilon+O(t^2)$ if $l$ belongs to the same eigenspace, and
+$h(r)\epsilon+O(t^2)$ otherwise. Subtracting $h(r)\epsilon$ leaves $\kappa\epsilon'(0)$ times the minors of $A_{\nu\nu},B_{\nu\nu}$, where $\nu$ is the eigenspace of $i,j$, which is the first formula. For $i,j$ in different eigenspaces~\eqref{eq:gamma-expansion} gives
+the weight $\chi(s_i-s_j)-\frac12b(r)h'(r)y+O(t^2)$, where $y$ is the small one of the two gaps $s_i-s_l$, $s_l-s_j$. Subtracting $\chi(s_i-s_j)$ gives the second formula. Both sides
+of~\eqref{eq:first-order-bracket} are independent of the frame.
+
+\emph{Symmetries.} The form $R(A,B,C,E)=\operatorname{Tr}(D(A,B;C)E)$ on $P$ is skew in $A,B$. Its cyclic sum over $A,B,C$ is zero. Indeed, on $\Lambda$ write
+$[V_A,V_B]=\sum_j\beta^jV_{A_j}$. As all $\beta^j$ vanish at $\omega$, $[V_C,[V_A,V_B]]=V_{D(A,B;C)}$ there, and the Jacobi identity applies.
+
+The form is also skew in $C,E$. Let $\Psi$ be a smooth function and
+$\psi=\operatorname{Tr}\Psi(L)$. By Proposition~\ref{prop:block-reduction}(2), $V_E\psi=\operatorname{Tr}(\Psi'(L)E)$. This vanishes at
+$\omega$ for $E\in P$, because $\Psi'(L_\omega)$ has constant diagonal. It also vanishes on all of $\Lambda$ if $E=\beta(A,B;L)$, because $\beta$ has zero diagonal in an eigenbasis of $L$. So
+$\sum_j\beta^jV_{A_j}\psi=0$ on $\Lambda$. Apply $V_C$ twice and evaluate at $\omega$. The terms in which $\beta^j$ or $V_{A_j}\psi$ is not differentiated vanish, and
+$2\sum_j(V_C\beta^j)\,V_CV_{A_j}\psi=0$ remains, that is, $V_CV_D\psi=0$ at $\omega$ for the fixed score $D=D(A,B;C)$. This second derivative is a combination of
+$\operatorname{Tr}(C_{11}D_{11})$, $\operatorname{Tr}(C_{22}D_{22})$ and $\operatorname{Re}\operatorname{Tr}(C_{12}D_{21})$. The
+coefficients are the values of $\Psi''$ at the two eigenvalues and a positive multiple of the difference of the values of $\Psi'$, and they can be prescribed. So all three traces vanish, and $\operatorname{Tr}(CD)=0$.
+
+As for a curvature tensor, these symmetries imply $R(A,B,C,E)=R(C,E,A,B)$.
+
+\emph{Entries.} Let $a\ne c$ and $D=D(E_{aa},E_{cc};E_{aa})$. Skewness gives $D_{aa}=0$. With $x_a=\Pi_1e_a$,
+\[
+ D_{11}=\kappa\bigl(\alpha\,\pi_{ac}\,x_ax_c^*+\alpha\,\pi_{ca}\,x_cx_a^*-2N_{ac}\,x_ax_a^*\bigr),
+\]
+and $D_{22}$ is the same expression for $\Pi_2$. Inserting this into
+$D_{11}-D_{22}=\Pi_1D+D\Pi_1-D$ and comparing entries gives, for $e\notin\{a,c\}$,
+\begin{align}
+ (2\alpha-1)D_{ee}&=2\kappa\operatorname{Re}(\pi_{ac}\pi_{ce}\pi_{ea}),\label{eq:two-level-diagonal}\\
+ \pi_{ea}D_{ee}&=\kappa\bigl((2\alpha-1)\pi_{ec}\pi_{ca}-N_{ac}\pi_{ea}\bigr),\label{eq:two-level-row}\\
+ \pi_{ca}D_{cc}&=\kappa\,\pi_{ca}\bigl(\alpha^3+(1-\alpha)^3-N_{ac}\bigr),
+ \qquad (2\alpha-1)D_{cc}=2\kappa(2\alpha-1)N_{ac}.\label{eq:two-level-edge}
+\end{align}
+
+\emph{Case $\alpha\ne\frac12$.} On an edge $ac$, \eqref{eq:two-level-edge} gives $3N_{ac}=\alpha^3+(1-\alpha)^3=1-3\alpha(1-\alpha)$, so $N_{ac}=N$ is the same on all edges. Let
+$ac$ and $ae$ be edges, $c\ne e$, and $\zeta=\pi_{ac}\pi_{ce}\pi_{ea}$. Multiplying~\eqref{eq:two-level-row} by $\pi_{ae}$ and
+using~\eqref{eq:two-level-diagonal},
+\[
+ \frac{2N\operatorname{Re}\zeta}{2\alpha-1}=(2\alpha-1)\bar\zeta-N^2 .
+\]
+So $\zeta$ is real, and it is not zero. Hence $ce$ is an edge. As $\Gamma(\omega)$ is connected, it is complete, and
+$\Pi_1^2=\Pi_1$ gives $(n-1)N=\alpha(1-\alpha)$. Therefore $N=\frac1{3n}$ and $(2\alpha-1)^2=1-4(n-1)N=\frac{4-n}{3n}\le0$, a contradiction.
+
+\emph{Case $\alpha=\frac12$.} Let $ac$ be an edge. By~\eqref{eq:two-level-edge} and~\eqref{eq:two-level-row}, $D_{cc}=\kappa(\frac14-N_{ac})$ and
+$D_{ee}=-\kappa N_{ac}$ for every other neighbor $e$ of $a$. Pair symmetry exchanges $c$ and $e$, so $N_{ac}=N_{ae}$, and by connectedness
+$N_{ac}=N$ on all edges. If $\nu$ is the degree of a vertex, $\Pi_1^2=\Pi_1$ gives $\nu N=\frac14$. If $e\ne a$ is not a neighbor of $a$, then
+$D'=D(E_{aa},E_{ee};E_{aa})$ has $D'_{11}=D'_{22}=0$. So $D'$ anticommutes with $\Pi_1-\Pi_2$, that is, $D'_{ii}+D'_{jj}=0$ on every edge
+$ij$. As $D'_{aa}=0$, $D'=0$, and by pair symmetry $D_{ee}=0$. Now let $\mu$ be the number of common neighbors of
+$a$ and $c$, and compare the two expressions for the $(c,c)$ entry of $D_{11}$:
+\[
+ \tfrac14\kappa\bigl(\tfrac14-N\bigr)-\mu\kappa N^2=\kappa\bigl(\tfrac12N-2N^2\bigr),
+ \qquad\text{that is}\qquad(\nu-1)(\nu-2)=\mu\le\nu-1 .
+\]
+Since $n\ge4$, $\nu\ne1$. So either $\nu=3$, $\mu=2$ on all edges and $\Gamma(\omega)$ is the complete graph on four vertices, or $\nu=2$, $\mu=0$ and
+$\Gamma(\omega)$ is a cycle. In a cycle of length at least five two vertices at distance two have one common neighbor, so
+the corresponding entry of $\Pi_1^2=\Pi_1$ is a nonzero product on the left and zero on the right. Hence $n=4$ and $N\in\{\frac1{12},\frac18\}$. In both cases
+the $(c,c)$ entry of $D=\sum_{i,j}D_{ij}$, computed from~\eqref{eq:first-order-bracket}, is
+\[
+ D_{cc}=N\bigl(\tfrac14-N\bigr)\bigl(4\kappa+2b(r)h'(r)\bigr).
+\]
+With $D_{cc}=\kappa(\frac14-N)$ this gives $\kappa(1-4N)=2N\,b(r)h'(r)$. Here $1-4N>0$ and $b(r)>0$, which contradicts~\eqref{eq:kappa-sign}.
+\end{proof}
+\proves{prop:two-level-center}\uses{prop:center-bracket,lem:two-gap-bracket,lem:log-velocity,lem:triple-direction,prop:block-reduction,eq:gamma-expansion}\ReaderCites{Rellich37}
+
+For the rest of the argument let $\omega$ be a faithful state with $\Gamma(\omega)$ connected and $\beta(A,B;L_\omega)=0$ for all
+$A,B\in P$. Let $z_1>\cdots>z_m$ be the distinct eigenvalues of $L_\omega$, which we call levels, and $\Pi_1,\ldots,\Pi_m$ the eigenprojectors. For $p<q$ put
+\[
+ X^{(pq)}=\sum_{l\ne p,q}c^{(pq)}_l\Pi_l,\qquad
+ c^{(pq)}_l=\gamma(z_p-z_l,z_l-z_q)-\chi(z_p-z_q).
+\]
+By~\eqref{eq:weight-triple}, strict monotonicity of the triple function has two consequences for the levels $l$ with $l<p$ or $l>q$.
+The weights $c^{(pq)}_l$ of all these levels are nonzero and have the same sign. Two of them are equal only if
+$z_l$ and $z_{l'}$ lie on opposite sides of $[z_q,z_p]$ at equal distance. So among these levels each value is taken at most twice.
+
+We say that level $i$ is \emph{present} at the row $a$ if $\Pi_ie_a\ne0$.
+
+\begin{lemma}[Edge rule]\label{lem:edge-rule}
+\uses{cor:bracket-cases,eq:weight-triple}
+Let $a\ne c$ be rows with $X^{(pq)}_{ac}\ne0$, and let at least one of the levels $p,q$ be present at $a$, and at least one at $c$. Then one of three cases holds: $p$ is present and $q$ absent at
+both rows, or $q$ is present and $p$ absent at both, or $p$ and $q$ are present at both and
+\[
+ \Pi_pe_a=\lambda\,\Pi_pe_c,\qquad \Pi_qe_a=\mu\,\Pi_qe_c,\qquad |\lambda|=|\mu|\ne0 .
+\]
+In the last case $(X^{(pq)}_{ac})^2$ is a positive multiple of $(\Pi_p)_{ac}(\Pi_q)_{ac}$.
+\end{lemma}
+
+\begin{proof}
+\uses{cor:bracket-cases}
+By~\eqref{eq:commuting-bracket} the block of $\beta(E_{aa},E_{cc};L_\omega)$ between the eigenspaces $p$ and $q$ is $\Pi_p(E_{aa}X^{(pq)}E_{cc}-E_{cc}X^{(pq)}E_{aa})\Pi_q$. It is
+zero, so
+\begin{equation}\label{eq:edge-identity}
+ X^{(pq)}_{ac}\,(\Pi_pe_a)(\Pi_qe_c)^*=X^{(pq)}_{ca}\,(\Pi_pe_c)(\Pi_qe_a)^* .
+\end{equation}
+If both sides vanish, then $p$ is absent at $a$ or $q$ at $c$, and $p$ is absent at $c$ or $q$ at $a$. Since neither
+row lacks both, one of the two levels is absent at both rows. If the sides are not zero, comparing these matrices of rank one gives
+the proportionalities, and $|\lambda|=|\mu|$ since $|X^{(pq)}_{ac}|=|X^{(pq)}_{ca}|$. The $(a,c)$ entry of~\eqref{eq:edge-identity}, multiplied by $X^{(pq)}_{ac}$, is
+$(X^{(pq)}_{ac})^2(\Pi_p)_{aa}(\Pi_q)_{cc}=|X^{(pq)}_{ac}|^2(\Pi_p)_{ac}(\Pi_q)_{ac}$.
+\end{proof}
+
+\begin{lemma}[Common coherence pattern]\label{lem:common-pattern}
+\uses{lem:edge-rule,eq:triple-function}
+Let $f$ have a strictly monotone triple function and let $\omega$ be as above. Then every level is present at every row, and for every $i$ the graph of
+nonzero off-diagonal entries of $\Pi_i$ is connected.
+\end{lemma}
+
+\begin{proof}
+Let $G_i$ be the graph of nonzero off-diagonal entries of $\Pi_i$ on the rows where $i$ is present. For a component $Z$ of $G_i$ and $a\in Z$,
+the vector $\Pi_ie_a$ is supported in $Z$. We claim the following.
+
+\emph{Claim.} Let $Z$ be a component of $G_p$, and let $q>p$ be the smallest index above $p$ of a level that is present at some row of $Z$. Then $Z$ is a component of
+$G_q$. The same holds with the order of levels reversed.
+
+The claim implies the lemma. Start with a component $Z$ of some $G_i$. Applying the claim upwards and downwards, $Z$ is a component of $G_j$ for every
+level $j$ present at some row of $Z$. So all $\Pi_j$, and with them $\omega$, are block-diagonal for $Z$ and its complement. As
+$\Gamma(\omega)$ is connected, $Z$ consists of all rows. Every level is present somewhere, hence on $Z$, and $G_j$ is
+connected on all rows.
+
+To prove the claim, let $W$ be the set of rows at which $p$ or $q$ is present and no level strictly between them is. Then $Z\subseteq W$.
+Let $Y$ be the restriction of $X^{(pq)}$ to $W\times W$. Levels between $p$ and $q$ do not contribute to $Y$, and the remaining weights are nonzero of
+one sign. So $Y$ is semidefinite, and a vector $v$ supported in $W$ satisfies $v^*Yv=0$ only if $\Pi_lv=0$ for all $l\ne p,q$. Let $E_i$ be the image of $\Pi_i$. For a set $K$ of rows let $V_K$ be the space of vectors
+in $E_p\oplus E_q$ supported in $K$. Then
+\[
+ \ker Y=V_W=\bigoplus_KV_K,
+\]
+where $K$ runs over the components of the graph of $Y$. By Lemma~\ref{lem:edge-rule} each $K$ has a type: only $p$ is present on $K$, or only $q$, or both. For the
+type ``both'' there are unit vectors $w_K\in E_p$ and $y_K\in E_q$, such that $\Pi_pe_a$ is a multiple of $w_K$ and $\Pi_qe_a$ a multiple of $y_K$ for
+all $a\in K$, and all entries of $w_K$ and $y_K$ on $K$ are nonzero.
+
+\emph{(a) No $K$ on which only $p$ is present meets $Z$.} Suppose $a\in K\cap Z$ and put $v=\Pi_pe_a$. It is supported in $Z$, so it lies in $\ker Y$, and its
+restriction $v|_K$ lies in $V_K$. As $q$ is absent on $K$, $v|_K\in E_p$. Then $v'=v-v|_K\in E_p$ and
+$|v'|^2=v'^*v=v'^*\Pi_pe_a=v'^*e_a=0$. So $v$ is supported in $K$, that is, all neighbors of $a$ in $G_p$ lie in $K$. It follows that $Z\subseteq K$, and
+$q$ is absent on $Z$, against its choice.
+
+\emph{(b)} Hence $Z$ is a union of sets $K$ of type ``both'', since such a $K$ is connected in $G_p$. In particular $q$ is present at every row of $Z$.
+
+\emph{(c)} Let $K\subseteq Z$ be one of them, and let $Z'$ be the component of $G_q$ containing $K$. Let $p'$ be the largest index below $q$ of a level present at some row of $Z'$. Since $p$ is present on $K$,
+$p'\ge p$. By (a) and (b) in the reversed order, $p'$ is present at every row of $Z'$, in particular on $K\subseteq W$, so $p'=p$. Thus $Z'\subseteq W$, and $Z'$ is a union of
+sets $K$ of type ``both''.
+
+\emph{(d)} Let $K$ be any such set contained in $Z\cap Z'$. Then $w_K$ is supported in $Z$ and $y_K$ in $Z'$, so both lie in $\ker Y$, and their
+restrictions to $K$ are nonzero elements of $V_K$. Every $v\in V_K$ is a combination of $w_K$ and $y_K$, because
+$\Pi_pv$ and $\Pi_qv$ are multiples of them. If all these combinations were multiples of $w_K$, then $w_K$ would be supported in $K$ and $y_K|_K$ would be a nonzero
+multiple of it, although $w_K^*\,y_K|_K=w_K^*y_K=0$. So some element of $V_K$ involves $y_K$. As that element and $w_K$ are supported in $Z$, so is $y_K$, and all neighbors in $G_q$ of
+rows of $K$ lie in $Z$. In the same way all neighbors in $G_p$ of rows of $K$ lie in $Z'$. This holds for every $K\subseteq Z\cap Z'$, and the intersection is not empty. By connectedness
+$Z'\subseteq Z$ and $Z\subseteq Z'$.
+\end{proof}
+\proves{lem:common-pattern}\uses{lem:edge-rule,eq:weight-triple}
+
+\begin{proposition}[At least three levels]\label{prop:three-levels}
+\uses{lem:common-pattern,lem:edge-rule,eq:triple-function}
+Let $n\ge4$, let $f$ have a strictly monotone triple function, and let $\omega\in\mathcal{S}_n$ be a state with $\Gamma(\omega)$ connected and at least three distinct eigenvalues. Then
+$\beta(A,B;L_\omega)\ne0$ for some $A,B\in P$.
+\end{proposition}
+
+\begin{proof}
+Suppose that all these bracket scores vanish, so that the lemmas apply, with $m\ge3$ levels. By Lemma~\ref{lem:common-pattern} all levels are present at all rows, so in
+Lemma~\ref{lem:edge-rule} only the last alternative occurs.
+
+\emph{The two highest levels.} Let $K$ run over the components of the graph of $X^{(12)}$. The weights $c^{(12)}_l$, $l\ge3$, are nonzero
+and distinct, so every $\Pi_l$ with $l\ge3$ is block-diagonal for the sets $K$. Suppose that there are at least two of them. Then $\Pi_1$ is not
+block-diagonal, since otherwise $\omega$ would be. Let $a,c$ be in different sets with $(\Pi_1)_{ac}\ne0$. As $(\Pi_l)_{ac}=0$ for $l\ge3$,
+$X^{(23)}_{ac}=c^{(23)}_1(\Pi_1)_{ac}\ne0$, and Lemma~\ref{lem:edge-rule} for the pair $(2,3)$ makes $\Pi_3e_a$ and $\Pi_3e_c$ proportional and nonzero. Then
+$(\Pi_3)_{ac}\ne0$, a contradiction. So there is a single $K$, and by Lemma~\ref{lem:edge-rule} $\Pi_1$ and $\Pi_2$ have rank one. Write
+$\Pi_i=u_iu_i^*$. The ratio $|u_1(a)|/|u_2(a)|$ is constant, hence
+\begin{equation}\label{eq:equal-moduli}
+ |u_1(a)|=|u_2(a)|\ne0\qquad\text{for all }a .
+\end{equation}
+
+\emph{Phases.} Let $\varphi_a$ be a square root of the phase of $u_1(a)u_2(a)$. By the last statement of Lemma~\ref{lem:edge-rule} the matrix with entries
+$\overline{\varphi_a}X^{(12)}_{ac}\varphi_c$ is real. Its spectral projectors for the simple values $c^{(12)}_l$ are then real too, so for all $a\ne c$
+\begin{equation}\label{eq:phase-rule}
+ (\Pi_l)_{ac}^2\in\mathbb{R}_{\ge0}\,(\Pi_1)_{ac}(\Pi_2)_{ac}\qquad(l\ge3).
+\end{equation}
+
+\emph{All levels.} We show by induction on $j$ that $\Pi_1,\ldots,\Pi_j$ have rank one and that $|u_1(a)|=\cdots=|u_j(a)|$ for all $a$. The case $j=2$ is done. Let the
+claim hold for some $j<m$, and let $K$ run over the components of the graph of $X^{(j,j+1)}$. If there is only one, the claim for $j+1$ follows as
+for~\eqref{eq:equal-moduli}. Suppose there are at least two. All entries of $\Pi_1$ are nonzero, so $\Pi_1$ is not block-diagonal, and $c^{(j,j+1)}_1$ is not a
+simple value. Hence it equals $c^{(j,j+1)}_{l}$ for exactly one other level $l$, where $l>j+1\ge3$, and $\Pi_1+\Pi_{l}$ is block-diagonal. For $a,c$ in different
+sets, $(\Pi_{l})_{ac}=-(\Pi_1)_{ac}\ne0$, and~\eqref{eq:phase-rule} shows that $(\Pi_1)_{ac}^2$ is a positive multiple of $(\Pi_1)_{ac}(\Pi_2)_{ac}$. By~\eqref{eq:equal-moduli}
+$(\Pi_1)_{ac}=(\Pi_2)_{ac}$, so $u_1(a)/u_2(a)=u_1(c)/u_2(c)$. With at least two sets $K$ this ratio is the same at all rows, and
+$u_1$ is a multiple of $u_2$, against orthogonality.
+
+\emph{Conclusion.} So $m=n$ and $|u_i(a)|^2=\frac1n$ for all $i$ and $a$. Fix $a\ne c$ and let $\eta_i=n(\Pi_i)_{ac}$, so $|\eta_i|=1$ and $\sum_i\eta_i=0$.
+By~\eqref{eq:phase-rule}, and by the same rule for the reversed order of levels,
+\[
+ \eta_l^2=\eta_1\eta_2\quad(l\ge3),\qquad \eta_l^2=\eta_{n-1}\eta_n\quad(l\le n-2).
+\]
+If $n\ge5$, then $\eta_1^2=\eta_3^2=\eta_1\eta_2$, so $\eta_1=\eta_2$ for all $a,c$, and again $u_1$ is a multiple of $u_2$. Let $n=4$. Then
+$\eta_2=\pm\eta_1$, and for some pair $a,c$ the sign is negative, since $u_1$ is not a multiple of $u_2$. For this pair $\eta_3^2=\eta_4^2=-\eta_1^2$ and $\eta_3+\eta_4=0$, so
+$\eta_3=\pm\mathrm{i}\eta_1$ and $\eta_4=-\eta_3$. Lemma~\ref{lem:edge-rule} for the pair $(1,3)$ says that the square of
+$c^{(13)}_2\eta_2+c^{(13)}_4\eta_4=-\eta_1\bigl(c^{(13)}_2\pm\mathrm{i}\,c^{(13)}_4\bigr)$ is a nonnegative multiple of $\eta_1\eta_3=\pm\mathrm{i}\eta_1^2$. This forces
+$c^{(13)}_2=c^{(13)}_4$. In the same way the pair $(1,4)$ gives $c^{(14)}_2=c^{(14)}_3$. By~\eqref{eq:weight-triple}, which holds for every third level,
+$\Upsilon[z_1,z_2,z_3]=\Upsilon[z_1,z_3,z_4]=\Upsilon[z_1,z_2,z_4]$. Therefore
+\[
+ \Upsilon(z_1-z_2,\,z_2-z_3)=\Upsilon(z_1-z_2,\,z_2-z_4),
+\]
+which contradicts strict monotonicity.
+\end{proof}
+\proves{prop:three-levels}\uses{lem:common-pattern,lem:edge-rule,eq:weight-triple}
+
+\begin{proof}[Proof of Theorem~\ref{thm:monotone-triple}]
+By Lemma~\ref{lem:addition-law} $f$ is outside the power family. So
+Theorem~\ref{thm:matching-leaves} gives existence and excludes components of size $3$. By Proposition~\ref{prop:block-reduction}(3)
+it remains to exclude a leaf through a state with connected coherence graph on at least four vertices. Let $\omega$ be the determinant maximizer of the maximal leaf. By
+Lemma~\ref{lem:zero-free-dense} its graph is connected, and by Proposition~\ref{prop:center-bracket} all bracket scores vanish at $\omega$. By
+Proposition~\ref{prop:two-level-center} it has at least three distinct eigenvalues, against Proposition~\ref{prop:three-levels}.
+\end{proof}
+\proves{thm:monotone-triple}\uses{lem:addition-law,thm:global-det-retraction,thm:matching-leaves,prop:block-reduction,lem:zero-free-dense,prop:center-bracket,prop:two-level-center,prop:three-levels}
+
+\begin{corollary}[Matching criterion for the harmonic and geometric means]\label{thm:sinh-family}
 \ReaderPlate{8}
-\uses{thm:matching-leaves,eq:k-h-def}
-Let $n\ge3$ and $0<\theta\le1$, and let
+\uses{thm:monotone-triple,eq:k-h-def}
+The equivalence of Theorem~\ref{thm:monotone-triple} holds for the following metrics, which are outside the power family.
+\begin{enumerate}
+\item The \emph{sinh family}: for $0<\theta\le1$, the metric with
 \begin{equation}\label{eq:sinh-family}
  f(t)=\frac{2\theta(t-1)}{t^\theta-t^{-\theta}},
  \qquad\text{that is}\qquad
  b(r)=\frac{\sinh(\theta r)}{\theta}.
 \end{equation}
-This is a normalized symmetric operator monotone function outside the power family. It is
-the harmonic mean for $\theta=1$ and the geometric mean $\sqrt t$ for $\theta=\frac12$, and it
-tends to $f_0$ as $\theta\to0$. For this metric $F_P$ admits a local integral manifold
-through a faithful state $\rho$ if and only if every connected component of $\Gamma(\rho)$
-has at most two vertices.
-\end{theorem}
+It is the harmonic mean for $\theta=1$ and the geometric mean $\sqrt t$ for $\theta=\frac12$, and it
+tends to $f_0$ as $\theta\to0$.
+\item For $0<w<1$, the mixture $f(t)=w\,\dfrac{2t}{1+t}+(1-w)\sqrt t$ of the harmonic and geometric means.
+\end{enumerate}
+\end{corollary}
 
 \begin{proof}
 \emph{Admissibility.} Symmetry and $f(1)=1$ are direct. For $\theta=1$, $f(t)=2t/(1+t)$. Let
@@ -1202,77 +1515,46 @@ Then
 \]
 Since $f$ is continuous at $0$ and grows at most like $|t|^{1-\theta}$, the
 Phragm\'en--Lindel\"of principle gives $\operatorname{Im}f\ge0$ on the upper half plane, so
-$f$ is operator monotone. It is outside the power family because
-$h(r)=-\frac{\theta^2}{2}\cosh^{-2}(\theta r/2)$ is not constant.
+$f$ is operator monotone. Functions of this kind are studied in~\cite{NW15}. Mixtures of admissible functions are admissible.
 
-\emph{The bracket score vanishes on leaves.} Put $w(r)=\tanh(\theta r/2)$. The identity
-$\sinh u+\sinh v-\sinh(u+v)=-4\sinh\frac u2\sinh\frac v2\sinh\frac{u+v}2$ gives
-\[
- \gamma(x,y)=-\theta\bigl(w(x)+w(y)\bigr),\qquad \chi(r)=-\theta\,w(r).
-\]
-With $\mathcal{T}=\tanh(\frac\theta2\operatorname{ad}_L)$, formula~\eqref{eq:bracket-score}
-becomes
-\begin{equation}\label{eq:separated-bracket}
- \beta(A,B;L)=-\theta\bigl([\mathcal{T}A,B]+[A,\mathcal{T}B]\bigr).
+\emph{The family~\eqref{eq:sinh-family}.} With $k(r)=\theta/\sinh(\theta r)$ the addition formulas give
+\begin{equation}\label{eq:sinh-triple}
+ \Upsilon_\theta(x,y)=\frac{\theta^2}{2\cosh\frac{\theta x}2\,\cosh\frac{\theta y}2\,\cosh\frac{\theta(x+y)}2},
 \end{equation}
-If $A$ and $B$ are diagonal, a commutator with $A$ or $B$ has zero diagonal, and so does
-$\beta$. On a leaf $\beta$ lies in $P$, so it is itself diagonal. Hence $\beta(A,B;L)=0$ for
-all $A,B\in P$ at every point of every leaf.
+which is strictly decreasing in $y\ge0$.
 
-\emph{The weights.} By Theorem~\ref{thm:matching-leaves} and
-Proposition~\ref{prop:block-reduction}(3) it remains to exclude a leaf through a state with
-connected coherence graph on at least three vertices. We write $n$ for this number. Let $\Lambda$ be the maximal one. By
-Lemma~\ref{lem:zero-free-dense}, the points of $\Lambda$ with simple spectrum and a zero-free
-eigenframe are open and dense. At such a point let $p\ne q$ and $l\notin\{p,q\}$. The addition
-law of $\tanh$ gives
+\emph{The mixtures.} Here $k=wk_1+(1-w)k_2$ with $k_1(r)=1/\sinh r$ and $k_2(r)=1/(2\sinh\frac r2)$. Put $x_1=x$, $x_2=y$, $x_3=-(x+y)$. As
+$\Upsilon=\sum_{i<j}k(x_i)k(x_j)$,
 \[
- c^{(pq)}_l=\gamma(s_p-s_l,s_l-s_q)-\chi(s_p-s_q)
- =-\theta\,w(s_p-s_q)\,w(s_p-s_l)\,w(s_l-s_q)\ne0 .
+ \Upsilon=w^2\,\Upsilon_1+(1-w)^2\,\Upsilon_{1/2}+w(1-w)\,\Upsilon_\times,\qquad
+ \Upsilon_\times=\sum_{i\ne j}k_1(x_i)k_2(x_j).
 \]
-Moreover $\tanh\frac u2\tanh\frac v2=(\cosh\frac{u+v}2-\cosh\frac{u-v}2)/(\cosh\frac{u+v}2+\cosh\frac{u-v}2)$
-is strictly decreasing in $\cosh\frac{u-v}2$ when $u+v$ is fixed. With $u=\theta(s_p-s_l)$ and
-$v=\theta(s_l-s_q)$ this gives, for $l\ne l'$
-\begin{equation}\label{eq:weight-coincidence}
- c^{(pq)}_l=c^{(pq)}_{l'}\quad\Longleftrightarrow\quad s_l+s_{l'}=s_p+s_q .
-\end{equation}
+Let $\varsigma_i=\sinh\frac{x_i}2$ and $c_i=\cosh\frac{x_i}2$, so $k_1(x_i)=1/(2\varsigma_ic_i)$ and $k_2(x_i)=1/(2\varsigma_i)$. Since $x_1+x_2+x_3=0$,
+\[
+ \sum_{i<j}\frac1{\varsigma_i\varsigma_j}=\frac2{1+c_1+c_2+c_3},\qquad
+ \varsigma_1c_2c_3+\varsigma_2c_1c_3+\varsigma_3c_1c_2=-\varsigma_1\varsigma_2\varsigma_3 .
+\]
+The first identity is~\eqref{eq:sinh-triple} for $\theta=\frac12$ with $4\prod_i\cosh\frac{x_i}4=1+c_1+c_2+c_3$, and the second is the addition formula for $\sinh0$. Hence
+\begin{align*}
+ 4\Upsilon_\times&=\sum_{i\ne j}\frac1{c_i\varsigma_i\varsigma_j}
+ =\sum_i\frac1{c_i}\cdot\sum_{i<j}\frac1{\varsigma_i\varsigma_j}-\sum_i\frac{\varsigma_i}{c_i\,\varsigma_1\varsigma_2\varsigma_3}\\
+ &=\frac2{1+c_1+c_2+c_3}\Bigl(\frac1{c_1}+\frac1{c_2}+\frac1{c_3}\Bigr)+\frac1{c_1c_2c_3}.
+\end{align*}
+For fixed $x$, $c_2$ and $c_3$ increase strictly with $y\ge0$. So $\Upsilon_\times$, and with it $\Upsilon$, is strictly decreasing.
 
-\emph{Columns of $M$.} As in the proof of Theorem~\ref{thm:higher-n-regular}, where this step
-uses only a vanishing bracket score and not $\det M\ne0$, $\beta_{pq}=0$ makes $X^{(pq)}=\sum_{l\ne p,q}c^{(pq)}_lu_lu_l^*$ block-diagonal on the classes of rows with
-equal ratio $M_{ap}/M_{aq}$. If some weight $c^{(pq)}_l$ differs from all the others, it is a
-nonzero simple eigenvalue of $X^{(pq)}$. Then $u_l$ is supported in one class, and since $U$
-is zero-free there is only one. So columns $p$ and $q$ of $M$ are proportional, and as both
-sum to $1$ they are equal.
-
-Suppose instead that for the pair $\{p,q\}$ every weight is repeated.
-By~\eqref{eq:weight-coincidence} the indices outside $\{p,q\}$ then fall into pairs with
-$s_l+s_{l'}=s_p+s_q$. Summing over them and using $\sum_is_i=0$ gives
-$-(s_p+s_q)=\frac{n-2}2(s_p+s_q)$, so $s_q=-s_p$. For $r\notin\{p,q\}$, if every
-weight for $\{p,r\}$ were repeated too, then $s_r=-s_p=s_q$, against simplicity. So the pairs
-$\{p,r\}$ and, likewise, $\{r,q\}$ have a weight that is not repeated, and columns $p$, $r$ and
-$q$ are equal. In all cases the columns of $M$ are
-equal, so $M_{ai}=\frac1n$.
-
-\emph{Conclusion.} Thus $\rho_{aa}=\sum_i\lambda_iM_{ai}=\frac1n$ on an open dense subset of
-$\Lambda$. But the diagonal of the state is a chart on $\Lambda$ by
-Theorem~\ref{thm:global-det-retraction}, and $\dim\Lambda=n-1\ge2$. This is a contradiction.
+\emph{Outside the power family.} The triple function of a power metric is constant.
 \end{proof}
-\proves{thm:sinh-family}\uses{lem:two-gap-bracket,thm:matching-leaves,prop:block-reduction,lem:zero-free-dense,thm:higher-n-regular,thm:global-det-retraction,eq:k-h-def}
+\proves{thm:sinh-family}\uses{thm:monotone-triple,lem:addition-law,eq:triple-function,eq:k-h-def}\ReaderCites{NW15}
 
-\begin{remark}[Which weights separate]\label{rem:separated-weights}
-\uses{thm:sinh-family,eq:gamma-kernel}\ReaderCites{KA80}
-These metrics and BKM are exactly the ones whose weights separate. If
-$\gamma(x,y)=\chi(x)+\chi(y)$, then~\eqref{eq:gamma-kernel} reads
-$b(x+y)=b(x)b'(y)+b'(x)b(y)$. Taking two derivatives in $y$ at $0$ gives
-$b''=b'''(0)\,b$, so $b(r)$ is $r$, $\sinh(\theta r)/\theta$ or $\sin(\theta r)/\theta$. The
-sine is excluded because $b>0$ on $(0,\infty)$, and $\theta\le1$ because the harmonic mean is the
-smallest symmetric operator monotone function~\cite{KA80}.
-\end{remark}
+The hypothesis of Theorem~\ref{thm:monotone-triple} is not automatic. Let $f(t)=\frac12(t^\theta+t^{1-\theta})$ with
+$0<\theta<\frac12-\sqrt{3/44}$. Then $-h$ has a local minimum at $0$, so by Lemma~\ref{lem:triple-direction} a strictly monotone $\Upsilon(x,\cdot)$ would have to increase. But
+$\Upsilon(x,y)$ tends to $0$ for $y\to\infty$ and is positive for large $y$.
 
 \section{Noncommuting scores and Lie triple systems}\label{sec:noncommuting}
 \ReaderFocus{thm:lie-triple}
 For noncommuting scores the algebra of $P$ decides most of the question. A Lie triple
 system always generates one family shared by all Petz metrics. When $f(0^+)>0$, no other
-score space generates a family anywhere.
+score space generates a family anywhere. When $f(0^+)=0$, others can.
 
 \begin{corollary}[Universal metric-independent exponential families]\label{cor:universal-leaves}
 \uses{lem:log-velocity}
@@ -1375,8 +1657,9 @@ of the criterion in Theorem~\ref{thm:power-classification}.
 Theorem~\ref{thm:lie-triple} shows that it is necessary for every metric with
 $f(0^+)>0$.
 
-\begin{lemma}[Power lift]\label{lem:power-lift}
-\uses{eq:power-family,lem:log-velocity}
+\subsection{All score spaces for the power family}\label{sec:power-noncommuting}
+\begin{lemma}[Power lift, Ciaglia--Di Nocera~\cite{CDN22}]\label{lem:power-lift}
+\uses{eq:power-family,lem:log-velocity}\ReaderCites{CDN22}
 Let $0<q\le1$ and let $\mathcal{P}_n$ be the cone of positive definite $n\times n$
 Hermitian matrices. Under $\rho\mapsto[S]=[\rho^q]\in\mathbb{P}(\mathcal{P}_n)$ the field
 $F_A$ of the metric $f_q$ becomes $\frac q2\xi_A$. Here $\xi_X(S)=XS+SX^*$ is the
@@ -1495,30 +1778,283 @@ symmetry forces zero). Thus $\rho$ is real, extending~\cite[Propositions~8.11--8
 to all $0<q\le 1$, whereas every state passes at $q=0$.
 \end{remark}
 
+\subsection{All score spaces for the harmonic and geometric means}\label{sec:sinh-noncommuting}
+When $f(0^+)=0$, a score space that is not a Lie triple system can have leaves. We determine all pairs $(\rho,P)$ for the
+family~\eqref{eq:sinh-family}, $b(r)=\sinh(\theta r)/\theta$ with $0<\theta\le1$, which contains the harmonic mean ($\theta=1$) and the
+geometric mean ($\theta=\frac12$). The reason for a complete answer is that the score flows of these metrics are geodesics of
+a symmetric space.
+
+For $\rho\in\mathcal{S}_n$ with log coordinate $L$ put
+\[
+ Z=\tfrac\theta2L,\qquad S=e^{2Z},
+\]
+so that $S$ is $\rho^\theta$ up to a positive factor and $\det S=1$. Functions of $\operatorname{ad}_Z$ act entrywise in an eigenbasis of $L$. Since
+$e^{\pm\operatorname{ad}_Z}$ are automorphisms, $\cosh(\operatorname{ad}_Z)$ and $\sinh(\operatorname{ad}_Z)$ satisfy the addition formulas
+\begin{equation}\label{eq:ad-addition}
+ \sinh(\operatorname{ad}_Z)[X,Y]=[\sinh(\operatorname{ad}_Z)X,\cosh(\operatorname{ad}_Z)Y]+[\cosh(\operatorname{ad}_Z)X,\sinh(\operatorname{ad}_Z)Y].
+\end{equation}
+For a square matrix write $\operatorname{Re}X=\frac12(X+X^*)$. If $X$ is Hermitian, then
+$\operatorname{Re}(e^ZXe^{-Z})=\cosh(\operatorname{ad}_Z)X$. If $X$ is anti-Hermitian, it is $\sinh(\operatorname{ad}_Z)X$.
+
+\begin{lemma}[Score flows of the sinh family]\label{lem:sinh-flow}
+\uses{lem:log-velocity,lem:two-gap-bracket,eq:sinh-family}\ReaderCites{Jencova01,Hayashi06,TP19}
+In the variable $S$ the field $F_A$, $A\in\mathrm{Herm}_0(n)$, is determined by
+\begin{equation}\label{eq:sinh-field}
+ S'S^{-1}+S^{-1}S'=2\theta A .
+\end{equation}
+Its flow line through $S=e^{2Z}$ is $t\mapsto e^Z\exp\bigl(t\theta\,\operatorname{sech}(\operatorname{ad}_Z)A\bigr)e^Z$. For $X,Y\in\mathrm{Herm}_0(n)$ the bracket score is
+\begin{equation}\label{eq:sinh-bracket}
+ \beta\bigl(\cosh(\operatorname{ad}_Z)X,\cosh(\operatorname{ad}_Z)Y;L\bigr)=-\theta\sinh(\operatorname{ad}_Z)[X,Y].
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\uses{lem:log-velocity,lem:two-gap-bracket,eq:ad-addition}
+In an eigenbasis of $L$ let $\varsigma_i=e^{\theta s_i}$ be the eigenvalues of $S$. By Lemma~\ref{lem:log-velocity} $L'_{ij}=\theta(s_i-s_j)A_{ij}/\sinh(\theta(s_i-s_j))$, and
+the derivative of $L\mapsto e^{\theta L}$ multiplies the $(i,j)$ entry by $(\varsigma_i-\varsigma_j)/(s_i-s_j)$. Since
+$\sinh(\theta(s_i-s_j))=(\varsigma_i^2-\varsigma_j^2)/(2\varsigma_i\varsigma_j)$, we get
+$S'_{ij}(\varsigma_i^{-1}+\varsigma_j^{-1})=2\theta A_{ij}$, which is~\eqref{eq:sinh-field}. If $S(t)=ge^{tY}g^*$ with $Y$ Hermitian and traceless and $\det(gg^*)=1$, then
+$S'S^{-1}=gYg^{-1}$ and $S^{-1}S'$ is its adjoint. So $S(t)$ is a flow line of the score $\frac1\theta\operatorname{Re}(gYg^{-1})$. For
+$g=e^Z$ this score is $\frac1\theta\cosh(\operatorname{ad}_Z)Y$.
+
+For the bracket score, put $\mathcal{T}=\tanh(\operatorname{ad}_Z)$. The identity $\sinh u+\sinh v-\sinh(u+v)=-4\sinh\frac u2\sinh\frac v2\sinh\frac{u+v}2$ gives
+$\gamma(x,y)=-\theta(\tanh\frac{\theta x}2+\tanh\frac{\theta y}2)$, so~\eqref{eq:bracket-score} becomes
+\begin{equation}\label{eq:separated-bracket}
+ \beta(A,B;L)=-\theta\bigl([\mathcal{T}A,B]+[A,\mathcal{T}B]\bigr).
+\end{equation}
+Now insert $A=\cosh(\operatorname{ad}_Z)X$ and $B=\cosh(\operatorname{ad}_Z)Y$ and use~\eqref{eq:ad-addition}.
+\end{proof}
+
+For $\theta=1$ the flow formula is due to Jen\v{c}ov\'a~\cite[Example~6.3]{Jencova01}, and for $\theta=1$ and $\theta=\frac12$ it is in
+Hayashi~\cite[Lemma~1]{Hayashi06}. The curves $ge^{tY}g^*$ are the geodesics of the affine-invariant metric on positive
+definite matrices, pulled back by $\rho\mapsto\rho^\theta$~\cite{TP19}.
+
+\begin{remark}[Which weights separate]\label{rem:separated-weights}
+\uses{lem:sinh-flow,eq:gamma-kernel}\ReaderCites{KA80}
+In~\eqref{eq:separated-bracket} each weight is a sum of two terms, one for each gap. The family~\eqref{eq:sinh-family} and BKM are exactly the metrics with this property. Indeed, let $\gamma(x,y)$ be a function of $x$ plus a function of $y$.
+Setting $y=0$, $x=0$ and both, and using $\gamma(0,0)=0$, gives $\gamma(x,y)=\chi(x)+\chi(y)$, and~\eqref{eq:gamma-kernel} reads
+$b(x+y)=b(x)b'(y)+b'(x)b(y)$. Taking two derivatives in $y$ at $0$ gives
+$b''=b'''(0)\,b$, so $b(r)$ is $r$, $\sinh(\theta r)/\theta$ or $\sin(\theta r)/\theta$. The
+sine is excluded because $b>0$ on $(0,\infty)$, and $\theta\le1$ because the harmonic mean is the
+smallest symmetric operator monotone function~\cite{KA80}.
+\end{remark}
+
+\begin{theorem}[Leaf classification for the sinh family]\label{thm:sinh-classification}
+\uses{lem:sinh-flow,thm:global-det-retraction}
+Let $f$ be as in~\eqref{eq:sinh-family}, let $P\subset\mathrm{Herm}_0(n)$ be a real subspace and $\rho\in\mathcal{S}_n$. With $Z=\frac\theta2L$ as above put
+\[
+ \mathfrak{m}=\operatorname{sech}(\operatorname{ad}_Z)P ,
+\]
+and let $[\mathfrak{m},\mathfrak{m}]$ be the real span of the commutators.
+\begin{enumerate}
+\item $F_P$ admits a local integral manifold through $\rho$ if and only if
+\begin{equation}\label{eq:sinh-criterion}
+ [[\mathfrak{m},\mathfrak{m}],\mathfrak{m}]\subseteq\mathfrak{m}\qquad\text{and}\qquad
+ \sinh(\operatorname{ad}_Z)[\mathfrak{m},\mathfrak{m}]\subseteq P .
+\end{equation}
+The maximal leaf is then
+\begin{equation}\label{eq:sinh-leaf}
+ \bigl\{\rho'\in\mathcal{S}_n:\ \rho'^{\,\theta}\in\mathbb{R}_{>0}\,e^Ze^Ye^Z,\ Y\in\mathfrak{m}\bigr\}.
+\end{equation}
+\item Let $u(\rho)=0$. Then $\rho$ is the determinant maximizer of a leaf of $F_P$ if and only if $\mathfrak{m}$ is a Lie triple system and
+$[\rho,[\mathfrak{m},\mathfrak{m}]]=0$.
+\end{enumerate}
+\end{theorem}
+
+If $\rho$ commutes with $P$, then $\mathfrak{m}=P$ and the criterion says that $P$ is a Lie triple system. At other states the
+Lie triple condition moves from $P$ to $\mathfrak{m}$.
+
+\begin{proof}
+\emph{Necessity.} Let $N$ be a local integral manifold through $\rho$, written in the variable $S$. By Lemma~\ref{lem:sinh-flow} it contains
+$e^Ze^{Y}e^Z$ for all small $Y\in\mathfrak{m}$, and by dimension it consists of these points near $\rho$. Let $X,Y\in\mathfrak{m}$, let $t$ be
+small and put $g=e^Ze^{tX}$. The tangent vector of $N$ at $gg^*=e^Ze^{2tX}e^Z$ in the direction $Y$ is $gWg^*$ with
+\[
+ W=\frac{\sinh(t\operatorname{ad}_X)}{t\operatorname{ad}_X}\,Y=Y+\tfrac16t^2\operatorname{ad}_X^2Y+O(t^4).
+\]
+By~\eqref{eq:sinh-field} it belongs to the score $\frac1\theta\operatorname{Re}(gWg^{-1})$, which must lie in $P$. Here
+\[
+ e^{tX}We^{-tX}=e^{t\operatorname{ad}_X}W=Y+t[X,Y]+\tfrac23t^2\operatorname{ad}_X^2Y+O(t^3),
+\]
+where the first and third terms are Hermitian and the second is anti-Hermitian. Conjugation by $e^Z$ and the real part give $\sinh(\operatorname{ad}_Z)[X,Y]\in P$ at order $t$, and
+$\cosh(\operatorname{ad}_Z)\operatorname{ad}_X^2Y\in P$, that is $\operatorname{ad}_X^2Y\in\mathfrak{m}$, at order $t^2$. As at the end of the
+proof of Theorem~\ref{thm:lie-triple}, polarization and the Jacobi identity show that $\mathfrak{m}$ is a Lie triple system.
+
+\emph{Sufficiency.} Assume~\eqref{eq:sinh-criterion} and let $N=\{e^Ze^Ye^Z:Y\in\mathfrak{m}\}$. This is a connected, closed, embedded submanifold of the
+positive definite matrices of determinant one. Let $Y\in\mathfrak{m}$ and $g=e^Ze^{Y/2}$. The tangent space at $gg^*$ is $g\mathfrak{m}g^*$, because
+$\sinh(\operatorname{ad}_{Y/2})/\operatorname{ad}_{Y/2}$ is an invertible even function of $\operatorname{ad}_Y$ and $\operatorname{ad}_Y^2$ preserves $\mathfrak{m}$. For
+$W\in\mathfrak{m}$ the vector $gWg^*$ belongs to the score
+\[
+ \tfrac1\theta\operatorname{Re}(gWg^{-1})
+ =\tfrac1\theta\cosh(\operatorname{ad}_Z)\bigl(\cosh(\operatorname{ad}_{Y/2})W\bigr)
+ +\tfrac1\theta\sinh(\operatorname{ad}_Z)\bigl(\sinh(\operatorname{ad}_{Y/2})W\bigr).
+\]
+The first term is in $\cosh(\operatorname{ad}_Z)\mathfrak{m}=P$, and the second is in $\sinh(\operatorname{ad}_Z)[\mathfrak{m},\mathfrak{m}]\subseteq P$. If the score is zero,
+$gWg^{-1}$ is anti-Hermitian with real eigenvalues, so $W=0$. By dimension the scores of the tangent vectors at $gg^*$ fill $P$, and $N$ is an
+integral manifold. Since it is connected and closed, and has the dimension of the maximal leaf, it equals the maximal leaf.
+
+\emph{Centers.} If $\rho$ is the determinant maximizer, then $\beta(A,B;L)=0$ for $A,B\in P$ by Proposition~\ref{prop:center-bracket}. By~\eqref{eq:sinh-bracket},
+$\sinh(\operatorname{ad}_Z)[\mathfrak{m},\mathfrak{m}]=0$, which means that $Z$, and hence $\rho$, commutes with $[\mathfrak{m},\mathfrak{m}]$. Conversely, this condition implies the second part
+of~\eqref{eq:sinh-criterion}, and a leaf through a state with $u(\rho)=0$ has its determinant maximum there by Theorem~\ref{thm:global-det-retraction}.
+\end{proof}
+\proves{thm:sinh-classification}\uses{lem:sinh-flow,thm:global-det-retraction,prop:center-bracket,thm:lie-triple,eq:sinh-criterion}
+
+The simplest leaves have $[\mathfrak{m},\mathfrak{m}]=0$. For the harmonic mean they are simplices of mixtures.
+
+\begin{corollary}[Mixtures of independent pure states]\label{cor:pure-state-mixtures}
+\uses{thm:sinh-classification}\ReaderCites{Matsumoto05,Matsumoto10}
+Let $v_1,\ldots,v_n$ be a basis of $\mathbb{C}^n$ with dual basis $w_1,\ldots,w_n$, $w_i^*v_j=\delta_{ij}$, and let $P$ be the span of the scores
+$\operatorname{Re}(v_iw_i^*)$ modulo scalars. For the metric~\eqref{eq:sinh-family} the set
+\[
+ \Bigl\{\rho\in\mathcal{S}_n:\ \rho^\theta=\sum_id_i\,v_iv_i^*,\ d_i>0\Bigr\}
+\]
+is a maximal leaf of $F_P$. For the harmonic mean it is the open simplex of mixtures of the pure states $v_iv_i^*/|v_i|^2$.
+\end{corollary}
+
+\begin{proof}
+Let $g$ be the matrix with columns $v_i$ and let $D=\operatorname{diag}(d_1,\ldots,d_n)$. For $S=gDg^*$ and a variation of $D$, $S'S^{-1}=g(D'D^{-1})g^{-1}$. So, up to scaling of $S$, the
+tangent vector belongs to the score $\frac1\theta\operatorname{Re}(gD'D^{-1}g^{-1})\in P$. As in the proof of Theorem~\ref{thm:sinh-classification}, no nonzero traceless $D'D^{-1}$ gives the score zero, so
+$\dim P=n-1$ and the set is an integral manifold. It is connected, and it is closed in $\mathcal{S}_n$, because $d_i=w_i^*\rho^\theta w_i$ is a continuous function on $\mathcal{S}_n$ and is positive for every faithful state.
+\end{proof}
+\proves{cor:pure-state-mixtures}\uses{lem:sinh-flow,thm:sinh-classification,thm:global-det-retraction}
+
+These families are known. Matsumoto characterizes families with commuting right logarithmic
+derivatives in this form~\cite[Theorem~3]{Matsumoto05} and studies the mixtures of independent pure
+states~\cite[Section~4.1]{Matsumoto10}. Here they show that the hypothesis $f(0^+)>0$ in Theorem~\ref{thm:lie-triple} cannot be omitted.
+
+\begin{example}[A leaf whose score space is not a Lie triple system]\label{ex:non-lie-triple}
+\uses{cor:pure-state-mixtures,thm:lie-triple}
+For the harmonic mean take $v_1=e_1$, $v_2=e_1+e_2$, $v_3=e_2+e_3$ in $\mathbb{C}^3$. The leaf consists of the states proportional to
+\[
+ \begin{pmatrix}d_1+d_2&d_2&0\\ d_2&d_2+d_3&d_3\\ 0&d_3&d_3\end{pmatrix},\qquad d_i>0,
+\]
+and $P$ is spanned, modulo scalars, by
+\[
+ A=\begin{pmatrix}1&-\frac12&\frac12\\ -\frac12&0&0\\ \frac12&0&0\end{pmatrix},\qquad
+ B=\begin{pmatrix}0&0&0\\ 0&0&\frac12\\ 0&\frac12&1\end{pmatrix}.
+\]
+Here
+\[
+ 4[[A,B],A]=\begin{pmatrix}0&-1&-1\\ -1&1&0\\ -1&0&-1\end{pmatrix}
+\]
+is not in $P+\mathbb{R}I$. An element $xA+yB+zI$ with the same off-diagonal entries would need $-\frac x2=-1$ and $\frac x2=-1$. So $P$ is not a Lie triple system. By
+Theorem~\ref{thm:lie-triple} it has no leaf at any state for any metric with $f(0^+)>0$.
+\end{example}
+
+For real symmetric scores, on the other hand, the answer is the same as for the power family with $q>0$ (Remark~\ref{rem:real-slice}).
+
+\begin{corollary}[Real symmetric scores]\label{cor:sinh-real}
+\uses{thm:sinh-classification,cor:universal-leaves}
+Let $n\ge3$ and let $P$ be the space of traceless real symmetric matrices. For the metric~\eqref{eq:sinh-family}, $F_P$ admits a local integral manifold through
+$\rho$ if and only if $\rho$ is real.
+\end{corollary}
+
+\begin{proof}
+The real states form the leaf of Corollary~\ref{cor:universal-leaves} through $I/n$. Conversely, let a leaf pass through $\rho$, and
+let $\mathfrak{h}=e^Z(\mathfrak{m}+[\mathfrak{m},\mathfrak{m}])e^{-Z}$. By the first part of~\eqref{eq:sinh-criterion} and the Jacobi identity this is a real Lie algebra. The real part of $e^Z\mathfrak{m}e^{-Z}$ is $\cosh(\operatorname{ad}_Z)\mathfrak{m}=P$, and that of
+$e^Z[\mathfrak{m},\mathfrak{m}]e^{-Z}$ is in $P$ by the second part, so $\operatorname{Re}\mathfrak{h}=P$. Write its elements as $W=s+a+\mathrm{i}s'$ with
+$s=\operatorname{Re}W$ and $s'$ real symmetric and $a$ real skew. The Hermitian part of $[W_1,W_2]$ is real, and its imaginary part gives
+\[
+ [s_1,s_2']=[s_2,s_1'] .
+\]
+If $s_1=0$, then $s_1'$ commutes with all of $P$, so it is a scalar, and $s_1'=0$ because it is traceless. Hence $s'=\Theta s$ for a linear map $\Theta:P\to P$ with
+\begin{equation}\label{eq:theta-commutator}
+ [s_1,\Theta s_2]=[s_2,\Theta s_1]\qquad(s_1,s_2\in P).
+\end{equation}
+We show that $\Theta=0$, so that $\mathfrak{h}$ is real. Fix an orthonormal basis of $\mathbb{R}^n$, let $D=\operatorname{diag}(d_1,\ldots,d_n)$ and $D'$ be traceless, and put
+$X=E_{12}+E_{21}$. By~\eqref{eq:theta-commutator} for $D,D'$, $(d_i-d_j)(\Theta D')_{ij}=(d_i'-d_j')(\Theta D)_{ij}$, so $(\Theta D)_{23}=c\,(d_2-d_3)$ with $c$ independent of $D$. The
+$(1,3)$ entry of~\eqref{eq:theta-commutator} for $D,X$ is $(d_1-d_3)(\Theta X)_{13}=(\Theta D)_{23}$, and $d_1=d_3\ne d_2$ gives $c=0$. The same holds for all pairs of
+indices, so $\Theta D$ is diagonal. The $(1,2)$ entry is
+$(d_1-d_2)(\Theta X)_{12}=(\Theta D)_{22}-(\Theta D)_{11}$. With the corresponding identities for the other pairs of indices, the sum over a cycle of three indices shows that the
+factors $(\Theta X)_{12},\ldots$ are all equal to one number $\mu$. Hence $\Theta D=-\mu D$ for all diagonal $D$, and $(\Theta X)_{12}=\mu$. The matrices $X$ and
+$E_{11}+E_{22}-2E_{33}$ are both diagonal in the basis obtained by replacing $e_1,e_2$ with $(e_1\pm e_2)/\sqrt2$. In that basis $\Theta$ is also a scalar on diagonal matrices, and the second matrix shows that the scalar
+is $-\mu$. So $\Theta X=-\mu X$, whose $(1,2)$ entry is $-\mu=\mu$. Thus $\mu=0$, and $\Theta$ vanishes on diagonal matrices in every orthonormal basis.
+
+For $X\in\mathfrak{m}$ the matrix $W=e^ZXe^{-Z}$ is real and satisfies $WS=SW^T$, and $\operatorname{Re}W$ runs over $P$. Let $S=Q+\mathrm{i}R$ with $Q$ real
+positive definite and $R$ real skew. Then $WQ=QW^T$ and $WR=RW^T$. So $W'=Q^{-1/2}WQ^{1/2}$ is real symmetric and traceless, and it commutes with
+$R'=Q^{-1/2}RQ^{-1/2}$. The map $X\mapsto W'$ is injective, so $W'$ runs over all of $P$. Therefore $R'$ is a scalar, and being skew it is
+zero. Thus $S$ and $\rho$ are real.
+\end{proof}
+\proves{cor:sinh-real}\uses{thm:sinh-classification,cor:universal-leaves,eq:sinh-criterion}
+
+\section{Conclusion and open problems}\label{sec:conclusion}
+In log coordinates every score field is $g(\operatorname{ad}_L)A$, and every bracket is
+the field of one further score, whose weights measure how far $b(r)=(e^r-1)/f(e^r)$ is
+from being additive. BKM is the additive case and the power family is the case of the
+$\tanh$ addition law. On two levels the bracket score never leaves $P$, so every qubit score space
+integrates. On three levels it can, and one qutrit leaf decides the metric
+(Theorem~\ref{thm:single-witness}).
+
+Two further mechanisms turn this local formula into classifications. The determinant
+retraction extends any local leaf to a global one and supplies a center at which to test it
+(Theorems~\ref{thm:global-det-retraction} and~\ref{thm:all-state-qutrit}). The flow to
+infinity aligns a leaf with any of its scores, which gives the matching criterion for
+diagonal scores and the Lie triple criterion for all others
+(Theorems~\ref{thm:matching-converse} and~\ref{thm:lie-triple}). The second mechanism needs
+$k$ to have a divergent integral, or $f(0^+)>0$. Without it, the determinant center takes the place of the point at infinity. All brackets vanish
+there. If the triple function is strictly monotone, no state with connected coherence graph on at least four vertices and at least three levels has
+this property, and a derivative excludes centers with two levels (Theorem~\ref{thm:monotone-triple}). For the harmonic and geometric means the score flows are geodesics, and all score spaces are
+classified (Theorem~\ref{thm:sinh-classification}).
+
+Three concrete problems remain open:
+\begin{enumerate}
+\item \emph{Matching converse without monotonicity.} For $n\ge 4$, let $f$ lie
+      outside $\{f_q:0\le q\le 1\}$ with $\int_0^1 f(t)\,dt/t<\infty$, and suppose that its triple
+      function~\eqref{eq:triple-function} is not strictly monotone, for example
+      $f(t)=\frac12(t^\theta+t^{1-\theta})$ with $0<\theta<\frac12-\sqrt{3/44}$. Does every connected coherence component of
+      size at least $4$ obstruct local integrability of diagonal scores? A leaf would have a
+      center where all brackets vanish, and $\det M$ would vanish at each of its states with simple
+      spectrum (Theorem~\ref{thm:higher-n-regular}).
+\item \emph{Detection length at singular frames.} Theorem~\ref{thm:exact-length}
+      gives the exact first Lie-bracket escape length on regular irreducible
+      qutrit frames. Determining the exact length at repeated-eigenvalue or
+      singular-$M$ non-block points (where non-existence is already settled by
+      Theorem~\ref{thm:all-state-qutrit}) remains open.
+\item \emph{Pointwise noncommuting classification.} Let $n\ge3$. Outside
+      BKM, the power family and the family~\eqref{eq:sinh-family}, which pairs $(\rho,P)$ with $P$ noncommuting and
+      proper admit a local integral leaf? For every $f$,
+      Corollary~\ref{cor:universal-leaves} supplies the leaves through states
+      commuting with $P$ when $P$ is a Lie triple system. When $f(0^+)>0$,
+      Theorem~\ref{thm:lie-triple} shows that no other $P$ integrates anywhere,
+      and the states off these leaves remain open. When $f(0^+)=0$,
+      it is also open which $P$ integrate at some state.
+\end{enumerate}
+
+\appendix
 \section{Further results}\label{sec:further}
-The results of this section refine the classification. None is used in the proofs of the
+The results of this appendix refine the classification. None is used in the proofs of the
 theorems above.
 
 \subsection{Detection lengths for qutrits}\label{sec:detection}
 At which order of iterated brackets does non-integrability first appear? Let $n=3$, let
-$P$ be the diagonal scores, and set
-\begin{equation}\label{eq:C-kernel}
- C(x,y)=k(x)k(y)-k(x+y)\bigl(k(x)+k(y)\bigr)=-k(x+y)\,\gamma(x,y).
-\end{equation}
-In an eigenframe, $[F_A,F_B](\rho)=[T,\operatorname{diag}(\lambda)]$ with
-$T_{ij}=-k(s_i-s_j)\beta_{ij}$, that is
+$P$ be the diagonal scores. The \emph{length} of an iterated bracket of $F_{E_{11}}$ and $F_{E_{22}}$ is the number of its factors. For $xy(x+y)\ne0$ let $\Upsilon(x,y)=-k(x+y)\gamma(x,y)$, which extends~\eqref{eq:triple-function} to gaps of any sign.
+In an eigenframe, $[F_A,F_B](\rho)=[T,\operatorname{diag}(\lambda)]$ with $T_{ii}=0$ and
+$T_{ij}=-k(s_i-s_j)\beta_{ij}$ for $i\ne j$, that is
 \begin{equation}\label{eq:T-ij}
- T_{ij}=\sum_{l=1}^nC(s_i-s_l,s_l-s_j)(A_{il}B_{lj}-B_{il}A_{lj}),
- \qquad C(0,r)=C(r,0)=-h(r).
+ T_{ij}=\sum_{l=1}^n\Upsilon(s_i-s_l,s_l-s_j)(A_{il}B_{lj}-B_{il}A_{lj}),
+ \qquad \Upsilon(0,r)=\Upsilon(r,0)=-h(r).
 \end{equation}
 We call a state with connected coherence graph \emph{non-block}.
 
-\begin{theorem}[Exact detection length on regular irreducible frames]\label{thm:exact-length}
-\uses{thm:all-state-qutrit,prop:regular-qutrit,lem:two-gap-bracket,lem:k-decreasing,lem:addition-law,eq:power-family,eq:C-kernel}
+\begin{lemma}[Vanishing order and bracket length]\label{lem:order-length}
+\uses{eq:T-ij}
+Let $\rho\in\mathcal{S}_3$ be regular, let $T$ be the matrix~\eqref{eq:T-ij} for $A=E_{11}$, $B=E_{22}$, and let $m\ge0$. If all entries of $T$ vanish at $\rho$ to order at least $m$, then all brackets
+of $F_{E_{11}},F_{E_{22}}$ of length between $2$ and $m+1$ vanish at $\rho$. If in addition $F_H^mT_{ij}(\rho)\ne0$ for some $H\in P$ and some $i\ne j$, then some bracket of length $m+2$ is transverse to $F_P(\rho)$.
+\end{lemma}
+
+\begin{proof}
+Fix a local analytic eigenframe. In the frame of the tangent bundle that it defines, the coefficients of $[F_{E_{11}},F_{E_{22}}]$ are the real and imaginary parts of $(\lambda_j-\lambda_i)T_{ij}$, $i<j$. A change of phases of the eigenframe multiplies
+$T_{ij}$ by a unimodular function, which changes neither the vanishing order nor the condition on $F_H^mT_{ij}(\rho)$.
+Bracketing with $F_{E_{11}}$ or $F_{E_{22}}$ lowers the vanishing order of a vector field by at most one, and by the Jacobi identity the brackets of length $m'+2$ are spanned by those obtained from $[F_{E_{11}},F_{E_{22}}]$ by
+$m'$ successive brackets with these fields. This is the first claim. In $\operatorname{ad}_{F_H}^m[F_{E_{11}},F_{E_{22}}](\rho)$ all terms in which the frame is differentiated vanish, so
+its coefficients are the real and imaginary parts of $(\lambda_j-\lambda_i)F_H^mT_{ij}(\rho)$. It is a nonzero off-diagonal vector, hence transverse to $F_P(\rho)$, because $M$ is invertible. Expanding $H$ in $E_{11},E_{22}$ gives the second claim.
+\end{proof}
+
+\begin{theorem}[Exact detection length at regular non-block states]\label{thm:exact-length}
+\uses{thm:all-state-qutrit,prop:regular-qutrit,lem:two-gap-bracket,lem:k-decreasing,lem:addition-law,eq:power-family,eq:triple-function}
 Let $f$ be outside $\{f_q:0\le q\le 1\}$ (so $h$ is nonconstant) and let
 $\rho\in\mathcal{S}_3$ be a regular non-block state with eigenframe $U$ and
 positive log gaps $x=s_1-s_2$, $y=s_2-s_3$, $z=x+y$. At most one entry of $U$
-vanishes. Set $a=-C(x,y)$ at $\rho$. For each of the three unordered column
+vanishes. Set $a=-\Upsilon(x,y)$ at $\rho$. For each of the three unordered column
 pairs (counted separately even if $x=y$), let $\delta=1$ if the remaining
 column has a zero entry (the \emph{hidden} pair) and $\delta=0$ otherwise
 (the \emph{visible} pairs). Then the shortest Lie bracket of $F_{E_{11}},F_{E_{22}}$
@@ -1531,13 +2067,13 @@ $h(t)\neq a$.
 \end{theorem}
 
 \begin{proof}
-\uses{thm:all-state-qutrit,prop:regular-qutrit,lem:two-gap-bracket,lem:k-decreasing,lem:addition-law,lem:log-velocity,eq:C-kernel,eq:T-ij}
+\uses{thm:all-state-qutrit,prop:regular-qutrit,lem:two-gap-bracket,lem:k-decreasing,lem:addition-law,lem:log-velocity,lem:order-length,eq:triple-function,eq:T-ij}
 If two entries of $U$ vanished in the same row or column, $\rho$ would lie in
 a block slice; if two zeros lay in distinct rows and columns, orthogonality of
 those two columns would force a third zero. Thus at most one entry of $U$
 vanishes.
 
-Put $S=C(x,y)$. By oddness of $k$, $S=C(z,-y)=C(-x,z)$, so the three
+Put $S=\Upsilon(x,y)$. By oddness of $k$, $S=\Upsilon(z,-y)=\Upsilon(-x,z)$, so the three
 off-diagonal entries of $T$ in~\eqref{eq:T-ij} equal the respective
 intermediate minors times $S+h(x)$, $S+h(y)$, and $S+h(z)$. Direct
 differentiation gives
@@ -1561,13 +2097,7 @@ of $M$. If $m\ge 1$, then
 $\operatorname{ord}(S+a)\ge m+1$ by the consequence of~\eqref{eq:S-diff}. Thus a pair realizing
 $m$ has a nonzero degree-$m$ leading term purely from $h(t)-a$, while all
 lower jets of $[F_{E_{11}},F_{E_{22}}]$ vanish at $\rho$. By invertibility of
-$M$, choose $H\in P$ with $dt(F_H)\neq 0$; applying $\mathrm{ad}_{F_H}^m$ to
-$[F_{E_{11}},F_{E_{22}}]$ produces a nonzero off-diagonal vector transverse to
-$F_P(\rho)$ (distinct off-diagonal entries cannot cancel, and derivatives of
-the moving frame multiply vanishing lower jets). By the Jacobi identity, nested
-brackets span all words of length $\ge 2$, and each bracket lowers vanishing
-order by at most $1$, so all shorter words vanish at $\rho$, while
-expanding $H$ in $E_{11},E_{22}$ shows that some word of length $m+2$ is transverse.
+$M$, choose $H\in P$ with $dt(F_H)\neq 0$. Then $F_H^mT_{ij}(\rho)\ne0$ for this pair, and Lemma~\ref{lem:order-length} gives the length $m+2$.
 
 \emph{Case 2: Exactly one entry $U_{bl}=0$.}
 The visible columns $i,j$ are zero-free, so both visible intermediate minors
@@ -1595,10 +2125,9 @@ $m_{\mathrm{hid}}(S+a)=O(\mathrm{dist}^{m+1})$ cannot cancel the nonzero
 degree-$m$ part of $m_{\mathrm{hid}}(h(t_0)-a)$ (including at $m=1$); choosing
 a score $H\in P$ outside the two at-most-one-dimensional real kernels of
 $H\mapsto dm_{\mathrm{hid}}(F_H(\rho))$ and $H\mapsto dt_0(F_H(\rho))$ makes
-$\mathrm{ad}_{F_H}^m([F_{E_{11}},F_{E_{22}}])(\rho)$ nonzero in entry $(i,j)$
-and transverse to $F_P(\rho)$. If instead the hidden order is at least $m$,
+$F_H^mT_{ij}(\rho)\ne0$, while all entries of $T$ vanish to order at least $m$. Lemma~\ref{lem:order-length} gives the length $m+2$. If instead the hidden order is at least $m$,
 then $\operatorname{ord}(S+a)\ge m+1$, $T_{\mathrm{hid}}=O(\mathrm{dist}^{m+1})$,
-and a visible pair of order $m$ escapes at length $m+2$.
+and a visible pair of order $m$ escapes at length $m+2$, by Lemma~\ref{lem:order-length} with $H$ chosen as in Case 1.
 \end{proof}
 
 \begin{proposition}[Arbitrary detection delays and finite-query limit]\label{prop:all-delays}
@@ -1608,8 +2137,8 @@ and a visible pair of order $m$ escapes at length $m+2$.
 At the fixed commuting witness $\rho_*$ of~\eqref{eq:witness-state}, for every
 integer $m\ge 0$ there exists a normalized symmetric operator monotone function
 $f$ with exact first escape length $\operatorname{len}(\rho_*,f)=m+2$. Moreover, no
-deterministic finite adaptive oracle querying finitely many values and
-derivatives of $f$ at adaptively chosen positive arguments can decide
+deterministic procedure that asks for finitely many values and
+derivatives of $f$ at positive arguments, each chosen depending on the earlier answers, can decide
 integrability of $(\rho_*,P)$ uniformly over all normalized symmetric operator
 monotone functions.
 \end{proposition}
@@ -1634,14 +2163,14 @@ Then $k_\varepsilon-k_0$ vanishes to order at least $m+1$ at $\pm a$ and exact
 order $m+1$ at $\pm b$, so $h_\varepsilon$ vanishes to order at least $m$ at
 $a$ and exact order $m$ at $b$. In particular, $w\perp G_0(a),G_0(b)$ forces
 $k_\varepsilon(a)=k_0(a)$ and $k_\varepsilon(b)=k_0(b)$, hence exact equality
-$C_\varepsilon(a,a)=C_0(a,a)=0$. Moreover, $f_\varepsilon\notin\{f_q:0\le q\le 1\}$:
+$\Upsilon_\varepsilon(a,a)=\Upsilon_0(a,a)=0$. Moreover, $f_\varepsilon\notin\{f_q:0\le q\le 1\}$:
 for $m\ge 1$, $h_\varepsilon$ has finite exact vanishing order $m$ at $b$ and
 is therefore nonconstant; for $m=0$, $h_\varepsilon(b)\neq 0$ while
-$C_\varepsilon(a,a)=0$, whereas every $f_q$ satisfies $C_q(a,a)=-h_q(b)$.
+$\Upsilon_\varepsilon(a,a)=0$, whereas every $f_q$ satisfies $\Upsilon_q(a,a)=-h_q(b)$.
 Applying Theorem~\ref{thm:exact-length} with target value
-$-C_\varepsilon(a,a)=0$ gives exact length $\operatorname{len}(\rho_*,f_\varepsilon)=m+2$.
+$-\Upsilon_\varepsilon(a,a)=0$ gives exact length $\operatorname{len}(\rho_*,f_\varepsilon)=m+2$.
 
-For the finite-query limit, run any deterministic adaptive jet oracle on BKM
+For the finite-query limit, run any such procedure on BKM
 $f_0(u)=\int_0^1 \frac{1}{2}(u^s+u^{1-s})\,ds$ and adjoin the second jet at
 $u=1$ ($f_0(1)=1$, $f_0'(1)=1/2$, $f_0''(1)=-1/6$). The finite vector of all
 queried derivatives lies in the convex hull of the compact curve of
@@ -2026,50 +2555,6 @@ $H_f(r_0)/H_f(\infty)=\exp(-\int_{r_0}^\infty k_f(r)\,dr)\ge H_{\tilde{f}}(r_0)/
 which shrinks each boundary radius $\sqrt{1-(H_f(r_0)/H_f(\infty))^2|\hat{n}_{0,\perp}|^2}$
 in Proposition~\ref{prop:qubit-boundary} and~\eqref{eq:matching-region}.
 \end{proof}
-
-\section{Conclusion and open problems}\label{sec:conclusion}
-In log coordinates every score field is $g(\operatorname{ad}_L)A$, and every bracket is
-the field of one further score, whose weights measure how far $b(r)=(e^r-1)/f(e^r)$ is
-from being additive. BKM is the additive case and the power family is the case of the
-$\tanh$ addition law. On two levels the bracket score never leaves $P$, so every qubit score space
-integrates. On three levels it can, and one qutrit leaf decides the metric
-(Theorem~\ref{thm:single-witness}).
-
-Two further mechanisms turn this local formula into classifications. The determinant
-retraction extends any local leaf to a global one and supplies a center at which to test it
-(Theorems~\ref{thm:global-det-retraction} and~\ref{thm:all-state-qutrit}). The flow to
-infinity aligns a leaf with any of its scores, which gives the matching criterion for
-diagonal scores and the Lie triple criterion for all others
-(Theorems~\ref{thm:matching-converse} and~\ref{thm:lie-triple}). The second mechanism needs
-$k$ to have a divergent integral, or $f(0^+)>0$. Beyond that range the diagonal question is
-settled for the metrics~\eqref{eq:sinh-family}, whose weights separate, and the remaining
-questions are the following.
-
-Three concrete problems remain open:
-\begin{enumerate}
-\item \emph{Matching converse for convergent boundary integral.} For $n\ge 4$
-      and $f$ outside $\{f_q:0\le q\le 1\}$ with $\int_0^1 f(t)\,dt/t<\infty$, does every connected coherence component of
-      size at least $4$ obstruct local integrability of diagonal scores $F_P$?
-      Theorem~\ref{thm:matching-converse} settles the divergent case and
-      Theorem~\ref{thm:sinh-family} the metrics~\eqref{eq:sinh-family}, whose bracket weights
-      separate. In general
-      Theorem~\ref{thm:higher-n-regular} reduces the question to a connected leaf on which
-      $\det M\equiv 0$ everywhere on the simple-spectrum locus, so that the generic rank of
-      $ds|_\Lambda$ is between $1$ and $n-2$, where $n\ge4$ is the component size.
-\item \emph{Detection length at singular frames.} Theorem~\ref{thm:exact-length}
-      gives the exact first Lie-bracket escape length on regular irreducible
-      qutrit frames. Determining the exact length at repeated-eigenvalue or
-      singular-$M$ non-block points (where non-existence is already settled by
-      Theorem~\ref{thm:all-state-qutrit}) remains open.
-\item \emph{Pointwise noncommuting classification.} Let $n\ge3$. Outside
-      BKM and the power family, which pairs $(\rho,P)$ with $P$ noncommuting and
-      proper admit a local integral leaf? For every $f$,
-      Corollary~\ref{cor:universal-leaves} supplies the leaves through states
-      commuting with $P$ when $P$ is a Lie triple system. When $f(0^+)>0$,
-      Theorem~\ref{thm:lie-triple} shows that no other $P$ integrates anywhere,
-      and the states off these leaves remain open. When $f(0^+)=0$ it is also open
-      which $P$ integrate at some state.
-\end{enumerate}
 
 \input{references}
 \end{document}

@@ -3,10 +3,6 @@
   {Score}{Traceless Hermitian $n\times n$ matrix}
   {Element of the score space $P$, whose exponential, divided by its trace, is a state of the family.}
   {}{paper-start}
-\ReaderSymbol{paper-start}{n}
-  {Hilbert-space dimension}{Positive integer}
-  {Number of levels of the finite-dimensional quantum system; states are $n\times n$ density matrices.}
-  {}{paper-start}
 \ReaderSymbol{paper-start}{g_f}
   {Petz monotone metric}{Riemannian metric}
   {Normalized symmetric monotone metric on faithful density matrices determined by the operator monotone function $f$.}
@@ -18,14 +14,6 @@
 \ReaderSymbol{paper-start}{f}
   {Operator monotone function}{Function $(0,\infty)\to(0,\infty)$}
   {Function determining the metric $g_f$, normalized by $f(1)=1$ and symmetric in the sense $tf(1/t)=f(t)$. Here $f(0^+)$ is its limit at $0$.}
-  {}{paper-start}
-\ReaderSymbol{paper-start}{f_q}
-  {Power monotone family}{One-parameter family of functions}
-  {Operator monotone function $f_q(t)=\frac{q(t-1)(t^q+1)}{2(t^q-1)}$ for $0<q\le 1$, with $f_0(t)=(t-1)/\log t$ (BKM).}
-  {}{paper-start}
-\ReaderSymbol{paper-start}{q}
-  {Power exponent}{Real parameter in $[0,1]$}
-  {Parameter indexing the power monotone metrics $f_q$, with $q=0$ giving BKM, $q=1/2$ Wigner--Yanase, and $q=1$ SLD.}
   {}{paper-start}
 \ReaderSymbol{paper-start}{b}
   {Gap function of the metric}{Odd function on $\mathbb{R}$}
@@ -45,7 +33,10 @@
   {}{paper-start}
 
 % sec:intro
-\ReaderUse{sec:intro}{paper-start}{n}
+\ReaderSymbol{sec:intro}{n}
+  {Hilbert-space dimension}{Positive integer}
+  {Number of levels of the finite-dimensional quantum system; states are $n\times n$ density matrices.}
+  {}{sec:intro}
 \ReaderSymbol{sec:intro}{\mathcal{S}_n}
   {Faithful state manifold}{Real-analytic manifold}
   {Manifold of positive definite Hermitian $n\times n$ matrices with trace one. The subscript gives the dimension.}
@@ -179,7 +170,10 @@
   {BKM operator monotone function}{Function $(0,\infty)\to(0,\infty)$}
   {The Bogoliubov--Kubo--Mori function $f_0(t)=(t-1)/\log t$, the $q=0$ endpoint of the power family.}
   {}{sec:intro}
-\ReaderUse{sec:intro}{paper-start}{f_q}
+\ReaderSymbol{sec:intro}{f_q}
+  {Power monotone family}{One-parameter family of functions}
+  {Operator monotone function $f_q(t)=\frac{q(t-1)(t^q+1)}{2(t^q-1)}$ for $0<q\le 1$, with $f_0(t)=(t-1)/\log t$ (BKM).}
+  {}{sec:intro}
 \ReaderSymbol{sec:intro}{f_1}
   {SLD function}{Operator monotone function}
   {Symmetric logarithmic derivative function $f_1(t)=(t+1)/2$.}
@@ -188,7 +182,10 @@
   {Wigner--Yanase function}{Operator monotone function}
   {Power family member $f_q$ at $q=1/2$, equal to $(1+\sqrt t)^2/4$.}
   {}{sec:intro}
-\ReaderUse{sec:intro}{paper-start}{q}
+\ReaderSymbol{sec:intro}{q}
+  {Power exponent}{Real parameter in $[0,1]$}
+  {Parameter indexing the power monotone metrics $f_q$, with $q=0$ giving BKM, $q=1/2$ Wigner--Yanase, and $q=1$ SLD.}
+  {}{sec:intro}
 \ReaderSymbol{sec:intro}{L}
   {Log coordinate}{Matrix in $\mathrm{Herm}_0(n)$}
   {Traceless part of $\log\rho$, with eigenvalues $s_1,\ldots,s_n$. It determines $\rho=e^L/\operatorname{Tr}e^L$.}
@@ -207,8 +204,12 @@
   {With an argument, the function $b(r)=(e^r-1)/f(e^r)$ determined by the metric. In the definition of the coherence graph, the second endpoint of an edge.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{g}
-  {Stretching function}{Even positive function on $\mathbb{R}$}
-  {Function $g(r)=r/b(r)$ with $g(0)=1$, by which the metric rescales the entries of a score according to the log gaps.}
+  {Stretching function, or group element}{Even positive function on $\mathbb{R}$, or invertible complex $n\times n$ matrix}
+  {In the flow of $F_A$, the function $g(r)=r/b(r)$ with $g(0)=1$, by which the metric rescales the entries of a score according to the log gaps. In $\rho\mapsto(g\rho^qg^*)^{1/q}/\operatorname{Tr}[(g\rho^qg^*)^{1/q}]$, an element of $GL(n,\mathbb{C})$.}
+  {}{sec:intro}
+\ReaderSymbol{sec:intro}{GL(n,\mathbb{C})}
+  {General linear group}{Lie group}
+  {Group of invertible complex $n\times n$ matrices.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{r}
   {Log gap}{Real number}
@@ -216,11 +217,15 @@
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{x}
   {First gap}{Real number}
-  {Log gap $s_i-s_l$ from level $i$ to the intermediate level $l$.}
+  {In the bracket weight, the log gap $s_i-s_l$ from level $i$ to the intermediate level $l$. In $\Upsilon(x,y)$, the first of two consecutive gaps between three levels.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{y}
   {Second gap}{Real number}
-  {Log gap $s_l-s_j$ from the intermediate level $l$ to level $j$.}
+  {In the bracket weight, the log gap $s_l-s_j$ from the intermediate level $l$ to level $j$. In $\Upsilon(x,y)$, the second of two consecutive gaps between three levels.}
+  {}{sec:intro}
+\ReaderSymbol{sec:intro}{\Upsilon}
+  {Triple function}{Function of two gaps}
+  {Function $\Upsilon(x,y)=k(x)k(y)-k(x+y)(k(x)+k(y))$ with $k=1/b$, for three levels with consecutive gaps $x$ and $y$.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{\mathbf{1}}
   {All-ones vector}{Column vector in $\mathbb{R}^3$}
@@ -260,17 +265,9 @@
   {Determinant retraction}{Real-analytic map $\mathcal{S}_n\to\mathcal{B}$}
   {Retraction along which the determinant increases and the expectations tend to zero. When $F_P$ has an integral manifold through $\rho$, the state $c(\rho)$ is the unique determinant maximizer on the maximal one.}
   {}{sec:intro}
-\ReaderSymbol{sec:intro}{X_v}
-  {Horizontal expectation lift}{Vector field in $F_P$}
-  {The vector field in $F_P$ with $du(X_v)=v$, along which expectations move with constant velocity $v$.}
-  {}{sec:intro}
 \ReaderSymbol{sec:intro}{G}
-  {Gram matrix, or Lie group}{Positive definite $d\times d$ matrix, or Lie group}
-  {Matrix with entries $g_f(F_{A_i},F_{A_j})$ in the formula for $d\log\det(\rho)[X_v]$. In the phrase $G$-dual connection it is a Lie group acting on states.}
-  {}{sec:intro}
-\ReaderSymbol{sec:intro}{v}
-  {Expectation velocity}{Vector in $\mathbb{R}^d$}
-  {Constant velocity of the expectation vector along $X_v$.}
+  {Lie group}{Lie group}
+  {In the phrase $G$-dual connection, a Lie group acting on states.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{\Gamma}
   {Coherence graph}{Simple undirected graph}
@@ -312,7 +309,7 @@
   {}{thm:all-state-qutrit}
 
 % sec:two-gap
-\ReaderUse{sec:two-gap}{paper-start}{n}
+\ReaderUse{sec:two-gap}{sec:intro}{n}
 \ReaderSymbol{sec:two-gap}{\mathcal{S}_n}
   {Faithful state manifold}{Real-analytic manifold}
   {Manifold of positive definite Hermitian $n\times n$ matrices with trace one. The subscript gives the dimension.}
@@ -359,8 +356,8 @@
 \ReaderUse{sec:two-gap}{sec:intro}{I}
 \ReaderUse{sec:two-gap}{sec:intro}{\mathrm{Herm}_0(n)}
 \ReaderUse{sec:two-gap}{sec:intro}{f_0}
-\ReaderUse{sec:two-gap}{paper-start}{f_q}
-\ReaderUse{sec:two-gap}{paper-start}{q}
+\ReaderUse{sec:two-gap}{sec:intro}{f_q}
+\ReaderUse{sec:two-gap}{sec:intro}{q}
 \ReaderSymbol{sec:two-gap}{\lambda_i}
   {Eigenvalue}{Positive real number}
   {The eigenvalue of $\rho$ with the given index. The eigenvalues sum to $1$.}
@@ -372,9 +369,10 @@
   {}{sec:two-gap}
 \ReaderUse{sec:two-gap}{sec:intro}{\operatorname{ad}_L}
 \ReaderUse{sec:two-gap}{sec:intro}{s_i}
+\ReaderAlias{sec:two-gap}{s_i}{s_p,s_q}
 \ReaderSymbol{sec:two-gap}{s}
-  {Vector of log eigenvalues}{Vector in $\mathbb{R}^n$}
-  {Vector $(s_1,\ldots,s_n)$ of eigenvalues of $L$ along a moving eigenframe.}
+  {Vector of log eigenvalues, or level}{Vector in $\mathbb{R}^n$, or real number}
+  {Vector $(s_1,\ldots,s_n)$ of eigenvalues of $L$ along a moving eigenframe. In $\Upsilon[s,s',s'']$ the three letters are levels, that is, real numbers.}
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{i}
   {Matrix index}{Integer in $\{1,\ldots,n\}$}
@@ -456,11 +454,19 @@
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{x}
   {First gap}{Real number}
-  {First argument of $\gamma$, in the role of $s_i-s_l$.}
+  {First argument of $\gamma$, in the role of $s_i-s_l$. In $\Upsilon(x,y)$, the first of two consecutive gaps between three levels, a positive number.}
   {}{sec:two-gap}
 \ReaderSymbol{sec:two-gap}{y}
   {Second gap}{Real number}
-  {Second argument of $\gamma$, in the role of $s_l-s_j$.}
+  {Second argument of $\gamma$, in the role of $s_l-s_j$. In $\Upsilon(x,y)$, the second of two consecutive gaps between three levels, a nonnegative number.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{z}
+  {Third gap}{Real number}
+  {Number $-(x+y)$, so that $x+y+z=0$.}
+  {}{sec:two-gap}
+\ReaderSymbol{sec:two-gap}{\Upsilon}
+  {Triple function}{Function of two gaps, or of three levels}
+  {Function $\Upsilon(x,y)=k(x)k(y)-k(x+y)(k(x)+k(y))$ for $x,y>0$, with $\Upsilon(x,0)=-h(x)$. In square brackets its arguments are three levels, in any order, whose consecutive gaps are $x$ and $y$.}
   {}{sec:two-gap}
 
 % proof-lem:log-velocity
@@ -540,6 +546,12 @@
 \ReaderUse{proof-prop:block-reduction}{prop:block-reduction}{a_c}
 \ReaderUse{proof-prop:block-reduction}{prop:block-reduction}{P_c}
 \ReaderUse{proof-prop:block-reduction}{prop:block-reduction}{F_{P_c}}
+\ReaderUse{proof-prop:block-reduction}{prop:block-reduction}{A_c^0}
+\ReaderUse{proof-prop:block-reduction}{prop:block-reduction}{\sigma_c}
+\ReaderSymbol{proof-prop:block-reduction}{F_{A_c^0}}
+  {Block gradient field}{Vector field on the states of size $n_c$}
+  {Expectation gradient of the traceless score block $A_c^0$, taken for the same $f$ on the state space of block $c$.}
+  {}{prop:block-reduction}
 
 % lem:two-gap-bracket
 \ReaderSymbol{lem:two-gap-bracket}{r}
@@ -693,7 +705,7 @@
 \ReaderUse{proof-prop:qubit-boundary}{paper-start}{dt}
 
 % sec:global
-\ReaderUse{sec:global}{paper-start}{n}
+\ReaderUse{sec:global}{sec:intro}{n}
 \ReaderSymbol{sec:global}{\mathcal{S}_n}
   {Faithful state manifold}{Real-analytic manifold}
   {Manifold of positive definite Hermitian $n\times n$ matrices with trace one. The subscript gives the dimension.}
@@ -914,6 +926,75 @@
   {Ratio of the circumference of a circle to its diameter.}
   {}{ex:affine-separation}
 
+% prop:center-bracket
+\ReaderSymbol{prop:center-bracket}{\Lambda}
+  {Maximal leaf}{Closed submanifold of $\mathcal{S}_n$}
+  {Maximal connected integral manifold of $F_P$, which is assumed to exist.}
+  {}{prop:center-bracket}
+\ReaderSymbol{prop:center-bracket}{\omega}
+  {Center of the leaf}{State in $\Lambda$}
+  {Unique determinant maximizer of $\Lambda$, where every score in $P$ has expectation zero.}
+  {}{prop:center-bracket}
+\ReaderSymbol{prop:center-bracket}{L_\omega}
+  {Log coordinate of the center}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Traceless part of $\log\omega$.}
+  {}{prop:center-bracket}
+\ReaderSymbol{prop:center-bracket}{A}
+  {First score}{Matrix in $P$}
+  {Arbitrary score in $P$.}
+  {}{prop:center-bracket}
+\ReaderSymbol{prop:center-bracket}{B}
+  {Second score}{Matrix in $P$}
+  {Arbitrary score in $P$, paired with $A$ in the bracket score.}
+  {}{prop:center-bracket}
+\ReaderUse{prop:center-bracket}{sec:two-gap}{\beta}
+\ReaderSymbol{prop:center-bracket}{F_A}
+  {Expectation gradient field}{Vector field on $\mathcal{S}_n$}
+  {Expectation gradient of the score $A$.}
+  {}{prop:center-bracket}
+
+% proof-prop:center-bracket
+\ReaderUse{proof-prop:center-bracket}{prop:center-bracket}{\Lambda}
+\ReaderUse{proof-prop:center-bracket}{prop:center-bracket}{\omega}
+\ReaderUse{proof-prop:center-bracket}{prop:center-bracket}{A}
+\ReaderUse{proof-prop:center-bracket}{prop:center-bracket}{B}
+\ReaderSymbol{proof-prop:center-bracket}{L}
+  {Log coordinate}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Traceless part of $\log\rho$ for a state $\rho$ on $\Lambda$.}
+  {}{prop:center-bracket}
+\ReaderSymbol{proof-prop:center-bracket}{\beta}
+  {Bracket score along the leaf}{Function $\Lambda\to P$}
+  {Bracket score $\beta(A,B;L)$ of the fixed scores $A$ and $B$ at the points of $\Lambda$. The proof shows that it vanishes at $\omega$.}
+  {}{prop:center-bracket}
+\ReaderSymbol{proof-prop:center-bracket}{\beta^j}
+  {Coefficient of the bracket score}{Real function on $\Lambda$}
+  {Coefficient of the basis score $A_j$ in $\beta=\sum_j\beta^jA_j$.}
+  {}{prop:center-bracket}
+\ReaderSymbol{proof-prop:center-bracket}{A_j}
+  {Basis score}{Matrix in $P$}
+  {Element with the given index in the fixed real basis of $P$.}
+  {}{prop:center-bracket}
+\ReaderSymbol{proof-prop:center-bracket}{j}
+  {Basis index}{Integer in $\{1,\ldots,\dim P\}$}
+  {Summation index over the fixed basis of $P$.}
+  {}{prop:center-bracket}
+\ReaderSymbol{proof-prop:center-bracket}{C}
+  {Direction of differentiation}{Matrix in $P$}
+  {Arbitrary score along whose gradient field the identity is differentiated at $\omega$.}
+  {}{prop:center-bracket}
+\ReaderSymbol{proof-prop:center-bracket}{F_C}
+  {Gradient of the direction}{Vector field on $\mathcal{S}_n$}
+  {Expectation gradient of $C$. Applied to a function it is the derivative along the field.}
+  {}{prop:center-bracket}
+\ReaderSymbol{proof-prop:center-bracket}{F_{\beta}}
+  {Gradient of the bracket score}{Tangent vector at $\omega$}
+  {Expectation gradient at $\omega$ of the score $\beta$ taken at $\omega$.}
+  {}{prop:center-bracket}
+\ReaderSymbol{proof-prop:center-bracket}{u_j}
+  {Expectation coordinate}{Real function on $\mathcal{S}_n$}
+  {Expectation $\rho\mapsto\operatorname{Tr}(\rho A_j)$, which is $0$ at $\omega$.}
+  {}{prop:center-bracket}
+
 % sec:witness
 \ReaderSymbol{sec:witness}{n}
   {Hilbert-space dimension}{Positive integer}
@@ -929,8 +1010,8 @@
   {}{sec:witness}
 \ReaderUse{sec:witness}{sec:two-gap}{f}
 \ReaderUse{sec:witness}{sec:intro}{f_0}
-\ReaderUse{sec:witness}{paper-start}{f_q}
-\ReaderUse{sec:witness}{paper-start}{q}
+\ReaderUse{sec:witness}{sec:intro}{f_q}
+\ReaderUse{sec:witness}{sec:intro}{q}
 \ReaderSymbol{sec:witness}{P}
   {Diagonal score plane}{Two-dimensional real vector space}
   {Space of real diagonal $3\times3$ scores modulo scalars.}
@@ -1215,7 +1296,7 @@
 
 % proof-thm:all-state-qutrit
 \ReaderUse{proof-thm:all-state-qutrit}{sec:two-gap}{f}
-\ReaderUse{proof-thm:all-state-qutrit}{paper-start}{f_q}
+\ReaderUse{proof-thm:all-state-qutrit}{sec:intro}{f_q}
 \ReaderSymbol{proof-thm:all-state-qutrit}{\rho}
   {Given state}{State in $\mathcal{S}_3$}
   {Faithful qutrit state at which integrability of $F_P$ is decided.}
@@ -1379,7 +1460,7 @@
   {}{proof-thm:all-state-qutrit}
 
 % sec:higher-n
-\ReaderUse{sec:higher-n}{paper-start}{n}
+\ReaderUse{sec:higher-n}{sec:intro}{n}
 \ReaderUse{sec:higher-n}{sec:two-gap}{\mathcal{S}_n}
 \ReaderSymbol{sec:higher-n}{\rho}
   {Given state}{State in $\mathcal{S}_n$}
@@ -1409,8 +1490,7 @@
   {Power family member $f_{1/2}(t)=(1+\sqrt t)^2/4$.}
   {}{sec:higher-n}
 \ReaderUse{sec:higher-n}{paper-start}{g_f}
-\ReaderUse{sec:higher-n}{paper-start}{f_q}
-\ReaderUse{sec:higher-n}{paper-start}{q}
+\ReaderUse{sec:higher-n}{sec:intro}{f_q}
 \ReaderSymbol{sec:higher-n}{\Gamma}
   {Coherence graph}{Simple undirected graph}
   {Graph on $\{1,\ldots,n\}$ with an edge between two rows whenever the corresponding off-diagonal entry of the state in brackets is nonzero.}
@@ -1433,7 +1513,7 @@
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{\Lambda}
   {Integral manifold}{Submanifold of $\mathcal{S}_n$}
-  {Integral manifold of $F_P$: local and connected through the given state where a result says so, and the maximal leaf through the given state in the proofs of the two matching criteria.}
+  {Integral manifold of $F_P$: local and connected through the given state where a result says so, and the maximal leaf through the given state in the proof of the matching converse.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{\Lambda_{\mathrm{reg}}}
   {Regular points of a leaf}{Open subset of $\Lambda$}
@@ -1464,14 +1544,96 @@
   {Index of a row of the eigenframe or of a diagonal matrix unit.}
   {}{sec:higher-n}
 \ReaderSymbol{sec:higher-n}{i}
-  {Column index}{Integer in $\{1,\ldots,n\}$}
-  {Index of an eigenvalue and of the corresponding column of the eigenframe.}
+  {Column or level index}{Positive integer}
+  {Index of an eigenvalue and of the corresponding column of the eigenframe. Where levels are present or absent at a row, index of a distinct eigenvalue.}
   {}{sec:higher-n}
 \ReaderUse{sec:higher-n}{proof-thm:all-state-qutrit}{k}
 \ReaderUse{sec:higher-n}{sec:intro}{\mathbb{R}}
 \ReaderUse{sec:higher-n}{sec:intro}{I}
 
+\ReaderUse{sec:higher-n}{sec:two-gap}{\Upsilon}
+\ReaderUse{sec:higher-n}{sec:two-gap}{h}
+\ReaderUse{sec:higher-n}{sec:two-gap}{\gamma}
+\ReaderUse{sec:higher-n}{sec:two-gap}{\chi}
+\ReaderUse{sec:higher-n}{sec:two-gap}{\beta}
+\ReaderSymbol{sec:higher-n}{x}
+  {First gap of three levels}{Positive real number}
+  {First argument of $\Upsilon$. In $\Upsilon(x,\cdot)$ it is fixed.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{y}
+  {Second gap of three levels}{Nonnegative real number}
+  {Second argument of $\Upsilon$, in which monotonicity is required.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{\theta}
+  {Exponent parameter}{Real number in $(0,\frac12)$}
+  {Exponent in $f(t)=\frac12(t^\theta+t^{1-\theta})$, taken smaller than $\frac12-\sqrt{3/44}$ so that the triple function is not strictly monotone.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{B}
+  {Second diagonal score}{Real diagonal $n\times n$ matrix}
+  {Score in $P$, paired with $A$ in the bracket score.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{\omega}
+  {State with vanishing brackets}{State in $\mathcal{S}_n$}
+  {Faithful state with connected coherence graph at which the bracket scores of all pairs in $P$ vanish. The center of a leaf with connected graph is such a state.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{L_\omega}
+  {Log coordinate of the state}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Traceless part of $\log\omega$. Its distinct eigenvalues are the levels.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{m}
+  {Number of levels}{Positive integer}
+  {Number of distinct eigenvalues of $L_\omega$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{z_l}
+  {Level}{Real number}
+  {Distinct eigenvalue of $L_\omega$ with the given index, in decreasing order $z_1>\cdots>z_m$.}
+  {}{sec:higher-n}
+\ReaderAlias{sec:higher-n}{z_l}{z_1,z_2,z_3,z_4,z_m,z_p,z_q,z_{l'}}
+\ReaderSymbol{sec:higher-n}{\Pi_l}
+  {Eigenprojector}{Orthogonal projector}
+  {Projector onto the eigenspace of $L_\omega$ for the level with the given index.}
+  {}{sec:higher-n}
+\ReaderAlias{sec:higher-n}{\Pi_l}{\Pi_{l},\Pi_1,\Pi_2,\Pi_3,\Pi_m,\Pi_p,\Pi_q,\Pi_i,\Pi_j}
+\ReaderSymbol{sec:higher-n}{p}
+  {First of two levels}{Integer in $\{1,\ldots,m\}$}
+  {Index of a level, with $p<q$, so that $z_p>z_q$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{q}
+  {Second of two levels}{Integer in $\{1,\ldots,m\}$}
+  {Index of a level, with $p<q$, so that $z_q<z_p$.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{l}
+  {Third level}{Integer in $\{1,\ldots,m\}$}
+  {Index of a level different from the two that are compared.}
+  {}{sec:higher-n}
+\ReaderSymbol{sec:higher-n}{c^{(pq)}_l}
+  {Weight of a third level}{Real number}
+  {Number $\gamma(z_p-z_l,z_l-z_q)-\chi(z_p-z_q)$. The superscript names the two compared levels and the subscript the third level. For a strictly monotone triple function it is not zero when the third level does not lie between the two.}
+  {}{sec:higher-n}
+\ReaderAlias{sec:higher-n}{c^{(pq)}_l}{c^{(12)}_l,c^{(23)}_1,c^{(j,j+1)}_1,c^{(j,j+1)}_{l},c^{(13)}_2,c^{(13)}_4,c^{(14)}_2,c^{(14)}_3}
+\ReaderSymbol{sec:higher-n}{X^{(pq)}}
+  {Weighted sum of projectors}{Hermitian $n\times n$ matrix}
+  {Matrix $\sum_{l\ne p,q}c^{(pq)}_l\Pi_l$ for the two levels in the superscript.}
+  {}{sec:higher-n}
+\ReaderAlias{sec:higher-n}{X^{(pq)}}{X^{(12)},X^{(j,j+1)}}
+\ReaderSymbol{sec:higher-n}{X^{(pq)}_{ac}}
+  {Entry of the weighted sum}{Complex number}
+  {Entry of $X^{(pq)}$ in the rows and columns of the standard basis. The superscript names the two levels and the subscript gives row and column.}
+  {}{lem:edge-rule}
+\ReaderAlias{sec:higher-n}{X^{(pq)}_{ac}}{X^{(pq)}_{ca},X^{(12)}_{ac},X^{(23)}_{ac}}
+\ReaderSymbol{sec:higher-n}{e_a}
+  {Standard basis vector}{Vector in $\mathbb{C}^n$}
+  {Vector with $1$ in the row given by the subscript and $0$ elsewhere.}
+  {}{sec:higher-n}
+\ReaderAlias{sec:higher-n}{e_a}{e_c}
+\ReaderSymbol{sec:higher-n}{E_{aa}}
+  {Diagonal matrix unit}{Real diagonal $n\times n$ matrix}
+  {Matrix with $1$ in the diagonal entry given by the subscript and $0$ elsewhere, taken modulo scalars as a score in $P$.}
+  {}{lem:edge-rule}
+\ReaderAlias{sec:higher-n}{E_{aa}}{E_{cc},E_{ee}}
+
 % thm:matching-leaves
+\ReaderUse{thm:matching-leaves}{sec:intro}{q}
 \ReaderSymbol{thm:matching-leaves}{\hat{v}}
   {Bloch direction}{Unit vector in $\mathbb{R}^3$}
   {Direction of the Bloch vector $\tanh(r/2)\hat v$ of a normalized edge block.}
@@ -1716,6 +1878,9 @@
   {Argument of $k$.}
   {}{proof-lem:zero-free-dense}
 
+% thm:higher-n-regular
+\ReaderUse{thm:higher-n-regular}{sec:intro}{q}
+
 % proof-thm:higher-n-regular
 \ReaderSymbol{proof-thm:higher-n-regular}{N}
   {Neighborhood in the regular set}{Connected open subset of $\Lambda_{\mathrm{reg}}$}
@@ -1955,6 +2120,9 @@
   {Marks integration over $r$.}
   {}{proof-lem:alignment}
 
+% thm:matching-converse
+\ReaderUse{thm:matching-converse}{sec:intro}{q}
+
 % proof-thm:matching-converse
 \ReaderSymbol{proof-thm:matching-converse}{\Lambda}
   {Maximal leaf}{Closed submanifold of $\mathcal{S}_n$}
@@ -1983,47 +2151,388 @@
   {}{thm:matching-converse}
 \ReaderAlias{proof-thm:matching-converse}{s_i}{s_l}
 
-% rem:separated-weights
-\ReaderSymbol{rem:separated-weights}{x}
-  {First log gap}{Real number}
-  {First argument of the kernel $\gamma$.}
-  {}{rem:separated-weights}
-\ReaderSymbol{rem:separated-weights}{y}
-  {Second log gap}{Real number}
-  {Second argument of the kernel $\gamma$.}
-  {}{rem:separated-weights}
-\ReaderSymbol{rem:separated-weights}{r}
-  {Log gap}{Real number}
-  {Argument of $b$.}
-  {}{rem:separated-weights}
-\ReaderSymbol{rem:separated-weights}{b}
-  {Gap function}{Odd real-analytic function on $\mathbb{R}$}
-  {Function $b(r)=(e^r-1)/f(e^r)$ of the metric considered.}
-  {}{rem:separated-weights}
-\ReaderSymbol{rem:separated-weights}{b'}
-  {Derivative of the gap function}{Even real-analytic function}
-  {First derivative of $b$, with $b'(0)=1$.}
-  {}{rem:separated-weights}
-\ReaderSymbol{rem:separated-weights}{b''}
-  {Second derivative of the gap function}{Odd real-analytic function}
-  {Second derivative of $b$.}
-  {}{rem:separated-weights}
-\ReaderSymbol{rem:separated-weights}{b'''}
-  {Third derivative of the gap function}{Even real-analytic function}
-  {Third derivative of $b$; its value at $0$ is the constant in the differential equation.}
-  {}{rem:separated-weights}
-\ReaderSymbol{rem:separated-weights}{\gamma}
-  {Bracket weight}{Real-analytic function on $\mathbb{R}^2$}
-  {Kernel $\gamma(x,y)=(b(x)+b(y)-b(x+y))/(b(x)b(y))$.}
-  {}{rem:separated-weights}
-\ReaderSymbol{rem:separated-weights}{\chi}
-  {Weight at a zero gap}{Odd real-analytic function on $\mathbb{R}$}
-  {Function $\chi(r)=\gamma(r,0)=(1-b'(r))/b(r)$.}
-  {}{rem:separated-weights}
-\ReaderSymbol{rem:separated-weights}{\theta}
-  {Solution parameter}{Positive real number}
-  {Square root of the absolute value of $b'''(0)$ when this is not zero.}
-  {}{rem:separated-weights}
+% lem:triple-direction
+\ReaderSymbol{lem:triple-direction}{r}
+  {Log gap}{Positive real number}
+  {Point at which $h$ is compared with its value at $0$.}
+  {}{lem:triple-direction}
+\ReaderSymbol{lem:triple-direction}{\kappa}
+  {Drop of the curvature function}{Nonzero real number}
+  {Difference $\kappa=h(0)-h(r)$.}
+  {}{lem:triple-direction}
+\ReaderSymbol{lem:triple-direction}{h'}
+  {Derivative of the curvature function}{Odd real-analytic function on $\mathbb{R}$}
+  {First derivative of $h$. At $r>0$ it is zero or has the sign opposite to that of $\kappa$.}
+  {}{lem:triple-direction}
+
+% prop:two-level-center
+\ReaderSymbol{prop:two-level-center}{\Lambda}
+  {Maximal leaf}{Closed submanifold of $\mathcal{S}_n$}
+  {Maximal connected integral manifold of $F_P$, which is assumed to exist.}
+  {}{prop:two-level-center}
+\ReaderSymbol{prop:two-level-center}{\omega}
+  {Center of the leaf}{State in $\Lambda$}
+  {Unique determinant maximizer of $\Lambda$. Its coherence graph is assumed to be connected.}
+  {}{prop:two-level-center}
+
+% proof-prop:two-level-center
+\ReaderUse{proof-prop:two-level-center}{prop:two-level-center}{\Lambda}
+\ReaderUse{proof-prop:two-level-center}{prop:two-level-center}{\omega}
+\ReaderSymbol{proof-prop:two-level-center}{L}
+  {Log coordinate}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Traceless part of the logarithm of a state on $\Lambda$. In $L(t)$ the state moves along $V_C$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{L_\omega}
+  {Log coordinate of the center}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Traceless part of $\log\omega$, supposed to have exactly two distinct eigenvalues.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{r}
+  {Gap at the center}{Positive real number}
+  {Difference of the two eigenvalues of $L_\omega$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{\Pi_1}
+  {Eigenprojector}{Orthogonal projector}
+  {Projector onto an eigenspace of $L_\omega$: $\Pi_1$ belongs to the larger eigenvalue and $\Pi_2=I-\Pi_1$ to the smaller one.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{\Pi_1}{\Pi_2,\Pi_i,\Pi_j}
+\ReaderSymbol{proof-prop:two-level-center}{\alpha}
+  {Diagonal value of the projector}{Real number in $(0,1)$}
+  {Common value of all diagonal entries of $\Pi_1$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{\pi_{ac}}
+  {Projector entry}{Complex number}
+  {Entry of $\Pi_1$ in the row and column given by the subscript. For $a\ne c$ it is nonzero exactly when $ac$ is an edge of $\Gamma(\omega)$.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{\pi_{ac}}{\pi_{ca},\pi_{ce},\pi_{ea},\pi_{ec},\pi_{ae}}
+\ReaderSymbol{proof-prop:two-level-center}{N_{ac}}
+  {Squared modulus of a projector entry}{Nonnegative real number}
+  {Number $|\pi_{ac}|^2$ for the pair in the subscript.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{N_{ac}}{N_{ae}}
+\ReaderSymbol{proof-prop:two-level-center}{N}
+  {Common value on the edges}{Positive real number}
+  {Value of $N_{ac}$, which is shown to be the same for all edges $ac$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{c}
+  {Second row index}{Integer in $\{1,\ldots,n\}$}
+  {Row different from $a$. In the two cases it is a neighbor of $a$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{e}
+  {Third row index}{Integer in $\{1,\ldots,n\}$}
+  {Row different from $a$ and $c$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{C}
+  {Score of the direction}{Real diagonal $n\times n$ matrix}
+  {Score in $P$ along whose field $V_C$ the bracket score is differentiated.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{E}
+  {Fourth score}{Real diagonal $n\times n$ matrix}
+  {Score in $P$, last argument of the form $R$. In one place it is the bracket score at the point considered.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{D}
+  {Derivative of the bracket score}{Real diagonal matrix in $P$}
+  {Derivative $D(A,B;C)$ of $\beta(A,B;L)$ at $\omega$ along $V_C$. In the comparison of entries the scores are $E_{aa}$, $E_{cc}$ and $E_{aa}$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{D'}
+  {Derivative for a pair without edge}{Real diagonal matrix in $P$}
+  {Matrix $D(E_{aa},E_{ee};E_{aa})$ for a row $e\ne a$ that is not a neighbor of $a$. It is shown to be zero.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{X}
+  {Matrix split into blocks}{$n\times n$ matrix}
+  {Placeholder in the definition of the blocks $X_{ij}=\Pi_iX\Pi_j$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{X_{ij}}
+  {Block of a matrix}{$n\times n$ matrix}
+  {Product $\Pi_iX\Pi_j$, the part of $X$ between two eigenspaces of $L_\omega$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{A_{11}}
+  {Block of the first score}{$n\times n$ matrix}
+  {Part $\Pi_iA\Pi_j$ of $A$ between the two eigenspaces given by the subscript.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{A_{11}}{A_{12},A_{22},A_{\nu\nu}}
+\ReaderSymbol{proof-prop:two-level-center}{B_{11}}
+  {Block of the second score}{$n\times n$ matrix}
+  {Part $\Pi_iB\Pi_j$ of $B$ between the two eigenspaces given by the subscript.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{B_{11}}{B_{12},B_{22},B_{\nu\nu}}
+\ReaderSymbol{proof-prop:two-level-center}{C_{11}}
+  {Block of the direction score}{$n\times n$ matrix}
+  {Part $\Pi_iC\Pi_j$ of $C$ between the two eigenspaces given by the subscript.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{C_{11}}{C_{12},C_{22},C_{\nu\nu}}
+\ReaderSymbol{proof-prop:two-level-center}{C_{ii}}
+  {Diagonal entry of the direction score}{Real number}
+  {Diagonal entry of $C$ in the frame $U(0)$, equal to the derivative of the eigenvalue $s_i$ at time $0$.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{C_{ii}}{C_{jj}}
+\ReaderSymbol{proof-prop:two-level-center}{D_{11}}
+  {Block of the derivative}{$n\times n$ matrix}
+  {Part $\Pi_iD\Pi_j$ of $D$ between the two eigenspaces given by the subscript.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{D_{11}}{D_{12},D_{21},D_{22},D_{\nu\nu},D_{ij}}
+\ReaderSymbol{proof-prop:two-level-center}{D_{aa}}
+  {Diagonal entry of the derivative}{Real number}
+  {Diagonal entry of $D$ in the row of the standard basis given by the subscript.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{D_{aa}}{D_{cc},D_{ee}}
+\ReaderSymbol{proof-prop:two-level-center}{D'_{11}}
+  {Block of the second derivative matrix}{$n\times n$ matrix}
+  {Part of $D'$ on one eigenspace of $L_\omega$, here equal to $0$.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{D'_{11}}{D'_{22}}
+\ReaderSymbol{proof-prop:two-level-center}{D'_{aa}}
+  {Diagonal entry of the second derivative matrix}{Real number}
+  {Diagonal entry of $D'$ in the row of the standard basis given by the subscript.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{D'_{aa}}{D'_{ii},D'_{jj}}
+\ReaderSymbol{proof-prop:two-level-center}{V_C}
+  {Score field in log coordinates}{Vector field}
+  {Field $V_C(L)=g(\operatorname{ad}_L)C$ representing the expectation gradient of the score in the subscript. Applied to a function it is the derivative along the field.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{V_C}{V_A,V_B,V_E,V_D,V_{A_j},V_{D(A,B;C)}}
+\ReaderSymbol{proof-prop:two-level-center}{\beta^j}
+  {Coefficient of the bracket score}{Real function on $\Lambda$}
+  {Coefficient of $A_j$ in $\beta(A,B;L)=\sum_j\beta^jA_j$. It vanishes at $\omega$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{\kappa}
+  {Drop of the curvature function}{Nonzero real number}
+  {Difference $\kappa=h(0)-h(r)$ for the gap $r$ at the center.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{h'}
+  {Derivative of the curvature function}{Odd real-analytic function on $\mathbb{R}$}
+  {First derivative of $h$.}
+  {}{prop:two-level-center}
+\ReaderUse{proof-prop:two-level-center}{sec:two-gap}{b}
+\ReaderSymbol{proof-prop:two-level-center}{\nu}
+  {Eigenspace index, or vertex degree}{$1$ or $2$, or positive integer}
+  {In the first-order bracket, the index of one of the two eigenspaces. In the case $\alpha=\frac12$, the degree of a vertex of $\Gamma(\omega)$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{i}
+  {Frame, block or row index}{Positive integer}
+  {In the frame $U(t)$, the index of an eigenvector. In a block such as $X_{ij}$, one of the two eigenspaces. In an edge $ij$, a row.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{j}
+  {Frame, block, row or basis index}{Positive integer}
+  {In the frame $U(t)$, the index of an eigenvector. In a block such as $X_{ij}$, one of the two eigenspaces. In an edge $ij$, a row. In $\sum_j\beta^jV_{A_j}$, the index of a basis score.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{l}
+  {Intermediate index}{Integer in $\{1,\ldots,n\}$}
+  {Index of the intermediate eigenvector in the sum for an entry of the bracket score.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{t}
+  {Flow time}{Real number near $0$}
+  {Time along the flow of $V_C$ from $\omega$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{U}
+  {Moving eigenframe}{Unitary $n\times n$ matrix}
+  {Analytic eigenframe $U(t)$ of $L(t)$ along the flow of $V_C$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{s_i}
+  {Log eigenvalue}{Real-analytic function of time}
+  {Eigenvalue of $L(t)$ for the eigenvector with the given index.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{s_i}{s_j,s_l}
+\ReaderSymbol{proof-prop:two-level-center}{\epsilon}
+  {Splitting of an eigenvalue}{Real-analytic function of time}
+  {Difference $s_i-s_j$ of two eigenvalues that coincide at time $0$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{\epsilon'}
+  {Rate of splitting}{Real function of time}
+  {Derivative of $\epsilon$, with $\epsilon'(0)=C_{ii}-C_{jj}$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{y}
+  {Small gap}{Real function of time}
+  {The one of the two gaps $s_i-s_l$ and $s_l-s_j$ that is $0$ at time $0$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{O}
+  {Order symbol}{Asymptotic notation}
+  {Remainder bounded by a constant times $t^2$ as $t\to0$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{R}
+  {Four-linear form}{Real multilinear form on $P$}
+  {Form $R(A,B,C,E)=\operatorname{Tr}(D(A,B;C)E)$, which has the symmetries of a curvature tensor.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{\Psi}
+  {Test function}{Smooth real function on $\mathbb{R}$}
+  {Function applied to $L$ in $\psi=\operatorname{Tr}\Psi(L)$. The values of its first two derivatives at the two eigenvalues of $L_\omega$ can be prescribed.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{\Psi'}
+  {First derivative of the test function}{Smooth real function on $\mathbb{R}$}
+  {Derivative of $\Psi$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{\Psi''}
+  {Second derivative of the test function}{Smooth real function on $\mathbb{R}$}
+  {Second derivative of $\Psi$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{\psi}
+  {Spectral function}{Smooth real function of the state}
+  {Function $\psi=\operatorname{Tr}\Psi(L)$ of the log coordinate.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{x_a}
+  {Projected basis vector}{Vector in $\mathbb{C}^n$}
+  {Vector $\Pi_1e_a$ for the row given by the subscript.}
+  {}{prop:two-level-center}
+\ReaderAlias{proof-prop:two-level-center}{x_a}{x_c}
+\ReaderSymbol{proof-prop:two-level-center}{\zeta}
+  {Product around a triangle}{Complex number}
+  {Product $\pi_{ac}\pi_{ce}\pi_{ea}$ for two edges $ac$ and $ae$.}
+  {}{prop:two-level-center}
+\ReaderSymbol{proof-prop:two-level-center}{\mu}
+  {Number of common neighbors}{Nonnegative integer}
+  {Number of rows joined in $\Gamma(\omega)$ to both ends $a$ and $c$ of an edge.}
+  {}{prop:two-level-center}
+
+% lem:edge-rule
+\ReaderSymbol{lem:edge-rule}{c}
+  {Second row index}{Integer in $\{1,\ldots,n\}$}
+  {Row different from $a$.}
+  {}{lem:edge-rule}
+\ReaderSymbol{lem:edge-rule}{\lambda}
+  {Ratio for the first level}{Nonzero complex number}
+  {Factor in $\Pi_pe_a=\lambda\,\Pi_pe_c$. It has the same modulus as $\mu$.}
+  {}{lem:edge-rule}
+\ReaderSymbol{lem:edge-rule}{\mu}
+  {Ratio for the second level}{Nonzero complex number}
+  {Factor in $\Pi_qe_a=\mu\,\Pi_qe_c$. It has the same modulus as $\lambda$.}
+  {}{lem:edge-rule}
+
+% proof-lem:edge-rule
+\ReaderUse{proof-lem:edge-rule}{lem:edge-rule}{c}
+\ReaderUse{proof-lem:edge-rule}{lem:edge-rule}{\lambda}
+\ReaderUse{proof-lem:edge-rule}{lem:edge-rule}{\mu}
+
+% lem:common-pattern
+\ReaderSymbol{lem:common-pattern}{i}
+  {Level index}{Integer in $\{1,\ldots,m\}$}
+  {Index of a level of $L_\omega$ and of its eigenprojector.}
+  {}{lem:common-pattern}
+
+% proof-lem:common-pattern
+\ReaderUse{proof-lem:common-pattern}{lem:common-pattern}{i}
+\ReaderSymbol{proof-lem:common-pattern}{j}
+  {Second level index}{Integer in $\{1,\ldots,m\}$}
+  {Index of a level present at some row of $Z$.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{G_i}
+  {Graph of a projector}{Simple undirected graph}
+  {Graph of the nonzero off-diagonal entries of the eigenprojector with the given index, on the rows where that level is present.}
+  {}{lem:common-pattern}
+\ReaderAlias{proof-lem:common-pattern}{G_i}{G_j,G_p,G_q}
+\ReaderSymbol{proof-lem:common-pattern}{Z}
+  {Component of a projector graph}{Set of rows}
+  {Connected component of $G_i$ in the first step, and of $G_p$ in the claim and its proof.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{Z'}
+  {Component for the second level}{Set of rows}
+  {Component of $G_q$ that contains the chosen set $K$. It is shown to equal $Z$.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{p}
+  {Given level}{Integer in $\{1,\ldots,m\}$}
+  {Index of the level of whose graph $Z$ is a component.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{q}
+  {Next present level}{Integer in $\{1,\ldots,m\}$}
+  {Smallest index above $p$ of a level that is present at some row of $Z$.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{p'}
+  {Preceding present level}{Integer in $\{1,\ldots,m\}$}
+  {Largest index below $q$ of a level that is present at some row of $Z'$. It is shown to equal $p$.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{W}
+  {Rows without a level between}{Set of rows}
+  {Rows at which $p$ or $q$ is present and no level strictly between them is.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{Y}
+  {Restricted weighted sum}{Semidefinite Hermitian matrix}
+  {Restriction of $X^{(pq)}$ to the rows and columns in $W$.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{v}
+  {Vector supported on rows}{Vector in $\mathbb{C}^n$}
+  {Vector supported in $W$. In step (a) it is $\Pi_pe_a$, and in step (d) an element of $V_K$.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{v'}
+  {Part outside a component}{Vector in $E_p$}
+  {Difference $v-v|_K$ of $v$ and its restriction to $K$. It is shown to be zero.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{E_i}
+  {Eigenspace}{Complex subspace of $\mathbb{C}^n$}
+  {Image of the eigenprojector with the given index.}
+  {}{lem:common-pattern}
+\ReaderAlias{proof-lem:common-pattern}{E_i}{E_p,E_q}
+\ReaderSymbol{proof-lem:common-pattern}{K}
+  {Component of the restricted graph}{Set of rows}
+  {Connected component of the graph of nonzero off-diagonal entries of $Y$. In the definition of $V_K$ it may be any set of rows.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{V_K}
+  {Supported eigenvectors}{Complex subspace of $\mathbb{C}^n$}
+  {Space of vectors in $E_p\oplus E_q$ that are supported in the set of rows in the subscript.}
+  {}{lem:common-pattern}
+\ReaderAlias{proof-lem:common-pattern}{V_K}{V_W}
+\ReaderSymbol{proof-lem:common-pattern}{w_K}
+  {Direction in the first eigenspace}{Unit vector in $E_p$}
+  {Vector of which $\Pi_pe_a$ is a multiple for every row $a$ in $K$. Its entries on $K$ are not zero.}
+  {}{lem:common-pattern}
+\ReaderSymbol{proof-lem:common-pattern}{y_K}
+  {Direction in the second eigenspace}{Unit vector in $E_q$}
+  {Vector of which $\Pi_qe_a$ is a multiple for every row $a$ in $K$. Its entries on $K$ are not zero.}
+  {}{lem:common-pattern}
+
+% prop:three-levels
+\ReaderSymbol{prop:three-levels}{\omega}
+  {State with at least three levels}{State in $\mathcal{S}_n$}
+  {Faithful state with connected coherence graph and at least three distinct eigenvalues.}
+  {}{prop:three-levels}
+
+% proof-prop:three-levels
+\ReaderSymbol{proof-prop:three-levels}{\omega}
+  {State with at least three levels}{State in $\mathcal{S}_n$}
+  {Faithful state with connected coherence graph and at least three distinct eigenvalues. For a contradiction all bracket scores at it are supposed to vanish.}
+  {}{prop:three-levels}
+\ReaderSymbol{proof-prop:three-levels}{K}
+  {Component of a graph on the rows}{Set of rows}
+  {Connected component of the graph of nonzero off-diagonal entries of $X^{(12)}$, and in the induction of $X^{(j,j+1)}$.}
+  {}{prop:three-levels}
+\ReaderSymbol{proof-prop:three-levels}{c}
+  {Second row index}{Integer in $\{1,\ldots,n\}$}
+  {Row different from $a$.}
+  {}{prop:three-levels}
+\ReaderSymbol{proof-prop:three-levels}{i}
+  {Level index}{Integer in $\{1,\ldots,m\}$}
+  {Index of a level and of its eigenprojector.}
+  {}{prop:three-levels}
+\ReaderSymbol{proof-prop:three-levels}{j}
+  {Induction index}{Integer in $\{2,\ldots,m\}$}
+  {Number of highest levels whose projectors are known to have rank one.}
+  {}{prop:three-levels}
+\ReaderSymbol{proof-prop:three-levels}{u_i}
+  {Eigenvector}{Unit vector in $\mathbb{C}^n$}
+  {Vector with $\Pi_i=u_iu_i^*$ for the level given by the subscript. In $u_i(a)$ the argument is the row.}
+  {}{prop:three-levels}
+\ReaderAlias{proof-prop:three-levels}{u_i}{u_1,u_2,u_j}
+\ReaderSymbol{proof-prop:three-levels}{\varphi_a}
+  {Phase of a row}{Complex number of modulus one}
+  {Square root of the phase of $u_1(a)u_2(a)$ for the row given by the subscript.}
+  {}{prop:three-levels}
+\ReaderAlias{proof-prop:three-levels}{\varphi_a}{\varphi_c}
+\ReaderSymbol{proof-prop:three-levels}{\mathbb{R}_{\ge0}}
+  {Nonnegative real numbers}{Subset of $\mathbb{R}$}
+  {Set of real numbers $t\ge0$, used as factors.}
+  {}{prop:three-levels}
+\ReaderSymbol{proof-prop:three-levels}{\eta_i}
+  {Normalized projector entry}{Complex number of modulus one}
+  {Number $n(\Pi_i)_{ac}$ for the fixed rows $a\ne c$ and the level given by the subscript. These numbers sum to $0$.}
+  {}{prop:three-levels}
+\ReaderAlias{proof-prop:three-levels}{\eta_i}{\eta_l,\eta_1,\eta_2,\eta_3,\eta_4,\eta_{n-1},\eta_n}
+\ReaderSymbol{proof-prop:three-levels}{\mathrm{i}}
+  {Imaginary unit}{Complex number}
+  {Square root of $-1$.}
+  {}{prop:three-levels}
+
+% proof-thm:monotone-triple
+\ReaderSymbol{proof-thm:monotone-triple}{\omega}
+  {Center of the supposed leaf}{State in $\mathcal{S}_n$}
+  {Determinant maximizer of the maximal leaf through a state with connected coherence graph.}
+  {}{thm:monotone-triple}
 
 % thm:sinh-family
 \ReaderSymbol{thm:sinh-family}{\theta}
@@ -2042,28 +2551,29 @@
   {Bogoliubov--Kubo--Mori function}{Operator monotone function}
   {Function $f_0(t)=(t-1)/\log t$ with $f_0(1)=1$.}
   {}{thm:sinh-family}
+\ReaderSymbol{thm:sinh-family}{w}
+  {Mixture weight}{Real number in $(0,1)$}
+  {Weight of the harmonic mean in the mixture. The geometric mean has weight $1-w$.}
+  {}{thm:sinh-family}
 
 % proof-thm:sinh-family
 \ReaderUse{proof-thm:sinh-family}{thm:sinh-family}{\theta}
+\ReaderUse{proof-thm:sinh-family}{thm:sinh-family}{w}
 \ReaderSymbol{proof-thm:sinh-family}{r}
-  {Log gap, or column index}{Real number, or integer in $\{1,\ldots,n\}$}
-  {As the argument of $h$, $\chi$ and $w$, a log gap. In $r\notin\{p,q\}$, the index of a third column.}
+  {Log gap}{Nonzero real number}
+  {Argument of $k$, $k_1$ and $k_2$.}
   {}{proof-thm:sinh-family}
 \ReaderSymbol{proof-thm:sinh-family}{t}
   {Complex argument}{Nonzero complex number in the closed upper half plane}
   {Argument of the analytic continuation of $f$; the metric uses positive $t$.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{A}
-  {First score}{Hermitian matrix}
-  {First argument of the bracket score; a diagonal score in $P$ when leaves are considered.}
-  {}{proof-thm:sinh-family}
 \ReaderSymbol{proof-thm:sinh-family}{x}
-  {Positive number, or log gap}{Real number}
-  {In the proof of admissibility, the modulus of a point $t=-x$ of the negative axis. As an argument of $\gamma$ and $w$, a log gap.}
+  {Positive number, or first gap}{Positive real number}
+  {In the proof of admissibility, the modulus of a point $t=-x$ of the negative axis. As an argument of a triple function, the first gap, which is fixed.}
   {}{proof-thm:sinh-family}
 \ReaderSymbol{proof-thm:sinh-family}{y}
-  {Second log gap}{Real number}
-  {Second argument of the kernel $\gamma$, a log gap.}
+  {Second gap}{Nonnegative real number}
+  {Second argument of a triple function, in which monotonicity is shown.}
   {}{proof-thm:sinh-family}
 \ReaderSymbol{proof-thm:sinh-family}{x^\theta}
   {Power of a modulus}{Positive real number}
@@ -2082,108 +2592,57 @@
   {Circle constant}{Real number}
   {Argument of a negative number reached from the upper half plane.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{h}
-  {Curvature function}{Even real-analytic function on $\mathbb{R}$}
-  {Function $h=(1-b')/b^2$, which is constant exactly for the power family.}
+\ReaderSymbol{proof-thm:sinh-family}{k}
+  {Reciprocal gap function}{Odd real-analytic function on $\mathbb{R}\setminus\{0\}$}
+  {Function $k(r)=f(e^r)/(e^r-1)$. It is $\theta/\sinh(\theta r)$ for the sinh family and $wk_1+(1-w)k_2$ for the mixtures.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{u}
-  {Real argument}{Real number}
-  {First argument in the hyperbolic identities, used with $u=\theta(s_p-s_l)$ for the weights.}
+\ReaderSymbol{proof-thm:sinh-family}{k_1}
+  {Kernel of the harmonic mean}{Odd real-analytic function on $\mathbb{R}\setminus\{0\}$}
+  {Function $k_1(r)=1/\sinh r$.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{v}
-  {Real argument}{Real number}
-  {Second argument in the hyperbolic identities, used with $v=\theta(s_l-s_q)$ for the weights.}
+\ReaderSymbol{proof-thm:sinh-family}{k_2}
+  {Kernel of the geometric mean}{Odd real-analytic function on $\mathbb{R}\setminus\{0\}$}
+  {Function $k_2(r)=1/(2\sinh\frac r2)$.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{w}
-  {Scaled hyperbolic tangent}{Odd increasing function $\mathbb{R}\to(-1,1)$}
-  {Function $w(r)=\tanh(\theta r/2)$.}
+\ReaderSymbol{proof-thm:sinh-family}{\Upsilon}
+  {Triple function of the mixture}{Function of two gaps}
+  {Function $\Upsilon(x,y)=\sum_{i<j}k(x_i)k(x_j)$ for the kernel $k$ of the mixture. Its values at $y=0$ are limits.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{\gamma}
-  {Bracket weight}{Real-analytic function on $\mathbb{R}^2$}
-  {Kernel $\gamma(x,y)=(b(x)+b(y)-b(x+y))/(b(x)b(y))$, here equal to $-\theta(w(x)+w(y))$.}
+\ReaderSymbol{proof-thm:sinh-family}{\Upsilon_\theta}
+  {Triple function of the sinh family}{Function of two gaps}
+  {Triple function of the metric of the sinh family whose parameter is the subscript: $1$ for the harmonic mean and $\frac12$ for the geometric mean.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{\chi}
-  {Weight at a zero gap}{Odd real-analytic function on $\mathbb{R}$}
-  {Function $\chi(r)=\gamma(r,0)$, here equal to $-\theta w(r)$.}
+\ReaderAlias{proof-thm:sinh-family}{\Upsilon_\theta}{\Upsilon_1,\Upsilon_{1/2}}
+\ReaderSymbol{proof-thm:sinh-family}{\Upsilon_\times}
+  {Mixed term}{Function of two gaps}
+  {Sum $\sum_{i\ne j}k_1(x_i)k_2(x_j)$, the part of $\Upsilon$ that is linear in each of the two kernels.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{\mathcal{T}}
-  {Entrywise tangent operator}{Linear operator on matrices}
-  {Operator $\tanh(\frac\theta2\operatorname{ad}_L)$, which multiplies the $(i,j)$ entry in an eigenbasis of $L$ by $w(s_i-s_j)$.}
+\ReaderSymbol{proof-thm:sinh-family}{x_i}
+  {Cyclic gap}{Real number}
+  {One of $x_1=x$, $x_2=y$ and $x_3=-(x+y)$, whose sum is $0$.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{L}
-  {Log coordinate}{Matrix in $\mathrm{Herm}_0(n)$}
-  {Traceless part of $\log\rho$, with eigenvalues $s_i$.}
+\ReaderAlias{proof-thm:sinh-family}{x_i}{x_j,x_1,x_2,x_3}
+\ReaderSymbol{proof-thm:sinh-family}{\varsigma_i}
+  {Hyperbolic sine of a half gap}{Real number}
+  {Number $\sinh\frac{x_i}2$ for the index shown.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{\beta}
-  {Bracket score}{Matrix in $\mathrm{Herm}_0(n)$}
-  {Score $\beta(A,B;L)$ whose field is the bracket of $F_A$ and $F_B$ at $L$.}
+\ReaderAlias{proof-thm:sinh-family}{\varsigma_i}{\varsigma_j,\varsigma_1,\varsigma_2,\varsigma_3}
+\ReaderSymbol{proof-thm:sinh-family}{c_i}
+  {Hyperbolic cosine of a half gap}{Real number at least $1$}
+  {Number $\cosh\frac{x_i}2$ for the index shown.}
   {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{\beta_{pq}}
-  {Entry of the bracket score}{Complex number}
-  {Entry $(p,q)$ of the bracket score in an eigenbasis of $L$.}
-  {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{B}
-  {Second score}{Hermitian matrix}
-  {Second argument of the bracket score; a diagonal score in $P$ when leaves are considered.}
-  {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{p}
-  {First column index}{Integer in $\{1,\ldots,n\}$}
-  {Index of the first of two compared columns.}
-  {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{q}
-  {Second column index}{Integer in $\{1,\ldots,n\}$}
-  {Index of the second of two compared columns, with $q\ne p$.}
-  {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{l}
-  {Intermediate index}{Integer in $\{1,\ldots,n\}$}
-  {Index different from $p$ and $q$.}
-  {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{l'}
-  {Second intermediate index}{Integer in $\{1,\ldots,n\}$}
-  {Index different from $p$, $q$ and $l$.}
-  {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{s_l}
-  {Log eigenvalue}{Real number}
-  {Eigenvalue of $L$ with the index shown. The eigenvalues sum to $0$.}
-  {}{proof-thm:sinh-family}
-\ReaderAlias{proof-thm:sinh-family}{s_l}{s_p,s_q,s_r,s_i,s_{l'}}
-\ReaderSymbol{proof-thm:sinh-family}{c^{(pq)}_l}
-  {Weight of an intermediate level}{Nonzero real number}
-  {Number $\gamma(s_p-s_l,s_l-s_q)-\chi(s_p-s_q)$ for $l\notin\{p,q\}$.}
-  {}{proof-thm:sinh-family}
-\ReaderAlias{proof-thm:sinh-family}{c^{(pq)}_l}{c^{(pq)}_{l'}}
-\ReaderSymbol{proof-thm:sinh-family}{X^{(pq)}}
-  {Weighted sum of projectors}{Hermitian $n\times n$ matrix}
-  {Matrix $\sum_{l\ne p,q}c^{(pq)}_lu_lu_l^*$.}
-  {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{u_l}
-  {Eigenvector}{Unit vector in $\mathbb{C}^n$}
-  {Column $l$ of the eigenframe $U$.}
-  {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{u_l^*}
-  {Adjoint eigenvector}{Row vector}
-  {Conjugate transpose of $u_l$.}
-  {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{M_{ap}}
-  {Squared modulus of a frame entry}{Positive real number}
-  {Squared modulus of the entry of $U$ in row $a$ and the column shown.}
-  {}{proof-thm:sinh-family}
-\ReaderAlias{proof-thm:sinh-family}{M_{ap}}{M_{aq}}
-\ReaderSymbol{proof-thm:sinh-family}{\rho_{aa}}
-  {Diagonal state entry}{Positive real number}
-  {Diagonal entry of a state on $\Lambda$.}
-  {}{proof-thm:sinh-family}
-\ReaderSymbol{proof-thm:sinh-family}{\lambda_i}
-  {State eigenvalue}{Positive real number}
-  {Eigenvalue of the state belonging to column $i$ of $U$.}
-  {}{proof-thm:sinh-family}
+\ReaderAlias{proof-thm:sinh-family}{c_i}{c_1,c_2,c_3}
 \ReaderSymbol{proof-thm:sinh-family}{i}
-  {Column index}{Integer in $\{1,\ldots,n\}$}
-  {Index of an eigenvalue or of a column of $U$.}
+  {Index of a gap}{Integer in $\{1,2,3\}$}
+  {Index of one of the three numbers $x_1,x_2,x_3$.}
+  {}{proof-thm:sinh-family}
+\ReaderSymbol{proof-thm:sinh-family}{j}
+  {Second index of a gap}{Integer in $\{1,2,3\}$}
+  {Index of another of the three numbers $x_1,x_2,x_3$.}
   {}{proof-thm:sinh-family}
 
 % sec:noncommuting
-\ReaderUse{sec:noncommuting}{paper-start}{n}
+\ReaderUse{sec:noncommuting}{sec:intro}{n}
 \ReaderUse{sec:noncommuting}{sec:global}{\mathcal{S}_n}
 \ReaderSymbol{sec:noncommuting}{\rho}
   {Quantum state}{State in $\mathcal{S}_n$}
@@ -2194,7 +2653,7 @@
   {Normalized symmetric operator monotone function determining the metric, with $f(1)=1$ and $t f(1/t)=f(t)$. Its limit at $0$ is $f(0^+)$.}
   {}{sec:noncommuting}
 \ReaderUse{sec:noncommuting}{sec:intro}{f_0}
-\ReaderUse{sec:noncommuting}{paper-start}{f_q}
+\ReaderUse{sec:noncommuting}{sec:intro}{f_q}
 \ReaderSymbol{sec:noncommuting}{q}
   {Power exponent}{Real number in $[0,1]$}
   {Exponent of the power metric $f_q$. The value $q=0$ is the Bogoliubov--Kubo--Mori metric; the results on the power family here take $q>0$.}
@@ -2209,7 +2668,7 @@
   {}{sec:noncommuting}
 \ReaderSymbol{sec:noncommuting}{B}
   {Second Hermitian score}{Traceless Hermitian matrix}
-  {Second element of $P$, paired with $A$ in a bracket or an iterated commutator.}
+  {Second element of $P$, or an arbitrary second score where no space is fixed. It is paired with $A$ in a bracket or an iterated commutator.}
   {}{sec:noncommuting}
 \ReaderUse{sec:noncommuting}{sec:intro}{\mathrm{Herm}_0(n)}
 \ReaderSymbol{sec:noncommuting}{I}
@@ -2378,7 +2837,10 @@
   {}{lem:power-lift}
 
 % proof-lem:power-lift
-\ReaderUse{proof-lem:power-lift}{lem:power-lift}{S}
+\ReaderSymbol{proof-lem:power-lift}{S}
+  {Representative of the powered state}{Positive definite $n\times n$ Hermitian matrix}
+  {Matrix $e^{qL}$ on the ray $[\rho^q]$, equal to $\rho^q$ up to a positive factor.}
+  {}{proof-lem:power-lift}
 \ReaderSymbol{proof-lem:power-lift}{g}
   {Stretching function of the power metric}{Even positive function on $\mathbb{R}$}
   {Function $g(r)=\frac{qr}2\coth\frac{qr}2$ with $g(0)=1$.}
@@ -2584,8 +3046,479 @@
   {Matrix $W=Q^{-1/2}UQ^{1/2}$. Every element of $\mathfrak{so}(n)$ arises in this way.}
   {}{rem:real-slice}
 
+% sec:sinh-noncommuting
+\ReaderSymbol{sec:sinh-noncommuting}{\theta}
+  {Family parameter}{Real number in $(0,1]$}
+  {Parameter of the metrics with $b(r)=\sinh(\theta r)/\theta$. The value $1$ gives the harmonic mean and $\frac12$ the geometric mean.}
+  {}{sec:sinh-noncommuting}
+\ReaderSymbol{sec:sinh-noncommuting}{b}
+  {Gap function}{Odd real-analytic function on $\mathbb{R}$}
+  {Function $b(r)=(e^r-1)/f(e^r)$, here equal to $\sinh(\theta r)/\theta$.}
+  {}{sec:sinh-noncommuting}
+\ReaderSymbol{sec:sinh-noncommuting}{r}
+  {Log gap}{Real number}
+  {Argument of $b$, in the role of a difference of two log eigenvalues.}
+  {}{sec:sinh-noncommuting}
+\ReaderUse{sec:sinh-noncommuting}{sec:two-gap}{L}
+\ReaderSymbol{sec:sinh-noncommuting}{Z}
+  {Scaled log coordinate}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Matrix $Z=\frac\theta2L$ for the log coordinate $L$ of the state $\rho$.}
+  {}{sec:sinh-noncommuting}
+\ReaderSymbol{sec:sinh-noncommuting}{S}
+  {Power of the state}{Positive definite matrix of determinant one}
+  {Matrix $S=e^{2Z}=e^{\theta L}$, equal to $\rho^\theta$ up to a positive factor.}
+  {}{sec:sinh-noncommuting}
+\ReaderSymbol{sec:sinh-noncommuting}{\operatorname{ad}_Z}
+  {Commutator with the scaled log coordinate}{Linear operator on matrices}
+  {Operator $X\mapsto[Z,X]$. A function of it multiplies the $(i,j)$ entry in an eigenbasis of $L$ by the value of that function at $\frac\theta2(s_i-s_j)$.}
+  {}{sec:sinh-noncommuting}
+\ReaderSymbol{sec:sinh-noncommuting}{X}
+  {First matrix argument}{Complex $n\times n$ matrix}
+  {Matrix to which $\operatorname{ad}_Z$, conjugation by $e^Z$ or the operation $\operatorname{Re}$ is applied.}
+  {}{sec:sinh-noncommuting}
+\ReaderSymbol{sec:sinh-noncommuting}{Y}
+  {Second matrix argument, or direction}{Complex $n\times n$ matrix}
+  {Second matrix in the addition formulas. In the curves $ge^{tY}g^*$, a Hermitian matrix.}
+  {}{sec:sinh-noncommuting}
+\ReaderSymbol{sec:sinh-noncommuting}{\operatorname{Re}}
+  {Hermitian part}{Real-linear map on square matrices}
+  {For a square matrix, $\operatorname{Re}X=\frac12(X+X^*)$.}
+  {}{sec:sinh-noncommuting}
+\ReaderSymbol{sec:sinh-noncommuting}{g}
+  {Factor of a base point}{Invertible $n\times n$ matrix}
+  {Matrix for which the curve $ge^{tY}g^*$ starts at the positive definite matrix $gg^*$. In the proof of the flow formula $\det(gg^*)=1$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{sec:sinh-noncommuting}{t}
+  {Curve parameter}{Real number}
+  {Time along the curve $ge^{tY}g^*$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{sec:sinh-noncommuting}{\mathfrak{m}}
+  {Transformed score space}{Real subspace of $\mathrm{Herm}_0(n)$}
+  {Space $\mathfrak{m}=\operatorname{sech}(\operatorname{ad}_Z)P$, which depends on the state $\rho$. Its image under $\cosh(\operatorname{ad}_Z)$ is $P$.}
+  {}{thm:sinh-classification}
+
+% lem:sinh-flow
+\ReaderSymbol{lem:sinh-flow}{X}
+  {First transformed score}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Matrix for which $\cosh(\operatorname{ad}_Z)X$ is the first score of the bracket.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{lem:sinh-flow}{Y}
+  {Second transformed score}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Matrix for which $\cosh(\operatorname{ad}_Z)Y$ is the second score of the bracket.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{lem:sinh-flow}{S'}
+  {Velocity of the power}{Hermitian matrix}
+  {Derivative of $S$ along the flow of $F_A$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{lem:sinh-flow}{S^{-1}}
+  {Inverse of the power}{Positive definite matrix}
+  {Inverse matrix of $S$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{lem:sinh-flow}{t}
+  {Flow time}{Real number}
+  {Time along the flow of $F_A$.}
+  {}{lem:sinh-flow}
+\ReaderUse{lem:sinh-flow}{sec:two-gap}{\beta}
+
+% proof-lem:sinh-flow
+\ReaderSymbol{proof-lem:sinh-flow}{X}
+  {First transformed score}{Matrix in $\mathrm{Herm}_0(n)$}
+  {Matrix with $A=\cosh(\operatorname{ad}_Z)X$ in the last step.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{proof-lem:sinh-flow}{Y}
+  {Direction, or second transformed score}{Matrix in $\mathrm{Herm}_0(n)$}
+  {In the curve $ge^{tY}g^*$, the direction of the flow line. In the last step, the matrix with $B=\cosh(\operatorname{ad}_Z)Y$.}
+  {}{lem:sinh-flow}
+\ReaderUse{proof-lem:sinh-flow}{lem:sinh-flow}{S'}
+\ReaderUse{proof-lem:sinh-flow}{lem:sinh-flow}{S^{-1}}
+\ReaderUse{proof-lem:sinh-flow}{lem:sinh-flow}{t}
+\ReaderUse{proof-lem:sinh-flow}{sec:two-gap}{\beta}
+\ReaderUse{proof-lem:sinh-flow}{sec:two-gap}{\gamma}
+\ReaderSymbol{proof-lem:sinh-flow}{i}
+  {Row index}{Integer in $\{1,\ldots,n\}$}
+  {Index of a row and of an eigenvalue in an eigenbasis of $L$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{proof-lem:sinh-flow}{j}
+  {Column index}{Integer in $\{1,\ldots,n\}$}
+  {Index of a column and of an eigenvalue in an eigenbasis of $L$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{proof-lem:sinh-flow}{s_i}
+  {Log eigenvalue}{Real number}
+  {Eigenvalue of $L$ with the given index.}
+  {}{lem:sinh-flow}
+\ReaderAlias{proof-lem:sinh-flow}{s_i}{s_j}
+\ReaderSymbol{proof-lem:sinh-flow}{\varsigma_i}
+  {Eigenvalue of the power}{Positive real number}
+  {Eigenvalue $e^{\theta s_i}$ of $S$ for the index shown.}
+  {}{lem:sinh-flow}
+\ReaderAlias{proof-lem:sinh-flow}{\varsigma_i}{\varsigma_j}
+\ReaderSymbol{proof-lem:sinh-flow}{A_{ij}}
+  {Score entry}{Complex number}
+  {Entry of the score $A$ in an eigenbasis of $L$. The subscript gives row and column.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{proof-lem:sinh-flow}{L'_{ij}}
+  {Entry of the log velocity}{Complex number}
+  {Entry in an eigenbasis of $L$ of the derivative of $L$ along the flow of $F_A$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{proof-lem:sinh-flow}{S'_{ij}}
+  {Entry of the velocity of the power}{Complex number}
+  {Entry of $S'$ in an eigenbasis of $L$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{proof-lem:sinh-flow}{\mathcal{T}}
+  {Entrywise tangent operator}{Linear operator on matrices}
+  {Operator $\tanh(\operatorname{ad}_Z)$, which multiplies the $(i,j)$ entry in an eigenbasis of $L$ by $\tanh(\frac\theta2(s_i-s_j))$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{proof-lem:sinh-flow}{u}
+  {First real argument}{Real number}
+  {First argument in the hyperbolic identity, used with $u=\theta x$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{proof-lem:sinh-flow}{v}
+  {Second real argument}{Real number}
+  {Second argument in the hyperbolic identity, used with $v=\theta y$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{proof-lem:sinh-flow}{x}
+  {First gap}{Real number}
+  {First argument of $\gamma$.}
+  {}{lem:sinh-flow}
+\ReaderSymbol{proof-lem:sinh-flow}{y}
+  {Second gap}{Real number}
+  {Second argument of $\gamma$.}
+  {}{lem:sinh-flow}
+
+% rem:separated-weights
+\ReaderSymbol{rem:separated-weights}{x}
+  {First log gap}{Real number}
+  {First argument of the kernel $\gamma$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{y}
+  {Second log gap}{Real number}
+  {Second argument of the kernel $\gamma$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{r}
+  {Log gap}{Real number}
+  {Argument of $b$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{b}
+  {Gap function}{Odd real-analytic function on $\mathbb{R}$}
+  {Function $b(r)=(e^r-1)/f(e^r)$ of the metric considered.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{b'}
+  {Derivative of the gap function}{Even real-analytic function}
+  {First derivative of $b$, with $b'(0)=1$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{b''}
+  {Second derivative of the gap function}{Odd real-analytic function}
+  {Second derivative of $b$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{b'''}
+  {Third derivative of the gap function}{Even real-analytic function}
+  {Third derivative of $b$; its value at $0$ is the constant in the differential equation.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{\gamma}
+  {Bracket weight}{Real-analytic function on $\mathbb{R}^2$}
+  {Kernel $\gamma(x,y)=(b(x)+b(y)-b(x+y))/(b(x)b(y))$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{\chi}
+  {Weight at a zero gap}{Odd real-analytic function on $\mathbb{R}$}
+  {Function $\chi(r)=\gamma(r,0)=(1-b'(r))/b(r)$.}
+  {}{rem:separated-weights}
+\ReaderSymbol{rem:separated-weights}{\theta}
+  {Solution parameter}{Positive real number}
+  {Square root of the absolute value of $b'''(0)$ when this is not zero.}
+  {}{rem:separated-weights}
+
+% thm:sinh-classification
+\ReaderSymbol{thm:sinh-classification}{\rho'}
+  {Point of the leaf}{State in $\mathcal{S}_n$}
+  {Variable state of the maximal leaf through $\rho$.}
+  {}{thm:sinh-classification}
+\ReaderSymbol{thm:sinh-classification}{\mathbb{R}_{>0}}
+  {Positive real numbers}{Subset of $\mathbb{R}$}
+  {Set of positive factors, by which $\rho'^{\,\theta}$ may differ from $e^Ze^Ye^Z$.}
+  {}{thm:sinh-classification}
+\ReaderSymbol{thm:sinh-classification}{Y}
+  {Leaf parameter}{Matrix in $\mathfrak{m}$}
+  {Element of $\mathfrak{m}$ that parametrizes the point of the leaf.}
+  {}{thm:sinh-classification}
+\ReaderUse{thm:sinh-classification}{sec:intro}{u}
+
+% proof-thm:sinh-classification
+\ReaderSymbol{proof-thm:sinh-classification}{N}
+  {Integral manifold in the power variable}{Submanifold of the positive definite matrices of determinant one}
+  {In the proof of necessity, a local integral manifold through $\rho$. In the proof of sufficiency, the set $\{e^Ze^Ye^Z:Y\in\mathfrak{m}\}$.}
+  {}{thm:sinh-classification}
+\ReaderSymbol{proof-thm:sinh-classification}{X}
+  {Direction of the base point}{Matrix in $\mathfrak{m}$}
+  {Element of $\mathfrak{m}$ along which the base point $e^Ze^{2tX}e^Z$ moves.}
+  {}{thm:sinh-classification}
+\ReaderSymbol{proof-thm:sinh-classification}{Y}
+  {Element of the transformed space}{Matrix in $\mathfrak{m}$}
+  {Parameter of a point $e^Ze^Ye^Z$, or in the proof of necessity the direction of a tangent vector.}
+  {}{thm:sinh-classification}
+\ReaderSymbol{proof-thm:sinh-classification}{t}
+  {Expansion parameter}{Real number near $0$}
+  {Time in the base point $e^Ze^{2tX}e^Z$, in whose powers the tangency condition is expanded.}
+  {}{thm:sinh-classification}
+\ReaderSymbol{proof-thm:sinh-classification}{g}
+  {Factor of a base point}{Invertible $n\times n$ matrix}
+  {Matrix with base point $gg^*$: $g=e^Ze^{tX}$ in the proof of necessity and $g=e^Ze^{Y/2}$ in the proof of sufficiency.}
+  {}{thm:sinh-classification}
+\ReaderSymbol{proof-thm:sinh-classification}{W}
+  {Transported tangent vector}{Traceless Hermitian matrix}
+  {Matrix for which $gWg^*$ is a tangent vector at $gg^*$. In the proof of sufficiency it is an element of $\mathfrak{m}$.}
+  {}{thm:sinh-classification}
+\ReaderSymbol{proof-thm:sinh-classification}{O}
+  {Order symbol}{Asymptotic notation}
+  {Remainder bounded by a constant times the expression in brackets as $t\to0$.}
+  {}{thm:sinh-classification}
+\ReaderSymbol{proof-thm:sinh-classification}{\operatorname{ad}_X}
+  {Commutator with the matrix shown}{Linear operator on matrices}
+  {Operator $V\mapsto[X,V]$ for the Hermitian matrix in the subscript.}
+  {}{thm:sinh-classification}
+\ReaderAlias{proof-thm:sinh-classification}{\operatorname{ad}_X}{\operatorname{ad}_Y,\operatorname{ad}_{Y/2}}
+\ReaderUse{proof-thm:sinh-classification}{sec:two-gap}{\beta}
+\ReaderUse{proof-thm:sinh-classification}{sec:intro}{u}
+
+% cor:pure-state-mixtures
+\ReaderSymbol{cor:pure-state-mixtures}{P}
+  {Score space of the mixtures}{Real subspace of $\mathrm{Herm}_0(n)$}
+  {Span of the scores $\operatorname{Re}(v_iw_i^*)$ modulo scalars. Its dimension is $n-1$.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{cor:pure-state-mixtures}{v_i}
+  {Basis vector}{Vector in $\mathbb{C}^n$}
+  {Element with the given index of a basis of $\mathbb{C}^n$, which need not be orthogonal or normalized.}
+  {}{cor:pure-state-mixtures}
+\ReaderAlias{cor:pure-state-mixtures}{v_i}{v_1,v_n,v_j}
+\ReaderSymbol{cor:pure-state-mixtures}{w_i}
+  {Dual basis vector}{Vector in $\mathbb{C}^n$}
+  {Element with the given index of the dual basis, defined by $w_i^*v_j=\delta_{ij}$.}
+  {}{cor:pure-state-mixtures}
+\ReaderAlias{cor:pure-state-mixtures}{w_i}{w_1,w_n}
+\ReaderSymbol{cor:pure-state-mixtures}{\delta_{ij}}
+  {Kronecker delta}{$0$ or $1$}
+  {Equal to $1$ if $i=j$ and to $0$ otherwise.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{cor:pure-state-mixtures}{i}
+  {Index of a basis vector}{Integer in $\{1,\ldots,n\}$}
+  {Numbers the vectors $v_i$ and $w_i$ and the coefficients $d_i$.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{cor:pure-state-mixtures}{d_i}
+  {Coefficient of a pure state}{Positive real number}
+  {Coefficient of $v_iv_i^*$ in $\rho^\theta$.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{cor:pure-state-mixtures}{\mathbb{C}}
+  {Complex numbers}{Field}
+  {Field of complex numbers.}
+  {}{cor:pure-state-mixtures}
+
+% proof-cor:pure-state-mixtures
+\ReaderUse{proof-cor:pure-state-mixtures}{cor:pure-state-mixtures}{P}
+\ReaderSymbol{proof-cor:pure-state-mixtures}{v_i}
+  {Basis vector}{Vector in $\mathbb{C}^n$}
+  {Element with the given index of the basis, a column of $g$.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{proof-cor:pure-state-mixtures}{w_i}
+  {Dual basis vector}{Vector in $\mathbb{C}^n$}
+  {Element with the given index of the dual basis. Its adjoint $w_i^*$ is a row of $g^{-1}$.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{proof-cor:pure-state-mixtures}{d_i}
+  {Coefficient of a pure state}{Positive real number}
+  {Diagonal entry of $D$ with the given index, the coefficient of $v_iv_i^*$.}
+  {}{cor:pure-state-mixtures}
+\ReaderAlias{proof-cor:pure-state-mixtures}{d_i}{d_1,d_n}
+\ReaderSymbol{proof-cor:pure-state-mixtures}{g}
+  {Matrix of the basis}{Invertible $n\times n$ matrix}
+  {Matrix with columns $v_1,\ldots,v_n$.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{proof-cor:pure-state-mixtures}{D}
+  {Matrix of coefficients}{Positive diagonal $n\times n$ matrix}
+  {Matrix $\operatorname{diag}(d_1,\ldots,d_n)$.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{proof-cor:pure-state-mixtures}{D'}
+  {Variation of the coefficients}{Real diagonal $n\times n$ matrix}
+  {Derivative of $D$ along a curve of coefficients.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{proof-cor:pure-state-mixtures}{D^{-1}}
+  {Inverse matrix of coefficients}{Positive diagonal $n\times n$ matrix}
+  {Inverse matrix of $D$.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{proof-cor:pure-state-mixtures}{S}
+  {Combination of pure states}{Positive definite matrix}
+  {Matrix $S=gDg^*=\sum_id_iv_iv_i^*$, equal to $\rho^\theta$ up to a positive factor.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{proof-cor:pure-state-mixtures}{S'}
+  {Variation of the combination}{Hermitian matrix}
+  {Derivative $gD'g^*$ of $S$ for the variation $D'$.}
+  {}{cor:pure-state-mixtures}
+\ReaderSymbol{proof-cor:pure-state-mixtures}{S^{-1}}
+  {Inverse of the combination}{Positive definite matrix}
+  {Inverse matrix of $S$.}
+  {}{cor:pure-state-mixtures}
+
+% ex:non-lie-triple
+\ReaderSymbol{ex:non-lie-triple}{P}
+  {Score space of the example}{Real subspace of $\mathrm{Herm}_0(3)$}
+  {Two-dimensional space spanned modulo scalars by the displayed matrices $A$ and $B$.}
+  {}{ex:non-lie-triple}
+\ReaderSymbol{ex:non-lie-triple}{A}
+  {First spanning score}{Real symmetric $3\times3$ matrix}
+  {First of the two displayed matrices that span $P$ modulo scalars.}
+  {}{ex:non-lie-triple}
+\ReaderSymbol{ex:non-lie-triple}{B}
+  {Second spanning score}{Real symmetric $3\times3$ matrix}
+  {Second of the two displayed matrices that span $P$ modulo scalars.}
+  {}{ex:non-lie-triple}
+\ReaderSymbol{ex:non-lie-triple}{v_1}
+  {Basis vector}{Vector in $\mathbb{C}^3$}
+  {Element with the given index of the chosen basis: $v_1=e_1$, $v_2=e_1+e_2$, $v_3=e_2+e_3$.}
+  {}{ex:non-lie-triple}
+\ReaderAlias{ex:non-lie-triple}{v_1}{v_2,v_3}
+\ReaderSymbol{ex:non-lie-triple}{e_1}
+  {Standard basis vector}{Vector in $\mathbb{C}^3$}
+  {Vector with $1$ in the position given by the subscript and $0$ elsewhere.}
+  {}{ex:non-lie-triple}
+\ReaderAlias{ex:non-lie-triple}{e_1}{e_2,e_3}
+\ReaderSymbol{ex:non-lie-triple}{d_i}
+  {Coefficient of a pure state}{Positive real number}
+  {Coefficient of $v_iv_i^*$ in the displayed matrix, for the index shown.}
+  {}{ex:non-lie-triple}
+\ReaderAlias{ex:non-lie-triple}{d_i}{d_1,d_2,d_3}
+\ReaderSymbol{ex:non-lie-triple}{x}
+  {Coefficient of the first score}{Real number}
+  {Coefficient of $A$ in the combination $xA+yB+zI$.}
+  {}{ex:non-lie-triple}
+\ReaderSymbol{ex:non-lie-triple}{y}
+  {Coefficient of the second score}{Real number}
+  {Coefficient of $B$ in the combination $xA+yB+zI$.}
+  {}{ex:non-lie-triple}
+\ReaderSymbol{ex:non-lie-triple}{z}
+  {Coefficient of the identity}{Real number}
+  {Coefficient of $I$ in the combination $xA+yB+zI$.}
+  {}{ex:non-lie-triple}
+\ReaderUse{ex:non-lie-triple}{cor:pure-state-mixtures}{\mathbb{C}}
+
+% cor:sinh-real
+\ReaderSymbol{cor:sinh-real}{P}
+  {Real symmetric scores}{Real vector space}
+  {Space of traceless real symmetric $n\times n$ matrices.}
+  {}{cor:sinh-real}
+
+% proof-cor:sinh-real
+\ReaderUse{proof-cor:sinh-real}{cor:sinh-real}{P}
+\ReaderSymbol{proof-cor:sinh-real}{\mathfrak{h}}
+  {Conjugated Lie algebra}{Real Lie algebra of $n\times n$ matrices}
+  {Space $e^Z(\mathfrak{m}+[\mathfrak{m},\mathfrak{m}])e^{-Z}$. The Hermitian parts of its elements fill $P$.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{W}
+  {Element of the Lie algebra}{Matrix in $\mathfrak{h}$}
+  {Element written as $W=s+a+\mathrm{i}s'$. In the last paragraph it is $e^ZXe^{-Z}$, which is real.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{W_1}
+  {Element with an index}{Matrix in $\mathfrak{h}$}
+  {One of two elements of $\mathfrak{h}$ whose commutator is taken.}
+  {}{cor:sinh-real}
+\ReaderAlias{proof-cor:sinh-real}{W_1}{W_2}
+\ReaderSymbol{proof-cor:sinh-real}{s}
+  {Hermitian part}{Matrix in $P$}
+  {Real symmetric matrix $s=\operatorname{Re}W$.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{s'}
+  {Imaginary symmetric part}{Traceless real symmetric matrix}
+  {Imaginary part of $W$, so that $W=s+a+\mathrm{i}s'$. It is a linear function $\Theta s$ of $s$ and is shown to vanish.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{a}
+  {Skew part}{Real skew-symmetric matrix}
+  {Real part of the anti-Hermitian part of $W$.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{s_1}
+  {Hermitian part with an index}{Matrix in $P$}
+  {Matrix $\operatorname{Re}W_1$ or $\operatorname{Re}W_2$, and in the identity for $\Theta$ an arbitrary element of $P$.}
+  {}{cor:sinh-real}
+\ReaderAlias{proof-cor:sinh-real}{s_1}{s_2}
+\ReaderSymbol{proof-cor:sinh-real}{s_1'}
+  {Imaginary part with an index}{Traceless real symmetric matrix}
+  {Matrix $s'$ belonging to the element of $\mathfrak{h}$ with the given index.}
+  {}{cor:sinh-real}
+\ReaderAlias{proof-cor:sinh-real}{s_1'}{s_2'}
+\ReaderSymbol{proof-cor:sinh-real}{\Theta}
+  {Map to the imaginary part}{Linear map $P\to P$}
+  {Map with $s'=\Theta s$ for every element of $\mathfrak{h}$. The proof shows that it is zero.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{D}
+  {Diagonal score}{Traceless real diagonal matrix}
+  {Matrix $\operatorname{diag}(d_1,\ldots,d_n)$ in the fixed orthonormal basis.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{D'}
+  {Second diagonal score}{Traceless real diagonal matrix}
+  {Diagonal matrix with entries $d_i'$ in the fixed orthonormal basis.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{d_i}
+  {Entry of the diagonal score}{Real number}
+  {Diagonal entry of $D$ with the given index.}
+  {}{cor:sinh-real}
+\ReaderAlias{proof-cor:sinh-real}{d_i}{d_j,d_1,d_2,d_3,d_n}
+\ReaderSymbol{proof-cor:sinh-real}{d_i'}
+  {Entry of the second diagonal score}{Real number}
+  {Diagonal entry of $D'$ with the given index.}
+  {}{cor:sinh-real}
+\ReaderAlias{proof-cor:sinh-real}{d_i'}{d_j'}
+\ReaderSymbol{proof-cor:sinh-real}{i}
+  {Row index}{Integer in $\{1,\ldots,n\}$}
+  {Index of a row in the fixed orthonormal basis.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{j}
+  {Column index}{Integer in $\{1,\ldots,n\}$}
+  {Index of a column in the fixed orthonormal basis.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{X}
+  {Off-diagonal score, or element of the transformed space}{Matrix in $\mathrm{Herm}_0(n)$}
+  {In the proof that $\Theta=0$, the matrix $E_{12}+E_{21}$. In the last paragraph, an element of $\mathfrak{m}$.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{E_{12}}
+  {Matrix unit}{$n\times n$ matrix}
+  {Matrix with $1$ in the entry given by the subscript, in the fixed orthonormal basis, and $0$ elsewhere.}
+  {}{cor:sinh-real}
+\ReaderAlias{proof-cor:sinh-real}{E_{12}}{E_{21},E_{11},E_{22},E_{33}}
+\ReaderSymbol{proof-cor:sinh-real}{c}
+  {Proportionality constant}{Real number}
+  {Factor in $(\Theta D)_{23}=c\,(d_2-d_3)$, independent of $D$ and shown to be $0$.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{\mu}
+  {Common factor}{Real number}
+  {Common value of the entries $(\Theta X)_{12},\ldots$, for which $\Theta D=-\mu D$. It is shown to be $0$.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{e_1}
+  {Vector of the fixed basis}{Unit vector in $\mathbb{R}^n$}
+  {Vector with the given index of the fixed orthonormal basis.}
+  {}{cor:sinh-real}
+\ReaderAlias{proof-cor:sinh-real}{e_1}{e_2}
+\ReaderSymbol{proof-cor:sinh-real}{Q}
+  {Real part of the power}{Real positive definite matrix}
+  {Real symmetric matrix in $S=Q+\mathrm{i}R$.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{R}
+  {Imaginary part of the power}{Real skew-symmetric matrix}
+  {Matrix in $S=Q+\mathrm{i}R$, shown to be zero.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{W'}
+  {Symmetrized element}{Matrix in $P$}
+  {Matrix $Q^{-1/2}WQ^{1/2}$, which is real symmetric and traceless.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{R'}
+  {Normalized imaginary part}{Real skew-symmetric matrix}
+  {Matrix $Q^{-1/2}RQ^{-1/2}$, which commutes with every $W'$.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{T}
+  {Transpose}{Superscript}
+  {Exchanges the rows and columns of a matrix.}
+  {}{cor:sinh-real}
+\ReaderSymbol{proof-cor:sinh-real}{\mathrm{i}}
+  {Imaginary unit}{Complex number}
+  {Square root of $-1$.}
+  {}{cor:sinh-real}
+
 % sec:further
-\ReaderUse{sec:further}{paper-start}{n}
+\ReaderUse{sec:further}{sec:intro}{n}
 \ReaderUse{sec:further}{sec:intro}{\mathcal{S}_n}
 \ReaderSymbol{sec:further}{\rho}
   {Quantum state}{State in $\mathcal{S}_n$}
@@ -2593,7 +3526,7 @@
   {}{sec:further}
 \ReaderUse{sec:further}{sec:noncommuting}{f}
 \ReaderUse{sec:further}{sec:intro}{f_0}
-\ReaderUse{sec:further}{paper-start}{f_q}
+\ReaderUse{sec:further}{sec:intro}{f_q}
 \ReaderSymbol{sec:further}{q}
   {Power exponent}{Real number in $[0,1]$}
   {Exponent of the power metric $f_q$. The value $q=0$ is the Bogoliubov--Kubo--Mori metric, also the limit $q\to0^+$.}
@@ -2622,9 +3555,9 @@
   {Expectation gradient of the diagonal matrix unit in the subscript. The fields of $E_{11}$ and $E_{22}$ span $F_P$.}
   {}{sec:detection}
 \ReaderAlias{sec:detection}{F_{E_{11}}}{F_{E_{22}}}
-\ReaderSymbol{sec:detection}{C}
-  {Two-gap kernel}{Function of two log gaps}
-  {Function $C(x,y)=k(x)k(y)-k(x+y)(k(x)+k(y))=-k(x+y)\gamma(x,y)$, extended by $C(0,r)=C(r,0)=-h(r)$.}
+\ReaderSymbol{sec:detection}{\Upsilon}
+  {Triple function}{Function of two gaps of any sign}
+  {Function $\Upsilon(x,y)=-k(x+y)\gamma(x,y)=k(x)k(y)-k(x+y)(k(x)+k(y))$ for $xy(x+y)\ne0$, with $\Upsilon(0,r)=\Upsilon(r,0)=-h(r)$.}
   {}{sec:detection}
 \ReaderSymbol{sec:detection}{\gamma}
   {Two-gap weight}{Symmetric real-analytic function on $\mathbb{R}^2$}
@@ -2632,15 +3565,15 @@
   {}{sec:detection}
 \ReaderSymbol{sec:detection}{x}
   {First gap}{Real number}
-  {First argument of $C$ and $\gamma$.}
+  {First argument of $\Upsilon$ and $\gamma$.}
   {}{sec:detection}
 \ReaderSymbol{sec:detection}{y}
   {Second gap}{Real number}
-  {Second argument of $C$ and $\gamma$.}
+  {Second argument of $\Upsilon$ and $\gamma$.}
   {}{sec:detection}
 \ReaderSymbol{sec:detection}{r}
   {Log gap}{Real number}
-  {Argument of $h$, and of $C$ when its other gap is $0$.}
+  {Argument of $h$, and of $\Upsilon$ when its other gap is $0$.}
   {}{sec:detection}
 \ReaderSymbol{sec:detection}{T}
   {Frame velocity of the bracket}{Skew-Hermitian $3\times3$ matrix}
@@ -2648,8 +3581,9 @@
   {}{sec:detection}
 \ReaderSymbol{sec:detection}{T_{ij}}
   {Frame velocity entry}{Complex number}
-  {Entry $-k(s_i-s_j)\beta_{ij}$ of $T$ for $i\neq j$.}
+  {Entry $-k(s_i-s_j)\beta_{ij}$ of $T$ for $i\neq j$. The diagonal entries $T_{ii}$ are $0$.}
   {}{sec:detection}
+\ReaderAlias{sec:detection}{T_{ij}}{T_{ii}}
 \ReaderSymbol{sec:detection}{\lambda}
   {Vector of eigenvalues}{Vector with positive entries}
   {Eigenvalues of $\rho$ in the order of the eigenframe.}
@@ -2678,6 +3612,60 @@
   {Index of the intermediate eigenvalue in the bracket.}
   {}{sec:detection}
 
+\ReaderSymbol{sec:detection}{i}
+  {Row index}{Integer in $\{1,2,3\}$}
+  {Index of an eigenvalue of $\rho$ and of a row of $T$.}
+  {}{sec:detection}
+\ReaderSymbol{sec:detection}{j}
+  {Column index}{Integer in $\{1,2,3\}$}
+  {Index of an eigenvalue of $\rho$ and of a column of $T$.}
+  {}{sec:detection}
+\ReaderSymbol{sec:detection}{E_{11}}
+  {Diagonal matrix unit}{Diagonal $3\times3$ matrix}
+  {Matrix with $1$ in the diagonal entry given by the subscript and $0$ elsewhere, taken modulo scalars.}
+  {}{sec:detection}
+\ReaderAlias{sec:detection}{E_{11}}{E_{22}}
+
+% lem:order-length
+\ReaderSymbol{lem:order-length}{A}
+  {First score}{Diagonal $3\times3$ matrix}
+  {The score $E_{11}$, for which the matrix $T$ is formed.}
+  {}{lem:order-length}
+\ReaderSymbol{lem:order-length}{B}
+  {Second score}{Diagonal $3\times3$ matrix}
+  {The score $E_{22}$, for which the matrix $T$ is formed.}
+  {}{lem:order-length}
+\ReaderSymbol{lem:order-length}{m}
+  {Vanishing order}{Nonnegative integer}
+  {Number such that every entry of $T$ vanishes to order at least $m$ at $\rho$.}
+  {}{lem:order-length}
+\ReaderSymbol{lem:order-length}{H}
+  {Differentiating score}{Diagonal score in $P$}
+  {Score along whose gradient an entry of $T$ has a nonzero derivative of order $m$ at $\rho$.}
+  {}{lem:order-length}
+\ReaderSymbol{lem:order-length}{F_H}
+  {Differentiating field}{Vector field on $\mathcal{S}_3$}
+  {Expectation gradient of $H$. The power $F_H^m$ is the derivative along the field taken $m$ times.}
+  {}{lem:order-length}
+
+% proof-lem:order-length
+\ReaderUse{proof-lem:order-length}{lem:order-length}{m}
+\ReaderUse{proof-lem:order-length}{lem:order-length}{H}
+\ReaderUse{proof-lem:order-length}{lem:order-length}{F_H}
+\ReaderSymbol{proof-lem:order-length}{m'}
+  {Number of further brackets}{Nonnegative integer}
+  {Number of successive brackets applied to $[F_{E_{11}},F_{E_{22}}]$, which gives length $m'+2$.}
+  {}{lem:order-length}
+\ReaderSymbol{proof-lem:order-length}{\lambda_i}
+  {State eigenvalue}{Positive real number}
+  {Eigenvalue with the given index of the state near $\rho$, in the order of the eigenframe.}
+  {}{lem:order-length}
+\ReaderAlias{proof-lem:order-length}{\lambda_i}{\lambda_j}
+\ReaderSymbol{proof-lem:order-length}{M}
+  {Squared-modulus matrix}{Doubly stochastic invertible $3\times3$ matrix}
+  {Matrix of squared moduli of the entries of the eigenframe of $\rho$.}
+  {}{lem:order-length}
+
 % thm:exact-length
 \ReaderSymbol{thm:exact-length}{U}
   {Eigenframe}{Unitary $3\times3$ matrix}
@@ -2701,7 +3689,7 @@
   {}{thm:exact-length}
 \ReaderSymbol{thm:exact-length}{a}
   {Target value}{Real number}
-  {Value of $-C(x,y)$ at the given state $\rho$.}
+  {Value of $-\Upsilon(x,y)$ at the given state $\rho$.}
   {}{thm:exact-length}
 \ReaderSymbol{thm:exact-length}{\delta}
   {Shift of a hidden pair}{$0$ or $1$}
@@ -2722,7 +3710,7 @@
 \ReaderUse{proof-thm:exact-length}{thm:exact-length}{\delta}
 \ReaderSymbol{proof-thm:exact-length}{S}
   {Common coefficient}{Real-analytic function near $\rho$}
-  {Function $S=C(x,y)$, which is the same for the three pairs. It equals $-a$ at $\rho$.}
+  {Function $S=\Upsilon(x,y)$, which is the same for the three pairs. It equals $-a$ at $\rho$.}
   {}{proof-thm:exact-length}
 \ReaderSymbol{proof-thm:exact-length}{\partial_x}
   {Partial derivative}{Differential operator}
@@ -2758,7 +3746,7 @@
   {}{proof-thm:exact-length}
 \ReaderSymbol{proof-thm:exact-length}{F_H}
   {Differentiating field}{Vector field on $\mathcal{S}_3$}
-  {Expectation gradient of $H$, applied repeatedly to the bracket.}
+  {Expectation gradient of $H$. The power $F_H^m$ is the derivative along the field taken $m$ times.}
   {}{proof-thm:exact-length}
 \ReaderSymbol{proof-thm:exact-length}{dt}
   {Differential of a gap}{One-form near $\rho$}
@@ -2806,7 +3794,7 @@
   {Diagonal matrix unit}{$3\times3$ matrix}
   {Matrix with $1$ in the diagonal entry given by the subscript and $0$ elsewhere, taken modulo scalars.}
   {}{proof-thm:exact-length}
-\ReaderAlias{proof-thm:exact-length}{E_{bb}}{E_{dd},E_{11},E_{22}}
+\ReaderAlias{proof-thm:exact-length}{E_{bb}}{E_{dd}}
 \ReaderSymbol{proof-thm:exact-length}{F_{E_{dd}}}
   {Gradient of a diagonal unit}{Vector field on $\mathcal{S}_3$}
   {Expectation gradient of $E_{dd}$ for the row $d\neq b$.}
@@ -2922,11 +3910,11 @@
   {Perturbed curvature function}{Even function on $\mathbb{R}$}
   {Function $k_\varepsilon'+k_\varepsilon^2$.}
   {}{proof-prop:all-delays}
-\ReaderSymbol{proof-prop:all-delays}{C_\varepsilon}
-  {Two-gap kernel of a metric}{Function of two log gaps}
-  {Function $C(x,y)=k(x)k(y)-k(x+y)(k(x)+k(y))$ for the metric named by the subscript: $f_\varepsilon$, $f_0$ or $f_q$.}
+\ReaderSymbol{proof-prop:all-delays}{\Upsilon_\varepsilon}
+  {Triple function of a metric}{Function of two log gaps}
+  {Function $\Upsilon(x,y)=k(x)k(y)-k(x+y)(k(x)+k(y))$ for the metric named by the subscript: $f_\varepsilon$, $f_0$ or $f_q$.}
   {}{proof-prop:all-delays}
-\ReaderAlias{proof-prop:all-delays}{C_\varepsilon}{C_0,C_q}
+\ReaderAlias{proof-prop:all-delays}{\Upsilon_\varepsilon}{\Upsilon_0,\Upsilon_q}
 \ReaderUse{proof-prop:all-delays}{fig:curvature-family}{h_q}
 \ReaderSymbol{proof-prop:all-delays}{f}
   {Operator monotone function}{Function $(0,\infty)\to(0,\infty)$}
@@ -3690,17 +4678,17 @@
   {}{proof-cor:kubo-ando-boundary}
 
 % sec:conclusion
-\ReaderSymbol{sec:conclusion}{n}
-  {Hilbert-space dimension}{Positive integer}
-  {Number of levels of the system. In the rank bound of the first open problem, the size of the coherence component, whose block is treated as an $n$-level system.}
-  {}{sec:conclusion}
+\ReaderUse{sec:conclusion}{sec:intro}{n}
+\ReaderUse{sec:conclusion}{sec:higher-n}{\theta}
 \ReaderUse{sec:conclusion}{sec:two-gap}{f}
-\ReaderUse{sec:conclusion}{paper-start}{t}
+\ReaderSymbol{sec:conclusion}{t}
+  {Argument of the metric function}{Positive real number}
+  {Argument of $f$. In the integral $\int_0^1f(t)\,dt/t$ it is the integration variable and runs over $(0,1)$.}
+  {}{sec:conclusion}
 \ReaderUse{sec:conclusion}{paper-start}{dt}
-\ReaderUse{sec:conclusion}{paper-start}{f_q}
-\ReaderUse{sec:conclusion}{paper-start}{q}
+\ReaderUse{sec:conclusion}{sec:intro}{f_q}
+\ReaderUse{sec:conclusion}{sec:intro}{q}
 \ReaderUse{sec:conclusion}{sec:two-gap}{P}
-\ReaderUse{sec:conclusion}{sec:intro}{F_P}
 \ReaderUse{sec:conclusion}{sec:noncommuting}{\rho}
 \ReaderSymbol{sec:conclusion}{A}
   {Hermitian score}{Matrix in $\mathrm{Herm}_0(n)$}
@@ -3723,12 +4711,4 @@
 \ReaderSymbol{sec:conclusion}{M}
   {Squared-modulus matrix}{Doubly stochastic $n\times n$ matrix}
   {Matrix of squared moduli of the entries of the eigenframe of the state.}
-  {}{sec:conclusion}
-\ReaderSymbol{sec:conclusion}{ds}
-  {Differential of the traceless log eigenvalues}{Vector of one-forms}
-  {Differential of the vector $s$ of eigenvalues of $L$, the traceless part of $\log\rho$. Its restriction to $\Lambda$ has the stated rank.}
-  {}{sec:conclusion}
-\ReaderSymbol{sec:conclusion}{\Lambda}
-  {Leaf without regular points}{Connected submanifold of $\mathcal{S}_n$}
-  {Integral manifold of $F_P$ on which $\det M$ vanishes wherever the spectrum is simple.}
   {}{sec:conclusion}

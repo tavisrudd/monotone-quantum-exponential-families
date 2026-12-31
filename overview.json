@@ -24,6 +24,14 @@
       "Outside the power family, if the integral of f(t)/t at zero diverges, diagonal scores integrate exactly at states whose coherence graph has components of at most two vertices."
     ],
     [
+      "thm:monotone-triple",
+      "The same holds in every dimension when a function of three levels built from the metric is strictly monotone, as for the harmonic and geometric means and all their mixtures."
+    ],
+    [
+      "thm:sinh-classification",
+      "For the harmonic and geometric means, all pairs of a state and a score space that integrate are determined. Some score spaces that are not Lie triple systems do."
+    ],
+    [
       "thm:global-det-retraction",
       "Any local patch extends uniquely to a global embedded fiber with expectation coordinates and a unique determinant center."
     ]
