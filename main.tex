@@ -1927,6 +1927,78 @@ the two sets of rows, of constant modulus there. If the sets have two rows each,
 \end{proof}
 \proves{thm:four-levels}\uses{thm:global-det-retraction,prop:block-reduction,thm:matching-leaves,lem:zero-free-dense,lem:moving-center,prop:uniform-centers,lem:confined,lem:split-brackets,lem:no-constant-triple,eq:rank-one-moduli,eq:four-bracket,eq:four-bracket-equal,eq:split-D,eq:split-flow,eq:triple-function,lem:k-decreasing}
 
+\subsection{Circulant states in every dimension}\label{sec:circulant}
+Without monotonicity the case $n\ge5$ is open, but the most symmetric candidates for a center can be excluded for every metric outside the power family when their spectrum is simple. A state is \emph{circulant} if it commutes with the cyclic
+permutation of the coordinates.
+
+\begin{proposition}[No leaves through circulant states]\label{prop:circulant}
+\uses{eq:power-family}
+Let $n\ge3$, let $f$ be outside the power family, and let $P$ be the space of real diagonal scores. Then $F_P$ admits no local integral manifold through a circulant state with simple spectrum.
+\end{proposition}
+
+At such a state the spectrum is stationary on the manifold. To leading order the brackets rotate the scores through full spheres. This ties the cubic change of the highest level to that of the lowest level with a negative factor,
+but along a score supported on one row both levels have positive cubic terms.
+
+\begin{proof}
+\uses{thm:four-levels,prop:block-reduction,prop:center-bracket,lem:k-decreasing,lem:addition-law,eq:triple-function,eq:weight-triple,eq:commuting-bracket,eq:frame-velocity,eq:log-det-identity,lem:two-gap-bracket,lem:log-velocity,eq:k-h-def}
+Number the rows and the eigenvalues $s_x$ of $L$ by $\mathbb{Z}/n$, with eigenvectors $u_x=(\zeta^{rx})_r/\sqrt n$, $\zeta=e^{2\pi\mathrm{i}/n}$. For $A\in P$ the entry $A_{xy}=\langle u_x,Au_y\rangle$ is a function $a_{y-x}$ of $y-x$, with $a_{-j}=\overline{a_j}$
+and $a_0=0$, and these are the only relations. Put $k_{xy}=k(s_x-s_y)$, $h_{xy}=h(s_x-s_y)$ and $\Upsilon_{xyz}=\Upsilon[s_x,s_y,s_z]$. Suppose that an integral manifold $N$ passes through $L$.
+
+\emph{Reduction to prime order.} Let $d$ divide $n$ and let $P_d\subset P$ consist of the scores whose diagonal has period $d$, that is, $a_j=0$ unless $n/d$ divides $j$. They preserve the span $V_x$ of the $u_y$ with $y\in x+(n/d)\mathbb{Z}$, and so do the states of the orbit of $L$ under the flows of $V_A$, $A\in P_d$, in $N$. There a bracket score of scores in $P_d$
+lies in $P$ and preserves every $V_x$, so it lies in $P_d$, and by Frobenius' theorem the orbit is an integral manifold of $F_{P_d}$. After a diagonal phase $V_x$ is the space of vectors of period $d$. In the basis of normalized indicators of the classes modulo $d$, $P_d$ acts on it by all real diagonal matrices, and $L$ restricts to a circulant matrix with simple spectrum.
+By Proposition~\ref{prop:block-reduction}(3) there is a local integral manifold through a circulant state with simple spectrum in dimension $d$. As $n\ge3$ is divisible by $4$ or by an odd prime, we may assume that $n=4$ or that $n$ is an odd prime. The coherence graph is connected: $L_{rr'}$ depends on $r-r'$, so otherwise $s_x$ would be
+invariant under a translation. Theorem~\ref{thm:four-levels} excludes $n=3,4$. Let $n\ge5$ be prime.
+
+\emph{The triple function.} The state has constant diagonal, so by~\eqref{eq:log-det-identity} it is a critical point of $\log\det$ on $N$, and the proof of Proposition~\ref{prop:center-bracket} gives $\beta(A,B;L)=0$ for $A,B\in P$. In~\eqref{eq:commuting-bracket} the coefficient of $a_ib_j$, $i\ne j$, in the entry $xy$ with $y-x=i+j$ compares the third levels $x+i$ and $x+j$. By~\eqref{eq:weight-triple}
+\begin{equation}\label{eq:reflected-triples}
+ \Upsilon_{xyz}=\Upsilon_{xyw}\qquad\text{if }x+y=z+w\text{ and }x,y,z,w\text{ are distinct.}
+\end{equation}
+So $\Upsilon$ does not change under the point reflection $\{x,y,z\}\mapsto\{x,y,x+y-z\}$ of a triple. Two such reflections compose to a translation by the difference of two elements of the triple, which generates $\mathbb{Z}/n$. Hence $\Upsilon$ is invariant under translations. We claim that in~\eqref{eq:reflected-triples} also
+$\Upsilon_{xyz}=\Upsilon_{xzw}$. Put $\delta=k_{xz}+k_{yw}-k_{xw}-k_{yz}$. By~\eqref{eq:reflected-triples} for the pairs $x,y$ and $z,w$,
+\[
+ k_{xy}\,\delta=k_{xw}k_{yw}-k_{xz}k_{yz},\qquad k_{zw}\,\delta=k_{xz}k_{xw}-k_{yz}k_{yw} .
+\]
+If $\delta\ne0$, inserting these values gives $\delta^{-1}\bigl(k_{xw}k_{yz}(k_{xz}+k_{yw})-k_{xz}k_{yw}(k_{xw}+k_{yz})\bigr)$ for both sides of the claim. If $\delta=0$, put $\eta=k_{xz}-k_{xw}=k_{yz}-k_{yw}$, which is not zero because $k$ is injective. The two equations become $\eta(k_{xw}+k_{yw}+\eta)=0$ and $(k_{xw}-k_{yw})(k_{xw}+k_{yw}+\eta)=0$, so $k_{xz}=-k_{yw}$ and $s_x+s_y=s_z+s_w$.
+If the claim failed, it would fail for all translates, so with $u=z-x$ and $v=w-x$ we would have $s_t+s_{t+u+v}=s_{t+u}+s_{t+v}$ for all $t$. Then each Fourier coefficient of $s$ of index $j\ne0$ is annihilated by $(\zeta^{ju}-1)(\zeta^{jv}-1)\ne0$, and $s$ is constant, a contradiction.
+With $x=0$ the claim says $\Upsilon_{0,u,u+v}=\Upsilon_{0,u,v}$ for $u\ne\pm v$. Taking $v=2u,3u,\ldots,(n-2)u$ shows that all triples containing $0$ and $u$ have the same value. Two such families, for $u$ and $u'$, share the triple $\{0,u,u'\}$. So $\Upsilon$ has one value $-a$ on all triples.
+
+\emph{The leading brackets.} Use $C\in P$, with entries $c_j$, as coordinate on $N$ for the time-one flow of $V_C$ from $L$. As $C_{xx}=0$ at $L$, \eqref{eq:frame-velocity} gives $s_x=s_x(L)+E_x+T_x+O(|C|^4)$ with $T_x$ cubic and
+\[
+ E_x=\sum_{1\le j\le(n-1)/2}e^j_x\,|c_j|^2,\qquad e^j_x=k_{x,x+j}+k_{x,x-j}.
+\]
+Here $\sum_xe^j_x=0$, and $e^j$ is not zero, since otherwise all differences $s_{x+j}-s_x$ would be equal and hence zero. So $e^j_x$ is not constant in $x$. Let $G_{xy}$ be the function on $N$ with $G_{xy}(L)=0$ and $dG_{xy}=\frac{h_{xy}-a}{k_{xy}}\,d(s_x-s_y)$, a primitive of $(h-a)/k$ evaluated at $s_x-s_y$, and let $\nu$ be the least order at $L$ of these functions. It is finite, as $h$ is not constant (Lemma~\ref{lem:addition-law}). Differentiating $\Upsilon$ in the levels, with $k'=h-k^2$, gives
+\[
+ d(\Upsilon_{xyz}+a)=(\Upsilon_{xyz}+a)\,\theta+(k_{yz}+k_{zx})k_{xy}\,dG_{xy}+(k_{zx}+k_{xy})k_{yz}\,dG_{yz}+(k_{xy}+k_{yz})k_{zx}\,dG_{zx}
+\]
+with a smooth form $\theta$, so $\Upsilon_{xyz}+a$ has order at least $\nu$. The unweighted minors in~\eqref{eq:commuting-bracket} sum to $-(A_{xx}-A_{yy})B_{xy}+(B_{xx}-B_{yy})A_{xy}$, and $A_{xx}-A_{yy}$ is the derivative of $s_x-s_y$ along $V_A$. Hence
+\[
+ \beta_{xy}=(V_AG_{xy})B_{xy}-(V_BG_{xy})A_{xy}+O(|C|^{\nu}) .
+\]
+Let $\beta'$ be the part of $\beta$ of degree $\nu-1$. As $\beta\in P$ and the moving frame is $(u_x)$ up to $O(|C|)$, $\beta'$ lies in $P$, so its entry $x,x+j$ does not depend on $x$. As $b_j$ takes all complex values, the part of $G_{x,x+j}$ of degree $\nu$ is a form $G^j$ that does not depend on $x$. Choose $j$ with $G^j\ne0$. If $E_x\ne E_{x+j}$, then $G_{x,x+j}$ has leading part a multiple of a power of $E_x-E_{x+j}$, and there is such an $x$.
+So $G^j$ is a multiple of $Q^m$, where $\nu=2m$ and $Q$ is a combination of the $|c_i|^2$, and all $E_x-E_{x+j}$ are multiples of $Q$. Since $j$ generates $\mathbb{Z}/n$ and $\sum_xE_x=0$,
+\[
+ E_x=e_xQ,\qquad Q=\sum_i\lambda_i|c_i|^2,\qquad e^i_x=\lambda_ie_x,\qquad\text{all }\lambda_i\ne0 .
+\]
+At the highest level, denoted $x=+$, all $k_{xy}$ are positive, and at the lowest, $x=-$, all are negative. So we may take all $\lambda_i>0$ and $e_+>0>e_-$. For every $i$ some $E_x-E_{x+i}$ is not zero, so $G^i=\kappa_iQ^m$. The diagonal of $\beta$ in the moving frame is zero, so $V_\beta s_x=0$, whose lowest-order part is
+$\sum_i\lambda_i\operatorname{Re}(\beta'_i\overline{c_i})=0$, that is $dQ\wedge\sum_i\kappa_i\lambda_i\,d|c_i|^2=0$. So all $\kappa_i$ are equal to one number $\kappa$, which is not zero, and
+\begin{equation}\label{eq:sphere-rotation}
+ \beta'(A,B)=\kappa\,m\,Q^{m-1}\bigl(dQ(A)\,B-dQ(B)\,A\bigr).
+\end{equation}
+
+\emph{Spheres.} The next part of $V_\beta s_x=0$ is $dT_x(\beta')+e_x\,dQ(W)=0$ where $W\in P$, the part of degree $\nu$ of $V_\beta$ in the coordinate $C$, does not depend on $x$. So the cubic form $e_-T_+-e_+T_-$ is annihilated by all vectors~\eqref{eq:sphere-rotation}. At $C\ne0$ they span the tangent space of the ellipsoid on which $Q$ is constant. The ellipsoid is connected, so the form is constant on it, and being odd it is zero:
+\begin{equation}\label{eq:extreme-cubics}
+ e_-T_+=e_+T_-,\qquad e_-<0<e_+ .
+\end{equation}
+
+\emph{The extreme levels.} Differentiating~\eqref{eq:frame-velocity} twice more at $L$, and using $k_{yz}(k_{xy}-k_{xz})=k_{xy}k_{xz}+\Upsilon_{xyz}$, we find
+\[
+ 6\,T_x(C)=4\sum_{\{y,z\}}(3k_{xy}k_{xz}-a)\operatorname{Re}(C_{xz}C_{zy}C_{yx}),
+\]
+over the pairs of levels different from $x$. Let $C$ be the traceless part of the projector onto the first coordinate. Then $C_{xz}C_{zy}C_{yx}=n^{-3}$. Let $x$ be the highest or the lowest level and let $s_y>s_z$. By Lemma~\ref{lem:k-decreasing} $k_{xy}k_{xz}>0$ and $k_{xy}k_{xz}-a=k_{yz}(k_{xy}-k_{xz})>0$, so $3k_{xy}k_{xz}-a>0$. Thus
+$T_+(C)>0$ and $T_-(C)>0$, against~\eqref{eq:extreme-cubics}.
+\end{proof}
+\proves{prop:circulant}
+
 \section{Noncommuting scores and Lie triple systems}\label{sec:noncommuting}
 \ReaderFocus{thm:lie-triple}
 For noncommuting scores the algebra of $P$ decides most of the question. A Lie triple
@@ -2379,7 +2451,8 @@ Three concrete problems remain open:
       outside $\{f_q:0\le q\le 1\}$ with $\int_0^1 f(t)\,dt/t<\infty$, and suppose that its triple
       function~\eqref{eq:triple-function} is not strictly monotone, for example
       $f(t)=\frac12(t^\theta+t^{1-\theta})$ with $0<\theta<\frac12-\sqrt{3/44}$. Does every connected coherence component of
-      size at least $5$ obstruct local integrability of diagonal scores? Theorem~\ref{thm:four-levels} settles size $4$. On a leaf all brackets
+      size at least $5$ obstruct local integrability of diagonal scores? Theorem~\ref{thm:four-levels} settles size $4$, and
+      Proposition~\ref{prop:circulant} excludes circulant states with simple spectrum. On a leaf all brackets
       vanish at every spectral center, and $\det M$ would vanish at each of its states with simple
       spectrum (Theorem~\ref{thm:higher-n-regular}).
 \item \emph{Detection length at singular frames.} Theorem~\ref{thm:exact-length}

@@ -62,7 +62,7 @@
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{F_P}
   {Score distribution}{Distribution on $\mathcal{S}_n$}
-  {The span $F_P(\rho)=\{F_A(\rho):A\in P\}$ of expectation gradients for scores in $P$. Its integral manifolds are the $\nabla^{(f)}$-autoparallel submanifolds.}
+  {The span $F_P(\rho)=\{F_A(\rho):A\in P\}$ of expectation gradients for scores in $P$. Its connected integral manifolds are the $\nabla^{(f)}$-autoparallel submanifolds with score space $P$.}
   {}{sec:intro}
 \ReaderSymbol{sec:intro}{F_A}
   {Expectation gradient field}{Vector field on $\mathcal{S}_n$}
@@ -3425,6 +3425,202 @@
   {Entry of $\tilde y$ in the row given by the subscript. For $r\in R'$, $|\tilde y_r|^2=1-|y_r|^2$.}
   {}{thm:four-levels}
 
+% sec:circulant
+\ReaderSymbol{sec:circulant}{N}
+  {Integral manifold}{Submanifold of $\mathcal{S}_n$}
+  {Integral manifold of $F_P$ through the circulant state, for the space $P$ of real diagonal scores. Its points are written as log coordinates $L$.}
+  {}{sec:circulant}
+\ReaderUse{sec:circulant}{sec:two-gap}{L}
+\ReaderSymbol{sec:circulant}{\zeta}
+  {Root of unity}{Complex number of modulus one}
+  {Primitive $n$-th root of unity $e^{2\pi\mathrm{i}/n}$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{u_x}
+  {Eigenvector of a circulant matrix}{Unit vector in $\mathbb{C}^n$}
+  {Vector with entries $\zeta^{rx}/\sqrt n$ for the rows $r$, where $x$ is a level in $\mathbb{Z}/n$.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{u_x}{u_y}
+\ReaderSymbol{sec:circulant}{s_x}
+  {Log eigenvalue}{Real number}
+  {Eigenvalue of $L$ numbered by $x\in\mathbb{Z}/n$, with eigenvector $u_x$ at the circulant state. The numbering need not follow the size.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{s_x}{s_y,s_z,s_w,s_t}
+\ReaderSymbol{sec:circulant}{A_{xy}}
+  {Score entry}{Complex number}
+  {Entry of the score $A$ in the eigenframe of $L$. At the circulant state it depends only on $y-x$.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{A_{xy}}{A_{xx},A_{yy}}
+\ReaderSymbol{sec:circulant}{B_{xy}}
+  {Second score entry}{Complex number}
+  {Entry of the score $B$ in the eigenframe of $L$.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{B_{xy}}{B_{xx},B_{yy}}
+\ReaderSymbol{sec:circulant}{a_j}
+  {Cyclic coordinate of a score}{Complex number}
+  {Entry $A_{x,x+j}$ of the score $A$ at the circulant state, which does not depend on $x$. One has $a_{-j}=\overline{a_j}$ and $a_0=0$.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{a_j}{a_{y-x},a_{-j},a_0,a_i}
+\ReaderSymbol{sec:circulant}{b_j}
+  {Cyclic coordinate of the second score}{Complex number}
+  {Entry $B_{x,x+j}$ of the score $B$ at the circulant state.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{k_{xy}}
+  {Reciprocal gap function at two levels}{Nonzero real number}
+  {Value $k(s_x-s_y)$. It changes sign when the two indices are exchanged.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{k_{xy}}{k_{xz},k_{yz},k_{xw},k_{yw},k_{zw},k_{zx},k_{x,x+j},k_{x,x-j}}
+\ReaderSymbol{sec:circulant}{h_{xy}}
+  {Curvature function at two levels}{Real number}
+  {Value $h(s_x-s_y)$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{\Upsilon_{xyz}}
+  {Triple function at three levels}{Real number}
+  {Value $\Upsilon[s_x,s_y,s_z]$ of the triple function. It does not depend on the order of the levels.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{\Upsilon_{xyz}}{\Upsilon_{xyw},\Upsilon_{xzw},\Upsilon_{0,u,u+v},\Upsilon_{0,u,v}}
+\ReaderSymbol{sec:circulant}{a}
+  {Common value of the triple function, up to sign}{Real number}
+  {Number with $\Upsilon_{xyz}=-a$ for all triples of levels at the circulant state.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{P_d}
+  {Scores with periodic diagonal}{Subspace of $P$}
+  {Real diagonal scores whose diagonal has period $d$, for a divisor $d$ of $n$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{V_x}
+  {Span of the eigenvectors in a coset}{Subspace of $\mathbb{C}^n$ of dimension $d$}
+  {Span of the vectors $u_y$ with $y\in x+(n/d)\mathbb{Z}$. It is not a score field.}
+  {}{sec:circulant}
+\ReaderUse{sec:circulant}{sec:two-gap}{V_A}
+\ReaderAlias{sec:circulant}{V_A}{V_C}
+\ReaderSymbol{sec:circulant}{\delta}
+  {Difference sum of four gap values}{Real number}
+  {Number $k_{xz}+k_{yw}-k_{xw}-k_{yz}$ for four levels with $x+y=z+w$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{\eta}
+  {Common difference}{Real number}
+  {Number $k_{xz}-k_{xw}=k_{yz}-k_{yw}$ in the case $\delta=0$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{C}
+  {Coordinate score}{Element of $P$}
+  {Score whose flow, followed for time one from the circulant state, reaches the given point of $N$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{c_j}
+  {Cyclic coordinate of the coordinate score}{Complex number}
+  {Entry $C_{x,x+j}$ of $C$ at the circulant state.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{c_j}{c_i}
+\ReaderSymbol{sec:circulant}{C_{xy}}
+  {Entry of the coordinate score}{Complex number}
+  {Entry of $C$ in the eigenframe at the circulant state.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{C_{xy}}{C_{xx},C_{xz},C_{zy},C_{yx}}
+\ReaderSymbol{sec:circulant}{E_x}
+  {Quadratic part of a level}{Real quadratic form on $P$}
+  {Part of degree two of $s_x$ in the coordinate $C$.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{E_x}{E_{x+j},E_{x+i}}
+\ReaderSymbol{sec:circulant}{T_x}
+  {Cubic part of a level}{Real cubic form on $P$}
+  {Part of degree three of $s_x$ in the coordinate $C$.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{T_x}{T_+,T_-}
+\ReaderSymbol{sec:circulant}{x}
+  {Level index}{Element of $\mathbb{Z}/n$}
+  {Index of an eigenvalue $s_x$ and its eigenvector. In the last part of the proof $+$ and $-$ stand for the highest and the lowest level.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{x}{y,z,w}
+\ReaderSymbol{sec:circulant}{r}
+  {Row index}{Element of $\mathbb{Z}/n$}
+  {Index of a row, that is, of a coordinate of $\mathbb{C}^n$.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{r}{r'}
+\ReaderSymbol{sec:circulant}{j}
+  {Shift index}{Nonzero element of $\mathbb{Z}/n$}
+  {Difference of two level indices. In sums over $|c_j|^2$ it runs from $1$ to $(n-1)/2$. In the argument with Fourier coefficients of $s$ it is their index.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{j}{i}
+\ReaderSymbol{sec:circulant}{u}
+  {Difference of level indices}{Nonzero element of $\mathbb{Z}/n$}
+  {Step from one level of a triple to another, used to compare values of the triple function.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{u}{u',v}
+\ReaderSymbol{sec:circulant}{t}
+  {Translation index}{Element of $\mathbb{Z}/n$}
+  {Level index that runs over all translates of a configuration.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{dQ}
+  {Differential of the common form}{Linear form on $P$ depending on $C$}
+  {Differential of $Q$ at $C$. Its value on a score is written $dQ(A)$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{e^j_x}
+  {Coefficient of the quadratic part}{Real number}
+  {Number $k_{x,x+j}+k_{x,x-j}$, the coefficient of $|c_j|^2$ in $E_x$.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{e^j_x}{e^i_x}
+\ReaderSymbol{sec:circulant}{e^j}
+  {Coefficient function}{Real function on $\mathbb{Z}/n$}
+  {Function $x\mapsto e^j_x$ for a fixed shift $j$. Its values have sum zero.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{e_x}
+  {Normalized quadratic part}{Real number}
+  {Number with $E_x=e_xQ$. The indices $+$ and $-$ stand for the highest and the lowest level.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{e_x}{e_+,e_-}
+\ReaderSymbol{sec:circulant}{G_{xy}}
+  {Weighted gap change}{Real-analytic function on $N$ near the circulant state}
+  {Function that vanishes at the circulant state, with differential $(h_{xy}-a)k_{xy}^{-1}\,d(s_x-s_y)$.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{G_{xy}}{G_{yz},G_{zx},G_{x,x+j}}
+\ReaderSymbol{sec:circulant}{\nu}
+  {Least order}{Positive integer}
+  {Least order of vanishing of the functions $G_{xy}$ at the circulant state.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{\theta}
+  {Smooth one-form}{One-form on $N$}
+  {Coefficient of $\Upsilon_{xyz}+a$ in the formula for its differential. No use is made of its value.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{\beta_{xy}}
+  {Bracket score entry}{Complex number}
+  {Entry of the bracket score $\beta(A,B;L)$ in the eigenframe of $L$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{\beta'}
+  {Leading part of the bracket score}{$P$-valued form of degree $\nu-1$ in $C$}
+  {Part of lowest degree $\nu-1$ of the bracket score of $A$ and $B$ near the circulant state.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{\beta'_i}
+  {Cyclic coordinate of the leading part}{Complex number}
+  {Entry of $\beta'$ in the places $x,x+i$ of the eigenframe at the circulant state, which does not depend on $x$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{G^j}
+  {Leading part of the weighted gap change}{Real form of degree $\nu$ on $P$}
+  {Part of degree $\nu$ of $G_{x,x+j}$, which does not depend on $x$.}
+  {}{sec:circulant}
+\ReaderAlias{sec:circulant}{G^j}{G^i}
+\ReaderSymbol{sec:circulant}{Q}
+  {Common quadratic form}{Positive definite quadratic form on $P$}
+  {Form $\sum_i\lambda_i|c_i|^2$ of which all $E_x$ are multiples.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{m}
+  {Exponent}{Positive integer}
+  {Half of the least order, $\nu=2m$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{\lambda_i}
+  {Coefficient of the common form}{Positive real number}
+  {Coefficient of $|c_i|^2$ in $Q$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{\kappa_i}
+  {Factor of a leading part}{Real number}
+  {Number with $G^i=\kappa_iQ^m$. All of them are equal to $\kappa$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{\kappa}
+  {Common factor}{Nonzero real number}
+  {Common value of the numbers $\kappa_i$.}
+  {}{sec:circulant}
+\ReaderSymbol{sec:circulant}{W}
+  {Correction score}{Element of $P$}
+  {Part of degree $\nu$ of the field $V_\beta$ in the coordinate $C$. It does not depend on the level.}
+  {}{sec:circulant}
+
 % sec:noncommuting
 \ReaderUse{sec:noncommuting}{sec:intro}{n}
 \ReaderUse{sec:noncommuting}{sec:global}{\mathcal{S}_n}
@@ -5463,7 +5659,10 @@
 
 % sec:conclusion
 \ReaderUse{sec:conclusion}{sec:intro}{n}
-\ReaderUse{sec:conclusion}{sec:higher-n}{\theta}
+\ReaderSymbol{sec:conclusion}{\theta}
+  {Exponent parameter}{Real number in $(0,\frac12)$}
+  {Exponent in the example $f(t)=\frac12(t^\theta+t^{1-\theta})$, taken smaller than $\frac12-\sqrt{3/44}$.}
+  {}{sec:conclusion}
 \ReaderUse{sec:conclusion}{sec:two-gap}{f}
 \ReaderSymbol{sec:conclusion}{t}
   {Argument of the metric function}{Positive real number}
